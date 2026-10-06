@@ -2,7 +2,7 @@
 
 ## 사용방법
 
-![한국관광공사_빅데이터_지역별 방문자수_GW](https://www.data.go.kr/data/15101972/openapi.do)에서 데이터를 신청하여 `.env`파일에 API 키를 넣는다.
+[한국관광공사_빅데이터_지역별 방문자수_GW](https://www.data.go.kr/data/15101972/openapi.do)에서 데이터를 신청하여 `.env`파일에 API 키를 넣는다.
 
 이후 아래 코드를 실행하여 종속성을 설치한다.
 
