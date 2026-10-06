@@ -10,6 +10,10 @@
 python3 -m pip install -r requirements.txt
 ```
 
-`collection_visitors.py`를 먼저 실행하여 데이터랩에서 데이터를 전부 다운받는다
-이후 `preprocess_visitors.py`에서 전처리를 시행한다
+`collection_visitors.py`를 먼저 실행하여 데이터랩에서 데이터를 전부 다운받는다.
+
+
+이후 `preprocess_visitors.py`에서 전처리를 시행한다.
+
+
 결과는 `data/`폴더에 저장된다.
