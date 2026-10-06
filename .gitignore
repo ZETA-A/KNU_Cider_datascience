@@ -1,1 +1,4 @@
 ***/.env
+preprocessing/tourism_analysis/data
+.vscode
+.DS_Store
