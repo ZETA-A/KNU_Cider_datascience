@@ -1,0 +1,8 @@
+***/.env
+preprocessing/tourism_analysis/data
+.vscode
+.DS_Store
+__pycache__/
+preprocessing/tourism_resources/data/raw/*
+!preprocessing/tourism_resources/data/raw/specification/
+preprocessing/tourism_resources/data/processed/
