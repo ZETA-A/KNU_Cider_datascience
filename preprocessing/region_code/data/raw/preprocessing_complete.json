@@ -1,0 +1,13 @@
+{
+  "source": "https://www.code.go.kr/stdcode/regCodeL.do",
+  "download_url": "https://www.code.go.kr/etc/codeFullDown.do",
+  "collected_at": "2026-10-07T15:51:05.264401+09:00",
+  "date_records": 511,
+  "legal_codes_sha256": "962fd4cdfb6ccf2887b745eb97db55f71112b9f9a32c1f8fbd7692fb069b1df0",
+  "dates_sha256": "ef787a427fdc6280fcf3e20d3a5a2e0dd2e04d5163c9cc7fdcd2422ba5701e55",
+  "reference_date": "20251231",
+  "regions": 229,
+  "crosswalk_rows": 264,
+  "unknown_creation_dates": "생성일 빈값에는 하한 제한을 적용하지 않음",
+  "unknown_abolition_dates": "폐지 상태인데 폐지일이 없는 코드는 제외"
+}
