@@ -4,3 +4,4 @@
 __pycache__/
 preprocessing/**/data/raw/
 preprocessing/**/data/processed/
+preprocessing/**/data
