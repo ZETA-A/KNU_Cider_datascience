@@ -2,4 +2,6 @@
 .vscode
 .DS_Store
 __pycache__/
+preprocessing/**/data/raw/
+preprocessing/**/data/processed/
 preprocessing/**/data
