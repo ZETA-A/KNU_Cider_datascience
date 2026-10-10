@@ -2,10 +2,9 @@ import geopandas as gpd
 import admdongkor as adk
 
 import pandas as pd
-from pathlib import Path
 
-raw_folder = Path("preprocessing/highway_ic/data/raw")
-file_path = list(raw_folder.glob("*.csv"))[0]
+
+file_path = "preprocessing/highway_ic/data/raw/ETC_AI_05_02_915616.csv"
 
 df = pd.read_csv(file_path, encoding="cp949")
 

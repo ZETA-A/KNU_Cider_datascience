@@ -101,6 +101,48 @@ ongjin["region"] = "옹진군"
 # 기존 후보 합치기
 osm = pd.concat([exact, special, ongjin], ignore_index=True)
 
+# 지역별 청사 후보 중복 확인
+duplicates = osm[
+    osm.duplicated(subset=["region_code"], keep=False)
+]
+
+print("\n중복 청사 후보:")
+print(
+    duplicates[
+        ["province", "region", "name"]
+    ].to_string(index=False)
+)
+
+# 중복 후보 간 거리 확인
+duplicates_geo = gpd.GeoDataFrame(
+    duplicates,
+    geometry="geometry",
+    crs=regions.crs
+)
+
+print("\n후보 간 거리가 100m를 초과하는 지역:")
+
+for region_code, group in duplicates_geo.groupby("region_code"):
+    if len(group) < 2:
+        continue
+
+    max_distance = 0
+
+    for i in range(len(group)):
+        for j in range(i + 1, len(group)):
+            distance = group.geometry.iloc[i].distance(
+                group.geometry.iloc[j]
+            )
+            max_distance = max(max_distance, distance)
+
+    if max_distance > 100:
+        print(
+            group["province"].iloc[0],
+            group["region"].iloc[0],
+            round(max_distance, 1),
+            "m"
+        )
+
 # 같은 지역에 여러 후보가 있으면 우선 첫 번째 선택
 osm = osm.drop_duplicates(subset=["region_code"], keep="first")
 
@@ -217,3 +259,4 @@ print(
         ["province", "region", "hall_name", "latitude", "longitude"]
     ].to_string(index=False)
 )
+
