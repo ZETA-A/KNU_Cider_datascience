@@ -1,13 +1,14 @@
+import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
+
 from preprocess.count_terminals import count_terminals
-from preprocess.regions import load_regions
 from preprocess.save_data import save_data
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 RAW_DATA_DIR = BASE_DIR / "data" / "raw"
 PROCESSED_DIR = BASE_DIR / "data" / "processed"
-REGION_FILE = RAW_DATA_DIR / "region_codes.csv"
 BUS_FILE = PROCESSED_DIR / "bus_terminal.csv"
 
 
@@ -17,9 +18,7 @@ def main():
         exist_ok=True,
     )
 
-    regions, *_ = load_regions(REGION_FILE)
-    result = count_terminals(RAW_DATA_DIR / "kakao_terminals_raw.csv", regions)
-
+    result = count_terminals(RAW_DATA_DIR / "kakao_terminals_raw.csv")
     save_data(result, BUS_FILE)
 
     print()

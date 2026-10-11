@@ -1,18 +1,12 @@
-from collect.kakao_client import resolve_region
+from collect.kakao_client import coord_to_region
 
 
-def fetch_kakao_terminals(
-    kakao,
-    regions,
-    code_to_name,
-    name_to_code,
-    sido_name_to_code,
-) -> list[dict]:
+def fetch_kakao_terminals(kakao, region_names) -> list[dict]:
     terminals = {}
 
-    for index, (_, region_name) in enumerate(regions, 1):
+    for index, name in enumerate(region_names, 1):
         for page in range(1, 4):
-            data = kakao.keyword(f"{region_name} 버스터미널", size=15, page=page)
+            data = kakao.keyword(f"{name} 버스터미널", size=15, page=page)
 
             for document in data.get("documents", []):
                 if "버스터미널" not in document.get("category_name", ""):
@@ -21,14 +15,7 @@ def fetch_kakao_terminals(
                 if place_id in terminals:
                     continue
 
-                code, region = resolve_region(
-                    kakao,
-                    document["x"],
-                    document["y"],
-                    code_to_name,
-                    name_to_code,
-                    sido_name_to_code,
-                )
+                sido, sigungu = coord_to_region(kakao, document["x"], document["y"])
                 terminals[place_id] = {
                     "id": place_id,
                     "place_name": document["place_name"],
@@ -37,15 +24,15 @@ def fetch_kakao_terminals(
                     "category_name": document.get("category_name", ""),
                     "x": document["x"],
                     "y": document["y"],
-                    "region_code": code or "",
-                    "region": region or "",
+                    "kakao_sido": sido,
+                    "kakao_sigungu": sigungu,
                 }
 
             if data.get("meta", {}).get("is_end", True):
                 break
 
         if index % 50 == 0:
-            print(f"[KAKAO] {index}/{len(regions)}개 지역, 누적 터미널 {len(terminals)}개")
+            print(f"[KAKAO] {index}/{len(region_names)}개 지역, 누적 터미널 {len(terminals)}개")
             kakao.save()
 
     kakao.save()
