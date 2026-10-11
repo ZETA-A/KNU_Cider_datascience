@@ -3,11 +3,11 @@ import pandas as pd
 import geopandas as gpd
 import admdongkor as adk
 
-# 파일 경로
+
 base = "preprocessing/highway_ic/data"
 region_base = "preprocessing/region_code/data/processed"
 
-# 전국 229개 지역 코드
+
 regions_229 = pd.read_csv(
     f"{region_base}/region_codes.csv",
     dtype={"region_code": str},
@@ -20,14 +20,14 @@ crosswalk = pd.read_csv(
     encoding="utf-8-sig"
 )
 
-# 기존 OSM 청사 후보
+
 halls = gpd.read_file(f"{base}/raw/city_halls_extended.geojson")
 
 halls = halls[
     halls["name"].fillna("").str.contains("시청|군청|구청")
 ].copy()
 
-# 행정구역 경계와 연결
+
 regions = adk.get("20251231", "sgg")
 halls = halls.to_crs(regions.crs)
 
@@ -47,14 +47,14 @@ joined = joined.merge(
     how="left"
 )
 
-# 지역명 연결
+
 joined = joined.merge(
     regions_229[["region_code", "province", "region"]],
     on="region_code",
     how="left"
 )
 
-# 지역명과 정확히 일치하는 청사 후보
+
 joined["expected_name"] = joined["region"] + "청"
 
 exact = joined[
@@ -62,7 +62,7 @@ exact = joined[
     == joined["expected_name"]
 ].copy()
 
-# 지역명과 다르게 등록된 청사 후보
+
 special_names = {
     ("부산광역시", "동구"): "부산 동구청",
     ("광주광역시", "서구"): "광주광역시 서구청",
@@ -86,7 +86,7 @@ for (province, region), hall_name in special_names.items():
 
 special = pd.concat(special_parts, ignore_index=True)
 
-# 옹진군청은 미추홀구에 있어 이름으로 별도 연결
+
 ongjin_code = regions_229.loc[
     (regions_229["province"] == "인천광역시")
     & (regions_229["region"] == "옹진군"),
@@ -98,10 +98,10 @@ ongjin["region_code"] = ongjin_code
 ongjin["province"] = "인천광역시"
 ongjin["region"] = "옹진군"
 
-# 기존 후보 합치기
+
 osm = pd.concat([exact, special, ongjin], ignore_index=True)
 
-# 지역별 청사 후보 중복 확인
+
 duplicates = osm[
     osm.duplicated(subset=["region_code"], keep=False)
 ]
@@ -113,7 +113,7 @@ print(
     ].to_string(index=False)
 )
 
-# 중복 후보 간 거리 확인
+
 duplicates_geo = gpd.GeoDataFrame(
     duplicates,
     geometry="geometry",
@@ -143,7 +143,7 @@ for region_code, group in duplicates_geo.groupby("region_code"):
             "m"
         )
 
-# 같은 지역에 여러 후보가 있으면 우선 첫 번째 선택
+
 osm = osm.drop_duplicates(subset=["region_code"], keep="first")
 
 # 위도·경도로 변환
@@ -159,7 +159,7 @@ osm = osm[
      "latitude", "longitude", "source"]
 ].rename(columns={"name": "hall_name"})
 
-# 수동 확인한 청사 좌표
+
 manual = pd.read_csv(
     f"{base}/raw/manual_city_halls.csv",
     encoding="utf-8-sig"
@@ -179,11 +179,11 @@ manual = manual[
      "latitude", "longitude", "source"]
 ]
 
-# 수동 좌표 우선 적용
+
 combined = pd.concat([manual, osm], ignore_index=True)
 combined = combined.drop_duplicates(subset=["region_code"], keep="first")
 
-# 229개 지역에 맞춰 정렬
+
 result = regions_229[["region_code", "province", "region"]].merge(
     combined[
         ["region_code", "hall_name", "latitude", "longitude", "source"]
@@ -197,7 +197,7 @@ print("청사 좌표 확보:", result["latitude"].notna().sum())
 print("청사 좌표 누락:", result["latitude"].isna().sum())
 print("중복 지역 코드:", result["region_code"].duplicated().sum())
 
-# 좌표가 누락된 지역 출력
+
 print("\n좌표가 누락된 지역:")
 print(
     result[result["latitude"].isna()][
@@ -205,14 +205,14 @@ print(
     ].to_string(index=False)
 )
 
-# 검증 전 결과를 별도 파일로 저장
+
 result.to_csv(
     f"{base}/processed/city_halls_coordinates_draft.csv",
     index=False,
     encoding="utf-8-sig"
 )
 
-# 청사 좌표가 실제 담당 행정구역 안에 있는지 확인
+
 hall_points = gpd.GeoDataFrame(
     result.copy(),
     geometry=gpd.points_from_xy(
@@ -222,7 +222,7 @@ hall_points = gpd.GeoDataFrame(
     crs="EPSG:4326"
 ).to_crs(regions.crs)
 
-# 지역별 행정구역 경계 만들기
+
 boundaries = regions[["sggcd", "geometry"]].merge(
     crosswalk[["source_region_code", "region_code"]],
     left_on="sggcd",
@@ -232,7 +232,7 @@ boundaries = regions[["sggcd", "geometry"]].merge(
 
 boundaries = boundaries.dissolve(by="region_code")
 
-# 청사가 해당 지역 안에 있는지 확인
+
 hall_points = hall_points.merge(
     boundaries[["geometry"]].rename(
         columns={"geometry": "region_geometry"}

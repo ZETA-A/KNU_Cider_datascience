@@ -2,10 +2,8 @@
 import pandas as pd
 import numpy as np
 
-# 파일 경로
 base = "preprocessing/highway_ic/data"
 
-# IC 원본 데이터 불러오기
 ic = pd.read_csv(
     f"{base}/raw/ETC_AI_05_02_915616.csv",
     encoding="cp949"
@@ -13,19 +11,16 @@ ic = pd.read_csv(
 
 ic.columns = ic.columns.str.strip()
 
-# 고속도로 IC만 추출 (JC 제외)
 ic = ic[
     ic["IC/JC명"].str.endswith("IC", na=False)
 ].copy()
 
-# 시군구청 좌표 불러오기
 halls = pd.read_csv(
     f"{base}/processed/city_halls_coordinates_draft.csv",
     dtype={"region_code": str},
     encoding="utf-8-sig"
 )
 
-# Haversine 공식: 두 좌표 사이의 직선거리(km)
 def haversine(lat1, lon1, lat2, lon2):
     radius = 6371.0088
 
@@ -46,7 +41,6 @@ def haversine(lat1, lon1, lat2, lon2):
     return 2 * radius * np.arcsin(np.sqrt(np.clip(a, 0, 1)))
 
 
-# 각 시군구청에서 가장 가까운 IC 거리 계산
 results = []
 
 for _, hall in halls.iterrows():
@@ -70,7 +64,6 @@ for _, hall in halls.iterrows():
 
 result = pd.DataFrame(results)
 
-# 결과 검증
 print("전체 지역 수:", len(result))
 print("거리 결측값:", result["nearest_ic_km"].isna().sum())
 print("지역 코드 중복:", result["region_code"].duplicated().sum())
@@ -84,7 +77,6 @@ print(
     ).head(10).to_string(index=False)
 )
 
-# 결과 저장
 result.to_csv(
     f"{base}/processed/nearest_ic_distance.csv",
     index=False,
