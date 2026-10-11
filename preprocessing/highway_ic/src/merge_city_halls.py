@@ -146,7 +146,7 @@ for region_code, group in duplicates_geo.groupby("region_code"):
 
 osm = osm.drop_duplicates(subset=["region_code"], keep="first")
 
-# 위도·경도로 변환
+
 osm = gpd.GeoDataFrame(osm, geometry="geometry", crs=regions.crs)
 osm = osm.to_crs("EPSG:4326")
 
