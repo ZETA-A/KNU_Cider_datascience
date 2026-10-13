@@ -2,11 +2,13 @@ import os
 import time
 from datetime import datetime, timedelta
 from pathlib import Path
+from dotenv import load_dotenv
+load_dotenv()
 
 import pandas as pd
 import requests
 
-SERVICE_KEY = os.environ.get("TRAIN_API_KEY", "8fec7427e896be8774780c66b99f8ccaa988f5a7018fee1a68e6d8bb8e65ca60")
+SERVICE_KEY = os.environ.get("TRAIN_API_KEY")
 BASE_URL = "https://apis.data.go.kr/1613000/TrainInfo"
 BASE_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = BASE_DIR / "data" / "raw"
