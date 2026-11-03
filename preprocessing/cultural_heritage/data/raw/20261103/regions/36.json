@@ -1,0 +1,1 @@
+{"url": "https://www.khs.go.kr/common/heritage/selectSearchGugunCdOpenApi.jsp", "params": {"ccbaCtcd": "36"}, "collected_at": "2026-11-03T15:04:53.891237+09:00", "xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n<result>\r\n<msg>시도코드를 확인해주세요.</msg>\r\n<ccbaCtcd>36</ccbaCtcd>\r\n\r\n</result>\r\n\r\n\r\n\r\n"}

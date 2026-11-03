@@ -1,0 +1,33 @@
+{
+  "source_records": 17959,
+  "excluded_duplicate_parent_records": 1,
+  "reviewed_region_records": 47,
+  "unmapped_relevant_records": 0,
+  "unmapped_active_or_uncertain_by_year": {
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+  },
+  "cultural_records": 15677,
+  "natural_records": 1316,
+  "intangible_records": 922,
+  "unclassified_or_legacy_records": 43,
+  "linked_cultural_records": 15634,
+  "unmapped_cultural_records": 43,
+  "cultural_records_with_unknown_dates": 1,
+  "cultural_records_with_inconsistent_dates": 1,
+  "cultural_records_with_partial_dates": 11,
+  "uncertain_classification_records": 34,
+  "annual_rows": 687,
+  "region_count": 229,
+  "status_counts": {
+    "reconstructed_from_current_records": 670,
+    "unknown_heritage_classification": 11,
+    "unknown_designation_interval": 6
+  },
+  "annual_known_active": {
+    "2023": 13670,
+    "2024": 13856,
+    "2025": 14042
+  }
+}

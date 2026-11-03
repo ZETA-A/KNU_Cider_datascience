@@ -1,0 +1,14 @@
+{
+  "regions": {
+    "source": "/Users/seunghyeonkim/Documents/git/KNU_Cider_datascience/preprocessing/region_code/data/processed/region_codes.csv",
+    "sha256": "2ff4319a7478b146658b864abefd2cdf2201066a64a80647a76b3c59b9ac8518"
+  },
+  "crosswalk": {
+    "source": "/Users/seunghyeonkim/Documents/git/KNU_Cider_datascience/preprocessing/region_code/data/processed/region_crosswalk.csv",
+    "sha256": "2138c060f1355799ab041db9eeba6aa32069f4c63233cccf593f44b56b7dec46"
+  },
+  "legal": {
+    "source": "/Users/seunghyeonkim/Documents/git/KNU_Cider_datascience/preprocessing/region_code/data/raw/legal_region_codes.txt",
+    "sha256": "962fd4cdfb6ccf2887b745eb97db55f71112b9f9a32c1f8fbd7692fb069b1df0"
+  }
+}
