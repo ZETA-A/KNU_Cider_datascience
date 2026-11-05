@@ -1,0 +1,15 @@
+{
+  "completed_at": "2026-11-03T15:22:38.353080+09:00",
+  "collection_date": "20261103",
+  "records": 17959,
+  "detailed_records": 16063,
+  "excluded_without_detail": 1896,
+  "files": {
+    "kind_codes.csv": "32e2a730686e9711aa29a00059eb9a15e58f9fb5c612e8f2db9f37322bbe38bf",
+    "province_codes.csv": "90f1a65c214c2bdc3a89a5c45ce5a3cf5533367f27ea480f62137fd36eb5a449",
+    "region_codes.csv": "5855eabdd0502600179d97140f0276f4f09fb715efb58cc59143a6b60278f69a",
+    "heritage_list.csv": "e1c0604c9312a176536a9efa5fc5ecf1e79bb3462c6cf4739d76e517ceda5619",
+    "heritage_details.csv": "15b2f0d7047d173372b5a81e63e218d4378b9227c27371fae65c0b0585a92b2a",
+    "details.jsonl": "5059f1eb74263565ca624bd035673cce47b6f3a56d8382b17d22db3ff71a7dd9"
+  }
+}
