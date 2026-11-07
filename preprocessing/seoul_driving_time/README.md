@@ -1,48 +1,121 @@
-# 서울 기준 자동차 이동시간 전처리
+# 서울 기준 전국 시군구 자동차 이동시간 전처리
 
-## 데이터 출처
-- 카카오모빌리티 자동차 길찾기 API
-- 시군구청 좌표: highway_ic 전처리에서 수집한 좌표 데이터
-- 지역 코드: 공통 시군구 코드 229개 (2025-12-31 기준)
+## 1. 개요
 
-## 전처리 방법
-서울시청 인근을 출발지, 각 시군구청을 목적지로 설정하여 자동차 예상 이동시간과 도로거리를 수집했습니다.
+서울시청에서 전국 229개 시군구청까지의 자동차 예상 이동시간과 도로거리를 수집한 데이터입니다.
 
-- 전체 지역: 229개
-- 경로 조회 성공: 226개
-- 자동차만으로 이동할 수 없는 지역: 3개 (제주시, 서귀포시, 울릉군)
-- 이동시간 단위: 분
-- 도로거리 단위: km
+관광객 방문 현황과 교통 접근성의 관계를 분석하기 위해 작성했으며, openrouteservice(ORS)의 자동차 길찾기 API를 활용했습니다.
 
-## 실행 방법
+## 2. 데이터 출처
 
-필요 라이브러리:
-- pandas
-- requests
-- python-dotenv
+- 경로 계산 서비스: openrouteservice (ORS)
+- 도로망 데이터: OpenStreetMap (OSM)
+- 경로 탐색 방식: `driving-car`
+- 출발지: 서울시청 (경도 126.9784, 위도 37.5666)
+- 도착지: 전국 229개 시군구청 좌표
+- 수집 시점: CSV의 `collected_at` 컬럼 참조
 
-카카오 REST API 키를 발급받고 `seoul_driving_time/.env` 파일에 다음과 같이 입력합니다.
+ORS는 도로망을 기반으로 예상 이동시간을 계산하며, 실시간 교통 상황을 반영한 이동시간과는 차이가 있을 수 있습니다.
 
-KAKAO_REST_API_KEY=본인의_API_키
+## 3. 파일 구성
 
-프로젝트 최상위 폴더에서 실행합니다.
+```text
+seoul_driving_time/
+├── README.md
+├── data/
+│   ├── raw/
+│   │   └── city_halls_coordinates.csv
+│   └── processed/
+│       └── seoul_driving_time_ors.csv
+└── src/
+    └── collect_ors_driving_time.py
+```
 
-py preprocessing/seoul_driving_time/src/collect_driving_time.py
+- `city_halls_coordinates.csv`: 시군구 코드 및 시군구청 좌표
+- `collect_ors_driving_time.py`: ORS API를 이용한 자동차 이동시간 수집 코드
+- `seoul_driving_time_ors.csv`: 시군구별 자동차 이동시간과 도로거리 결과
 
-## 결과 파일
-data/processed/seoul_driving_time.csv
+API 키는 `.env` 파일에서 관리하며 GitHub에 업로드하지 않습니다.
 
-주요 컬럼:
-- region_code: 지역 코드
-- province: 시도
-- region: 시군구
-- driving_minutes: 예상 자동차 이동시간(분)
-- driving_km: 도로거리(km)
-- status: 경로 조회 상태
-- collected_at: 조회 시각
+## 4. 전처리 결과
 
-## 한계
-- 자동차 이동시간은 조회 시각과 교통 상황에 따라 달라질 수 있습니다.
-- 시군구청을 기준으로 계산했기 때문에 개별 관광지까지의 이동시간과는 차이가 있습니다.
-- 옹진군청은 인천 미추홀구에 있어 옹진군 관할 섬까지의 이동시간을 나타내지 않습니다.
-- API 응답 데이터의 저장 및 외부 공유는 제공자의 이용 조건을 확인해야 합니다.
+| 구분 | 지역 수 |
+|---|---:|
+| 전체 시군구 | 229 |
+| 자동차 이동시간 수집 성공 | 226 |
+| 육로 이동 불가 | 3 |
+| 조회 실패 | 0 |
+| 시군구 코드 중복 | 0 |
+
+제주시, 서귀포시, 울릉군은 서울에서 자동차만으로 직접 이동할 수 없어 `not_drivable`로 처리했습니다.
+
+성공적으로 수집한 226개 지역의 이동시간 및 도로거리에는 결측값이 없습니다.
+
+## 5. 결과 데이터 컬럼
+
+| 컬럼명 | 설명 |
+|---|---|
+| `region_code` | 시군구 코드 |
+| `province` | 시도명 |
+| `region` | 시군구명 |
+| `driving_minutes` | 서울시청에서 해당 시군구청까지의 예상 자동차 이동시간(분) |
+| `driving_km` | 자동차 경로의 도로거리(km) |
+| `status` | 조회 상태 |
+| `collected_at` | API 조회 일시 |
+
+`status` 값은 다음과 같습니다.
+
+- `success`: 이동시간 및 도로거리 조회 성공
+- `not_drivable`: 자동차만으로 직접 이동할 수 없는 지역
+- `failed`: API 조회 실패
+
+이동시간은 분 단위 소수점 첫째 자리, 도로거리는 km 단위 소수점 둘째 자리로 반올림했습니다.
+
+## 6. 분석 시 주의사항
+
+1. 이동시간은 서울시청에서 각 시군구청까지의 예상 자동차 이동시간이며, 해당 지역 전체의 관광 접근성을 직접 나타내지는 않습니다.
+2. 계산 결과에는 실시간 교통 체증, 출발 시간, 날씨, 도로 통제 등의 변동 요인이 충분히 반영되지 않을 수 있습니다.
+3. 옹진군은 실제 관할 도서 지역이 아니라 인천에 위치한 옹진군청까지의 이동시간으로 계산되었습니다.
+4. 신안군 등 도서 지역도 시군구청이 있는 지점까지의 경로를 기준으로 하며, 관할 지역 전체에 대한 접근성을 의미하지 않습니다.
+5. 제주시, 서귀포시, 울릉군의 결측 이동시간은 0분이 아니라 육로 직접 이동이 불가능함을 의미합니다.
+6. 개별 시군구청 좌표의 정확성과 실제 도로 접근 가능 여부는 추가적인 검증이 필요합니다.
+
+## 7. 실행 방법
+
+필요한 Python 라이브러리:
+
+```bash
+pip install pandas requests python-dotenv
+```
+
+`preprocessing/seoul_driving_time/.env` 파일에 ORS API 키를 설정합니다.
+
+```dotenv
+ORS_API_KEY=YOUR_API_KEY
+```
+
+프로젝트 최상위 디렉터리에서 다음 명령어를 실행합니다.
+
+```bash
+python preprocessing/seoul_driving_time/src/collect_ors_driving_time.py
+```
+
+스크립트는 기존 CSV에 저장된 성공 지역을 재요청하지 않으며, 미완료 지역을 이어서 수집합니다.
+
+## 8. 출처 및 라이선스
+
+경로 계산 결과는 openrouteservice에서 제공하며, 도로망 정보는 OpenStreetMap 데이터를 기반으로 합니다.
+
+- openrouteservice: https://openrouteservice.org/
+- openrouteservice 이용약관: https://openrouteservice.org/terms-of-service/
+- OpenStreetMap: https://www.openstreetmap.org/
+- OpenStreetMap 저작권 및 라이선스: https://www.openstreetmap.org/copyright
+- Creative Commons BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+출처 표기:
+
+> Routing results © openrouteservice by HeiGIT. Map data © OpenStreetMap contributors.
+
+ORS 운영진의 2026년 10월 안내에 따르면 API 결과에는 CC BY-SA 4.0 라이선스가 적용됩니다. 결과의 재사용 및 외부 배포 시 해당 라이선스와 서비스 이용약관을 준수해야 합니다.
+
+본 데이터는 대학 수업의 비상업적 관광 데이터 분석 프로젝트를 위해 수집되었습니다. 원본 API 응답에서 이동시간과 도로거리를 추출하고 단위를 변환해 CSV로 정리했습니다.
