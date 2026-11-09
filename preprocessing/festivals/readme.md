@@ -6,11 +6,10 @@
 
 ```bash
 python3 -m pip install -r requirements.txt
-python3 src/collect_region_codes.py
 python3 src/preprocess_festivals.py
 ```
 
-공식 코드표와 코드별 생성일·폐지일은 이미 `data/raw/legal_region_codes.txt`, `region_code_dates.csv`에 보존되어 있다. 갱신할 때만 `collect_region_codes.py`를 실행하면 된다. 이 다운로드에는 API 키가 필요하지 않다.
+공식 코드표와 코드별 생성일·폐지일은 공통 `../region_code/data/raw/legal_region_codes.txt`, `region_code_dates.csv`를 사용한다. 갱신할 때만 `python3 ../region_code/src/collect_region_codes.py`를 실행하면 된다. 이 다운로드에는 API 키가 필요하지 않다.
 ## 결과
 
 완료 파일은 `data/processed/festival_annual_2023_2025.csv` 하나다.
@@ -26,7 +25,7 @@ python3 src/preprocess_festivals.py
 
 ## 지역 연결
 
-[행정표준코드관리시스템](https://www.code.go.kr/stdcode/regCodeL.do)의 법정동 코드 전체자료를 사용한다. ZIP 원본·텍스트·출처·수집일을 `data/raw/code_snapshots/`와 `region_code_source.json`에 보존한다.
+[행정표준코드관리시스템](https://www.code.go.kr/stdcode/regCodeL.do)의 법정동 코드 전체자료를 사용한다. 공식 원본과 수집 이력은 공통 `../region_code/data/raw/`에서 관리한다.
 
 세 연도를 **2025-12-31 기준**으로 통일한다. 기준일은 실행 파일의 `REGION_REFERENCE_DATE`에 고정한다. 생성일·폐지일로 당시 유효한 코드를 선택한 후 일반구를 상위 시로 합산한 `data/raw/region_reference_2025.csv`를 만든다. 이 기준에는 229개 지역이 있으며, 결과의 모든 코드가 이 표 안에 있는지 검증한다.
 
