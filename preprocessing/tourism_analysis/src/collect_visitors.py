@@ -7,7 +7,7 @@ from collect.collect_all import collect_all
 from collect.merge_monthly_files import merge_monthly_files
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-ENV_PATH = BASE_DIR / ".env"
+ENV_PATH = BASE_DIR.parent / ".env"
 RAW_DATA_DIR = BASE_DIR / "data" / "raw"
 MONTHLY_DATA_DIR = RAW_DATA_DIR / "monthly"
 RAW_FILE = RAW_DATA_DIR / "visitor_raw_2023_2025.csv"
