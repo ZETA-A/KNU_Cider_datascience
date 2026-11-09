@@ -8,7 +8,7 @@ from functions.stations import collect_station_metadata, build_stations
 from functions.region_points import collect_region_coordinates
 
 RAW_DIR = BASE_DIR / 'data' / 'raw'
-ENV_FILE = BASE_DIR / '.env'
+ENV_FILE = BASE_DIR.parent / '.env'
 CODE_FILE = BASE_DIR.parent / 'region_code' / 'data' / 'processed' / 'region_crosswalk.csv'
 YEARS = (2023, 2024, 2025)
 
