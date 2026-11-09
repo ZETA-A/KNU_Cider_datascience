@@ -14,7 +14,7 @@ from functions.save_data import save_data
 REFERENCE_DATE = '20261103'
 RAW_DIR = BASE_DIR / 'data' / 'raw' / REFERENCE_DATE
 CODE_DIR = BASE_DIR.parent / 'region_code' / 'data' / 'processed'
-KAKAO_ENV = BASE_DIR.parent / 'public_transit' / '.env'
+KAKAO_ENV = BASE_DIR.parent / '.env'
 OUTPUT_FILE = BASE_DIR / 'data' / 'processed' / 'seoul_bound_buses.csv'
 
 

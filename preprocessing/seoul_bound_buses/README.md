@@ -10,9 +10,9 @@ python preprocessing/seoul_bound_buses/src/collect_seoul_bound_buses.py
 python preprocessing/seoul_bound_buses/src/preprocess_seoul_bound_buses.py
 ```
 
-`.env`에 `TAGO_SERVICE_KEY`의 Decoding 값을 설정하고 두 서비스 모두 활용승인을 받습니다. 서비스별 키가 다르면 `TAGO_EXPRESS_BUS_SERVICE_KEY`, `TAGO_INTERCITY_BUS_SERVICE_KEY`를 사용합니다.
+`preprocessing/.env`에 `TAGO_SERVICE_KEY`의 Decoding 값을 설정하고 두 서비스 모두 활용승인을 받습니다. 서비스별 키가 다르면 `TAGO_EXPRESS_BUS_SERVICE_KEY`, `TAGO_INTERCITY_BUS_SERVICE_KEY`를 사용합니다.
 
-수집 기준일은 실행 당일입니다. 전처리 파일의 `REFERENCE_DATE`도 같은 날짜로 맞춥니다. 주소 보완에는 기존 `../public_transit/.env`의 `KAKAO_REST_API_KEY`를 사용하며 `KAKAO_ENV`로 경로를 변경할 수 있습니다.
+수집 기준일은 실행 당일입니다. 전처리 파일의 `REFERENCE_DATE`도 같은 날짜로 맞춥니다. 주소 보완에는 공통 `preprocessing/.env`의 `KAKAO_REST_API_KEY`를 사용하며 `KAKAO_ENV`로 경로를 변경할 수 있습니다.
 
 ## 입력·출력
 

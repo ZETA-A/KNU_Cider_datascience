@@ -1,4 +1,5 @@
 import json
+import os
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -11,6 +12,8 @@ def fetch_places(query, path, key):
         if saved['query'] != query:
             raise ValueError('장소 검색 캐시 조건 불일치')
         return saved
+    if os.getenv('PREPROCESSING_OFFLINE') == '1':
+        raise FileNotFoundError('터미널 주소 캐시 없음. 수집·주소 보완을 별도로 실행하세요.')
     try:
         response = requests.get('https://dapi.kakao.com/v2/local/search/keyword.json', headers={'Authorization': f'KakaoAK {key}'}, params={'query': query, 'size': 15}, timeout=30)
         if response.status_code != 200:

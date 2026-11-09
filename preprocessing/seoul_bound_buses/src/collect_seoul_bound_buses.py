@@ -16,7 +16,7 @@ MAX_CALLS_PER_SERVICE_PER_DAY = 9500
 
 
 def main():
-    client = TagoClient(read_keys(BASE_DIR / '.env'), RAW_DIR, MAX_CALLS_PER_SERVICE_PER_DAY)
+    client = TagoClient(read_keys(BASE_DIR.parent / '.env'), RAW_DIR, MAX_CALLS_PER_SERVICE_PER_DAY)
     tables = collect_code_tables(client)
     save_data(pd.concat(tables.values(), ignore_index=True), RAW_DIR / 'terminals.csv')
     records, pairs = collect_schedules(client, tables, REFERENCE_DATE, WORKERS)
