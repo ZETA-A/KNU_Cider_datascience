@@ -6,4 +6,4 @@ preprocessing/**/data/raw/
 preprocessing/**/data/processed/
 preprocessing/**/data
 /preprocessing/.env
-/preprocessing/result/
+/preprocessing/result/archive/

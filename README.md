@@ -13,7 +13,7 @@ preprocessing/                 # 데이터 수집·전처리
 ├── main.py                    # 전처리 실행·최종 CSV 취합
 ├── .env.example               # 공통 API 키 설정 예시
 ├── functions/                 # 실행 목록·결과 복사 함수
-├── result/                    # 취합된 최종 CSV (로컬 생성)
+├── result/                    # 취합된 최종 CSV
 ├── accommodations/            # 숙박업소 연말 추정치·신규·폐업·업태별 수 — ZETA-A
 ├── bus_terminal/              # 시군구별 버스 터미널 수 — mausike
 ├── business_establishments/   # 2023~2024년 사업체 총수·산업 대분류별 수 — ZETA-A
@@ -56,6 +56,6 @@ preprocessing/                 # 데이터 수집·전처리
 
 저장소 루트에서 `python3 preprocessing/main.py`를 실행합니다. 최종 CSV가 있으면 바로 `preprocessing/result/`에 복사하고, 없으면 해당 폴더의 기존 전처리를 실행합니다. 원본 누락·실패는 표시한 뒤 다음 모듈을 진행하며, 마지막에 처리 결과를 출력합니다. 일부 모듈만 처리하려면 `python3 preprocessing/main.py population weather`처럼 폴더명을 지정합니다.
 
-각 모듈의 종속성은 해당 `requirements.txt`를 사용합니다. API 키는 `preprocessing/.env.example`을 참고해 `preprocessing/.env`에 설정합니다. 기존 로컬 키는 공통 파일에 옮겼으며 수집 코드도 이 경로를 읽습니다. 키 값과 `result/`는 Git에서 제외합니다.
+각 모듈의 종속성은 해당 `requirements.txt`를 사용합니다. API 키는 `preprocessing/.env.example`을 참고해 `preprocessing/.env`에 설정합니다. 기존 로컬 키는 공통 파일에 옮겼으며 수집 코드도 이 경로를 읽습니다. 키 값과 `result/archive/`는 Git에서 제외하고, `result/`의 최종 CSV는 저장소에 포함합니다.
 
 API 재수집은 각 모듈의 수집 코드를 별도로 실행합니다. 수집·전처리가 합쳐진 `public_transit`, `seoul_driving_time`은 기존 결과만 취합하고 없으면 별도 실행을 안내합니다. 검토용 CSV는 취합하지 않으며, 기존 원본·결과는 유지합니다. 취합본이 바뀌거나 원본 결과가 사라지면 이전 취합본은 `result/archive/`에 보관합니다. 누락·실패가 있으면 종료 코드는 1이며 성공한 결과는 정상적으로 복사됩니다.
