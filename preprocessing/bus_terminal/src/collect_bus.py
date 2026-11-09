@@ -10,7 +10,7 @@ from preprocess.save_data import save_data
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 REPO_DIR = Path(__file__).resolve().parents[3]
-ENV_PATH = BASE_DIR / ".env"
+ENV_PATH = BASE_DIR.parent / ".env"
 RAW_DATA_DIR = BASE_DIR / "data" / "raw"
 INTERIM_DIR = BASE_DIR / "data" / "interim"
 REGION_FILE = REPO_DIR / "preprocessing" / "region_code" / "data" / "processed" / "region_codes.csv"

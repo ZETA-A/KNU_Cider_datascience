@@ -2,7 +2,7 @@
 
 ## 사용방법
 
-[카카오 개발자](https://developers.kakao.com)에서 REST API 키를 발급하고 `.env`에 `KAKAO_REST_API`를 설정한다. 시군구 코드는 공통 모듈 `preprocessing/region_code`의 코드표(`region_codes.csv`, `region_crosswalk.csv`)를 사용하므로 해당 모듈이 저장소에 있어야 한다.
+[카카오 개발자](https://developers.kakao.com)에서 REST API 키를 발급하고 `preprocessing/.env`에 `KAKAO_REST_API`를 설정한다. 시군구 코드는 공통 모듈 `preprocessing/region_code`의 코드표(`region_codes.csv`, `region_crosswalk.csv`)를 사용하므로 해당 모듈이 저장소에 있어야 한다.
 
 저장소 루트에서 실행한다.
 
