@@ -7,7 +7,7 @@ from collect.collect_all import collect_all
 from collect.save_raw_data import save_raw_data
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-ENV_PATH = BASE_DIR / ".env"
+ENV_PATH = BASE_DIR.parent / ".env"
 RAW_DATA_DIR = BASE_DIR / "data" / "raw"
 RAW_FILE = RAW_DATA_DIR / "tourism_resource_raw.csv"
 
