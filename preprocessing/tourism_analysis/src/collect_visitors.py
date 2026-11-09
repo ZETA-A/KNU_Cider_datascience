@@ -16,7 +16,7 @@ URL = (
     "https://apis.data.go.kr/"
     "B551011/DataLabService/locgoRegnVisitrDDList"
 )
-NUM_OF_ROWS = 1000
+NUM_OF_ROWS = 5000
 START_YEAR = 2023
 END_YEAR = 2025
 

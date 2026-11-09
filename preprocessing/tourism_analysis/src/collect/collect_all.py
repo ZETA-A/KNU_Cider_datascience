@@ -38,4 +38,4 @@ def collect_all(
             except Exception as error:
                 print()
                 print(f"{year}-{month:02d} 수집 실패")
-                print(error)
+                raise RuntimeError(f"{year}-{month:02d} 수집을 완료하지 못했습니다.") from None
