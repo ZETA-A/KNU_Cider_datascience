@@ -12,7 +12,7 @@ BASE = Path("preprocessing/seoul_driving_time")
 INPUT = BASE / "data/raw/city_halls_coordinates.csv"
 OUTPUT = BASE / "data/processed/seoul_driving_time_ors.csv"
 
-load_dotenv(BASE / ".env")
+load_dotenv(BASE.parent / ".env")
 API_KEY = os.getenv("ORS_API_KEY")
 
 if not API_KEY:
