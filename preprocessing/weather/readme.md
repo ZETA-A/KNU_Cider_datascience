@@ -1,6 +1,6 @@
 # 평균기온·강수량·강수일수
 
-저장소 루트에서 실행한다. `.env`의 `SERVICE_KEY`에 [ASOS 일자료 서비스](https://www.data.go.kr/data/15059093/openapi.do) 인증키를 설정한다.
+저장소 루트에서 실행한다. `preprocessing/.env`의 `SERVICE_KEY`에 [ASOS 일자료 서비스](https://www.data.go.kr/data/15059093/openapi.do) 인증키를 설정한다.
 
 ```bash
 python3 -m pip install -r preprocessing/weather/requirements.txt

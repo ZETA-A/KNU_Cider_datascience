@@ -42,4 +42,8 @@ def collect_month(
 
         page_no += 1
 
+    if len(records) != int(body["totalCount"]):
+        raise ValueError(f"{year}-{month:02d}: 전체 페이지 수집 건수 불일치")
+    if not records:
+        raise ValueError(f"{year}-{month:02d}: 방문자 응답이 비어 있습니다.")
     return pd.DataFrame(records)

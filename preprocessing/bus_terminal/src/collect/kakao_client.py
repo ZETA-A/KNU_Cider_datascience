@@ -50,8 +50,8 @@ class CachedKakao:
 
             response.raise_for_status()
 
-        self.cache[key] = {}
-        return {}
+        self.save()
+        raise RuntimeError("카카오 요청 한도 초과. 저장된 캐시로 다시 실행하세요.")
 
     def keyword(self, query: str, size: int = 15, page: int = 1) -> dict:
         return self.get(KEYWORD_URL, {"query": query, "size": size, "page": page})

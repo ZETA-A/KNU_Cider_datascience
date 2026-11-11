@@ -88,7 +88,7 @@ API 키는 `.env` 파일에서 관리하며 GitHub에 업로드하지 않습니�
 pip install pandas requests python-dotenv
 ```
 
-`preprocessing/seoul_driving_time/.env` 파일에 ORS API 키를 설정합니다.
+`preprocessing/.env` 파일에 ORS API 키를 설정합니다.
 
 ```dotenv
 ORS_API_KEY=YOUR_API_KEY

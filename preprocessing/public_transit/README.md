@@ -9,7 +9,7 @@ pip install -r preprocessing/public_transit/requirements.txt
 python preprocessing/public_transit/src/collect_public_transit.py
 ```
 
-`.env`에 `KAKAO_REST_API_KEY`를 설정합니다. 카카오맵 API 사용 설정이 필요합니다.
+`preprocessing/.env`에 `KAKAO_REST_API_KEY`를 설정합니다. 카카오맵 API 사용 설정이 필요합니다.
 
 ## 입력·출력
 

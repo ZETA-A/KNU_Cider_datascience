@@ -1,15 +1,18 @@
 import os
+import hashlib
+import json
 import time
 from datetime import datetime, timedelta
 from pathlib import Path
 from dotenv import load_dotenv
-load_dotenv()
+load_dotenv(Path(__file__).resolve().parents[2] / ".env")
 
 import pandas as pd
 import requests
 
 SERVICE_KEY = os.environ.get("TRAIN_API_KEY")
 BASE_URL = "https://apis.data.go.kr/1613000/TrainInfo"
+SESSION = requests.Session()
 BASE_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = BASE_DIR / "data" / "raw"
 OUT_PATH = RAW_DIR / "station_rail_raw.csv"
@@ -28,13 +31,34 @@ class QuotaExceeded(Exception):
 def call_api(endpoint, params):
     global _printed_keys
     params = {"serviceKey": SERVICE_KEY, "_type": "json", **params}
-    text = ""
+    query = {name: value for name, value in params.items() if name != "serviceKey"}
+    fingerprint = hashlib.sha256(json.dumps(query, sort_keys=True).encode()).hexdigest()
+    cache = RAW_DIR / "responses" / TRAVEL_DATE / f"{endpoint}_{fingerprint}.json"
     try:
-        r = requests.get(f"{BASE_URL}/{endpoint}", params=params, timeout=15)
-        text = r.text
-        if "LIMITED_NUMBER_OF_SERVICE_REQUESTS" in text or "returnReasonCode>22<" in text:
-            raise QuotaExceeded(text[:300])
-        res = r.json()
+        if cache.exists():
+            res = json.loads(cache.read_text())["response"]
+        else:
+            for attempt in range(3):
+                try:
+                    r = SESSION.get(f"{BASE_URL}/{endpoint}", params=params, timeout=15)
+                    if r.status_code in (429, 500, 502, 503, 504) and attempt < 2:
+                        time.sleep(1)
+                        continue
+                    break
+                except requests.RequestException:
+                    if attempt == 2:
+                        raise
+                    time.sleep(1)
+            if "LIMITED_NUMBER_OF_SERVICE_REQUESTS" in r.text or "returnReasonCode>22<" in r.text:
+                raise QuotaExceeded("열차정보 서비스 호출 한도 초과")
+            time.sleep(0.05)
+            r.raise_for_status()
+            res = r.json()
+            if res.get("response", {}).get("header", {}).get("resultCode") == "00":
+                cache.parent.mkdir(parents=True, exist_ok=True)
+                cache.write_text(json.dumps({"request": {"endpoint": endpoint, "params": query},
+                                             "collected_at": datetime.now().astimezone().isoformat(),
+                                             "response": res}, ensure_ascii=False), encoding="utf-8")
         if "response" not in res:
             return False, []
         header = res["response"].get("header", {})
@@ -50,11 +74,21 @@ def call_api(endpoint, params):
         if not _printed_keys and endpoint == "GetStrtpntAlocFndTrainInfo" and items:
             print("[필드명 확인]", list(items[0].keys()))
             _printed_keys = True
+        if endpoint == "GetStrtpntAlocFndTrainInfo" and int(params.get("pageNo", 1)) == 1:
+            total = int(body.get("totalCount", len(items)))
+            rows = int(params.get("numOfRows", 100))
+            for page in range(2, (total + rows - 1) // rows + 1) if len(items) < total else []:
+                ok, extra = call_api(endpoint, {**query, "pageNo": page})
+                if not ok:
+                    return False, []
+                items.extend(extra)
+            if len(items) != total:
+                raise ValueError("열차 시간표 전체 페이지 건수 불일치")
         return True, items
     except QuotaExceeded:
         raise
     except Exception as e:
-        print(f"[ERR] {endpoint}: {e} / {text[:150]}")
+        print(f"[ERR] {endpoint}: {type(e).__name__}")
         return False, []
 
 
@@ -94,7 +128,9 @@ def collect_stations():
         while True:
             ok, items = call_api("GetCtyAcctoTrainSttnList", {
                 "cityCode": c["citycode"], "numOfRows": 100, "pageNo": page})
-            if not ok or not items:
+            if not ok:
+                raise RuntimeError(f"{c['cityname']} 기차역 목록 조회 실패")
+            if not items:
                 break
             for it in items:
                 if it["nodeid"] in seen:
@@ -132,7 +168,6 @@ def main():
                     ok, trains = call_api("GetStrtpntAlocFndTrainInfo", {
                         "depPlaceId": dep, "arrPlaceId": arr,
                         "depPlandTime": TRAVEL_DATE, "numOfRows": 100, "pageNo": 1})
-                    time.sleep(0.05)
                     if not ok:
                         all_ok = False
                         continue

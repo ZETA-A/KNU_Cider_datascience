@@ -20,7 +20,7 @@ def main():
     reference = pd.read_csv(CODE_DIR / 'region_codes.csv', dtype=str, keep_default_na=False)
     if reference.region_code.duplicated().any():
         raise ValueError('공통 지역 코드 중복')
-    client = KakaoClient(read_key(BASE_DIR / '.env'), RAW_DIR, MAX_CALLS_PER_API_PER_DAY)
+    client = KakaoClient(read_key(BASE_DIR.parent / '.env'), RAW_DIR, MAX_CALLS_PER_API_PER_DAY)
     origin, halls = collect_halls(client, reference, CODE_DIR / 'region_crosswalk.csv')
     save_data(halls, RAW_DIR / 'city_halls.csv')
     result = collect_routes(client, origin, halls, RAW_DIR)
