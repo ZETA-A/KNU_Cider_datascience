@@ -7,7 +7,7 @@ RAW_PATH = BASE_DIR / "data" / "raw" / "station_rail_raw.csv"
 PROCESS_DIR = BASE_DIR / "data" / "process"
 OUT_PATH = PROCESS_DIR / "station_classification.csv"
 
-COLS = ["지역", "역이름", "KTX/SRT", "소요시간"]
+COLS = ["지역", "지역코드", "역이름", "KTX/SRT", "소요시간"]
 
 
 def main():
