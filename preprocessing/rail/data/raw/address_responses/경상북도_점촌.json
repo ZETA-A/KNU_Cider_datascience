@@ -1,0 +1,116 @@
+{
+  "query": "경상북도 점촌역",
+  "collected_at": "2026-11-20T03:07:05.771912+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 문경시 점촌동 49-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8508180",
+        "phone": "",
+        "place_name": "점촌역",
+        "place_url": "http://place.map.kakao.com/8508180",
+        "road_address_name": "경북 문경시 신흥로 170",
+        "x": "128.203389853517",
+        "y": "36.5954905423933"
+      },
+      {
+        "address_name": "경북 문경시 점촌동 164-7",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 택시",
+        "distance": "",
+        "id": "651836545",
+        "phone": "",
+        "place_name": "점촌역 택시승강장",
+        "place_url": "http://place.map.kakao.com/651836545",
+        "road_address_name": "",
+        "x": "128.202680758007",
+        "y": "36.5957391917461"
+      },
+      {
+        "address_name": "경북 문경시 점촌동 172-4",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "16497601",
+        "phone": "054-555-3391",
+        "place_name": "간이역 문경역점",
+        "place_url": "http://place.map.kakao.com/16497601",
+        "road_address_name": "경북 문경시 중앙6길 18",
+        "x": "128.201169647837",
+        "y": "36.5961545146418"
+      },
+      {
+        "address_name": "경북 문경시 점촌동 166-1",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > CU",
+        "distance": "",
+        "id": "19200692",
+        "phone": "054-555-9147",
+        "place_name": "CU 점촌역점",
+        "place_url": "http://place.map.kakao.com/19200692",
+        "road_address_name": "경북 문경시 신흥로 167",
+        "x": "128.202479811939",
+        "y": "36.5958962063339"
+      },
+      {
+        "address_name": "경북 문경시 점촌동 167-1",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페 > 커피전문점 > 이디야커피",
+        "distance": "",
+        "id": "1531428429",
+        "phone": "010-3773-2916",
+        "place_name": "이디야커피 문경점촌역점",
+        "place_url": "http://place.map.kakao.com/1531428429",
+        "road_address_name": "경북 문경시 신흥로 163",
+        "x": "128.20227582838518",
+        "y": "36.59564145494738"
+      },
+      {
+        "address_name": "경북 문경시 점촌동 269-14",
+        "category_group_code": "AD5",
+        "category_group_name": "숙박",
+        "category_name": "여행 > 숙박 > 게스트하우스",
+        "distance": "",
+        "id": "1966380759",
+        "phone": "0507-1328-2276",
+        "place_name": "여유",
+        "place_url": "http://place.map.kakao.com/1966380759",
+        "road_address_name": "경북 문경시 중앙4길 22",
+        "x": "128.201416651376",
+        "y": "36.5934902163872"
+      },
+      {
+        "address_name": "경북 문경시 점촌동 166-1",
+        "category_group_code": "BK9",
+        "category_group_name": "은행",
+        "category_name": "금융,보험 > 금융서비스 > 은행 > ATM",
+        "distance": "",
+        "id": "994249543",
+        "phone": "",
+        "place_name": "CU 점촌역점 ATM",
+        "place_url": "http://place.map.kakao.com/994249543",
+        "road_address_name": "경북 문경시 신흥로 167",
+        "x": "128.20245837322054",
+        "y": "36.5958829063497"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 7,
+      "same_name": {
+        "keyword": "점촌역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 7
+    }
+  }
+}

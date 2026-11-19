@@ -1,0 +1,158 @@
+{
+  "query": "충청북도 단양역",
+  "collected_at": "2026-11-20T03:06:54.450336+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충북 단양군 단양읍 증도리 산 1-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "8218483",
+        "phone": "1544-7788",
+        "place_name": "단양역",
+        "place_url": "http://place.map.kakao.com/8218483",
+        "road_address_name": "충북 단양군 단양읍 단양로 896",
+        "x": "128.34370071690336",
+        "y": "36.9732470075953"
+      },
+      {
+        "address_name": "충북 단양군 단양읍 상진리 산 61-19",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1583834426",
+        "phone": "",
+        "place_name": "단양역 주차장",
+        "place_url": "http://place.map.kakao.com/1583834426",
+        "road_address_name": "",
+        "x": "128.343188069864",
+        "y": "36.9734699544538"
+      },
+      {
+        "address_name": "충북 단양군 단양읍 상진리 227-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 지하차도",
+        "distance": "",
+        "id": "648394391",
+        "phone": "",
+        "place_name": "단양역지하차도",
+        "place_url": "http://place.map.kakao.com/648394391",
+        "road_address_name": "",
+        "x": "128.342780839082",
+        "y": "36.9731736217844"
+      },
+      {
+        "address_name": "충북 단양군 단양읍 도전리 156",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "12994941",
+        "phone": "043-423-5792",
+        "place_name": "간이역 단양역점",
+        "place_url": "http://place.map.kakao.com/12994941",
+        "road_address_name": "충북 단양군 단양읍 도전7길 28",
+        "x": "128.368668620791",
+        "y": "36.9826431580368"
+      },
+      {
+        "address_name": "충북 단양군 매포읍 우덕리 13-6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8261291",
+        "phone": "",
+        "place_name": "도담화물역",
+        "place_url": "http://place.map.kakao.com/8261291",
+        "road_address_name": "충북 단양군 매포읍 매포길 113-10",
+        "x": "128.326907571035",
+        "y": "37.0248126986057"
+      },
+      {
+        "address_name": "충북 단양군 매포읍 삼곡리 6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "18416667",
+        "phone": "",
+        "place_name": "삼곡화물역",
+        "place_url": "http://place.map.kakao.com/18416667",
+        "road_address_name": "",
+        "x": "128.27488642926326",
+        "y": "37.0747297543213"
+      },
+      {
+        "address_name": "충북 단양군 대강면 용부원리 411",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "19164016",
+        "phone": "1544-7788",
+        "place_name": "죽령역 (폐역)",
+        "place_url": "http://place.map.kakao.com/19164016",
+        "road_address_name": "충북 단양군 대강면 용부원2길 31",
+        "x": "128.386781501003",
+        "y": "36.9182229108956"
+      },
+      {
+        "address_name": "충북 단양군 단성면 북하리 210-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8210857",
+        "phone": "1544-7788",
+        "place_name": "단성역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8210857",
+        "road_address_name": "충북 단양군 단성면 단양로 428",
+        "x": "128.33383483168228",
+        "y": "36.93620106902593"
+      },
+      {
+        "address_name": "충북 단양군 단성면 북하리 210-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 관리,운영 > 기차역관리운영",
+        "distance": "",
+        "id": "8840214",
+        "phone": "043-422-0290",
+        "place_name": "단성역 (안내)",
+        "place_url": "http://place.map.kakao.com/8840214",
+        "road_address_name": "충북 단양군 단성면 단양로 428",
+        "x": "128.3338325872702",
+        "y": "36.93620109423517"
+      },
+      {
+        "address_name": "충북 단양군 단양읍 상진리 227-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "1641184638",
+        "phone": "",
+        "place_name": "코레일 단양역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/1641184638",
+        "road_address_name": "충북 단양군 단양읍 단양로 896",
+        "x": "128.3430435334861",
+        "y": "36.97336076466306"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 10,
+      "same_name": {
+        "keyword": "단양역",
+        "region": [],
+        "selected_region": "충청북도"
+      },
+      "total_count": 10
+    }
+  }
+}

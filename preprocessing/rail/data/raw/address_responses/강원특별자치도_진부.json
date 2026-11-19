@@ -1,0 +1,172 @@
+{
+  "query": "강원특별자치도 진부역",
+  "collected_at": "2026-11-20T03:06:52.722678+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 평창군 진부면 송정리 산 169-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "1104868973",
+        "phone": "1544-7788",
+        "place_name": "진부(오대산)역",
+        "place_url": "http://place.map.kakao.com/1104868973",
+        "road_address_name": "강원특별자치도 평창군 진부면 송정길 120",
+        "x": "128.5744966341257",
+        "y": "37.642737284473796"
+      },
+      {
+        "address_name": "강원특별자치도 평창군 진부면 송정리 1383-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "561553960",
+        "phone": "02-6952-8100",
+        "place_name": "진부오대산역 주차장",
+        "place_url": "http://place.map.kakao.com/561553960",
+        "road_address_name": "",
+        "x": "128.573651442989",
+        "y": "37.6423071242953"
+      },
+      {
+        "address_name": "강원특별자치도 평창군 진부면 하진부리 6",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기",
+        "distance": "",
+        "id": "1747461302",
+        "phone": "033-335-2700",
+        "place_name": "진부역뒷고기",
+        "place_url": "http://place.map.kakao.com/1747461302",
+        "road_address_name": "강원특별자치도 평창군 진부면 진부로 27",
+        "x": "128.5665080473006",
+        "y": "37.64510220406453"
+      },
+      {
+        "address_name": "강원특별자치도 평창군 진부면 송정리 1383-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 택시",
+        "distance": "",
+        "id": "650974729",
+        "phone": "",
+        "place_name": "진부오대산역 택시승강장",
+        "place_url": "http://place.map.kakao.com/650974729",
+        "road_address_name": "",
+        "x": "128.574104630868",
+        "y": "37.6427371112878"
+      },
+      {
+        "address_name": "강원특별자치도 평창군 진부면 하진부리 19-11",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "1529751562",
+        "phone": "033-336-5554",
+        "place_name": "진부역공인중개사사무소",
+        "place_url": "http://place.map.kakao.com/1529751562",
+        "road_address_name": "강원특별자치도 평창군 진부면 진부로 22",
+        "x": "128.565920089835",
+        "y": "37.6448892916372"
+      },
+      {
+        "address_name": "강원특별자치도 평창군 진부면 송정리 2638",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역출구",
+        "distance": "",
+        "id": "5921090",
+        "phone": "",
+        "place_name": "진부역 1번출구",
+        "place_url": "http://place.map.kakao.com/5921090",
+        "road_address_name": "",
+        "x": "128.574124241943",
+        "y": "37.6425927060365"
+      },
+      {
+        "address_name": "강원특별자치도 평창군 진부면 송정리 1372-12",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "329065788",
+        "phone": "",
+        "place_name": "진부역2교차로",
+        "place_url": "http://place.map.kakao.com/329065788",
+        "road_address_name": "",
+        "x": "128.572122244258",
+        "y": "37.6441473289827"
+      },
+      {
+        "address_name": "강원특별자치도 평창군 진부면 송정리 1334-10",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "632235831",
+        "phone": "",
+        "place_name": "진부역1교차로",
+        "place_url": "http://place.map.kakao.com/632235831",
+        "road_address_name": "",
+        "x": "128.570683299981",
+        "y": "37.6431755128701"
+      },
+      {
+        "address_name": "강원특별자치도 강릉시 강동면 정동진리 303",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "1995540275",
+        "phone": "1544-7788",
+        "place_name": "정동진역",
+        "place_url": "http://place.map.kakao.com/1995540275",
+        "road_address_name": "강원특별자치도 강릉시 강동면 정동역길 17",
+        "x": "129.03268957371495",
+        "y": "37.691430132528666"
+      },
+      {
+        "address_name": "강원특별자치도 평창군 진부면 송정리 산 169-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 교통시설 > 카셰어링 > 투루카",
+        "distance": "",
+        "id": "1120962743",
+        "phone": "1600-6038",
+        "place_name": "투루카 진부오대산역 공영주차장",
+        "place_url": "http://place.map.kakao.com/1120962743",
+        "road_address_name": "강원특별자치도 평창군 진부면 송정길 120",
+        "x": "128.574465624051",
+        "y": "37.642771031613"
+      },
+      {
+        "address_name": "강원특별자치도 평창군 진부면 송정리 1383-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 교통시설 > 카셰어링 > G car zone",
+        "distance": "",
+        "id": "28800523",
+        "phone": "",
+        "place_name": "G car zone 진부역 1번출구",
+        "place_url": "http://place.map.kakao.com/28800523",
+        "road_address_name": "강원특별자치도 평창군 진부면 송정길 110",
+        "x": "128.57378304745723",
+        "y": "37.64226212531509"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 11,
+      "same_name": {
+        "keyword": "진부역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 11
+    }
+  }
+}

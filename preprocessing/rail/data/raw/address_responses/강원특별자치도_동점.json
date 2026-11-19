@@ -1,0 +1,32 @@
+{
+  "query": "강원특별자치도 동점역",
+  "collected_at": "2026-11-20T03:06:52.020667+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 태백시 동점동 199-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "7847043",
+        "phone": "",
+        "place_name": "동점역 (폐역)",
+        "place_url": "http://place.map.kakao.com/7847043",
+        "road_address_name": "강원특별자치도 태백시 태백로 2382",
+        "x": "129.046330424528",
+        "y": "37.0844097822019"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "동점역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 1
+    }
+  }
+}

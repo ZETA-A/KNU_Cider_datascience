@@ -1,0 +1,74 @@
+{
+  "query": "강원특별자치도 고한역",
+  "collected_at": "2026-11-20T03:06:49.842425+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 정선군 고한읍 고한리 99-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8665332",
+        "phone": "1544-7788",
+        "place_name": "고한역",
+        "place_url": "http://place.map.kakao.com/8665332",
+        "road_address_name": "강원특별자치도 정선군 고한읍 고한로 166",
+        "x": "128.852885184614",
+        "y": "37.2009282082514"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 고한읍 고한리 60-4",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "1860614998",
+        "phone": "",
+        "place_name": "고한역앞 공영주차장",
+        "place_url": "http://place.map.kakao.com/1860614998",
+        "road_address_name": "",
+        "x": "128.855159874799",
+        "y": "37.1991195785328"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 고한읍 고한리 94-26",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기",
+        "distance": "",
+        "id": "953744406",
+        "phone": "",
+        "place_name": "고기역",
+        "place_url": "http://place.map.kakao.com/953744406",
+        "road_address_name": "강원특별자치도 정선군 고한읍 고한2길 62",
+        "x": "128.851729201628",
+        "y": "37.2021084811411"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 고한읍 고한리 60-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "1742429110",
+        "phone": "",
+        "place_name": "코레일 고한역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/1742429110",
+        "road_address_name": "강원특별자치도 정선군 고한읍 고한로 166-5",
+        "x": "128.8528701524657",
+        "y": "37.20091222679985"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "고한역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 4
+    }
+  }
+}

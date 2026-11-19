@@ -1,0 +1,88 @@
+{
+  "query": "광주광역시 서광주역",
+  "collected_at": "2026-11-20T03:06:41.904243+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 서구 매월동 173-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7930685",
+        "phone": "1544-7788",
+        "place_name": "서광주역",
+        "place_url": "http://place.map.kakao.com/7930685",
+        "road_address_name": "전남광주통합특별시 서구 풍서좌로 203",
+        "x": "126.847098389431",
+        "y": "35.1253164052611"
+      },
+      {
+        "address_name": "전남광주통합특별시 서구 매월동 320-6",
+        "category_group_code": "OL7",
+        "category_group_name": "주유소,충전소",
+        "category_name": "교통,수송 > 자동차 > 주유,가스 > 주유소 > SK주유소",
+        "distance": "",
+        "id": "8364314",
+        "phone": "062-373-0051",
+        "place_name": "서광주역주유소",
+        "place_url": "http://place.map.kakao.com/8364314",
+        "road_address_name": "전남광주통합특별시 서구 풍서우로 152",
+        "x": "126.8454514076766",
+        "y": "35.12775881425018"
+      },
+      {
+        "address_name": "전남광주통합특별시 서구 매월동 217",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "20517543",
+        "phone": "",
+        "place_name": "서광주역 유료주차장",
+        "place_url": "http://place.map.kakao.com/20517543",
+        "road_address_name": "",
+        "x": "126.84842182867837",
+        "y": "35.125138696166026"
+      },
+      {
+        "address_name": "전남광주통합특별시 서구 매월동",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "15135076",
+        "phone": "",
+        "place_name": "서광주역앞교차로",
+        "place_url": "http://place.map.kakao.com/15135076",
+        "road_address_name": "",
+        "x": "126.847091271876",
+        "y": "35.1267766053273"
+      },
+      {
+        "address_name": "전남광주통합특별시 서구 매월동 173-9",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 교통시설",
+        "distance": "",
+        "id": "1210039910",
+        "phone": "",
+        "place_name": "서광주역버스차고지",
+        "place_url": "http://place.map.kakao.com/1210039910",
+        "road_address_name": "전남광주통합특별시 서구 풍서좌로 203",
+        "x": "126.84685469578176",
+        "y": "35.125389108013586"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "서광주역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 5
+    }
+  }
+}

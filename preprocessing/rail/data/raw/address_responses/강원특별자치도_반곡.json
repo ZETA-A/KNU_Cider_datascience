@@ -1,0 +1,60 @@
+{
+  "query": "강원특별자치도 반곡역",
+  "collected_at": "2026-11-20T03:06:51.924493+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 원주시 반곡동 154",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "7887560",
+        "phone": "",
+        "place_name": "반곡역 (폐역)",
+        "place_url": "http://place.map.kakao.com/7887560",
+        "road_address_name": "강원특별자치도 원주시 달마중3길 30",
+        "x": "127.994392832379",
+        "y": "37.3229507576504"
+      },
+      {
+        "address_name": "강원특별자치도 원주시 반곡동 154-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 관리,운영 > 기차역관리운영",
+        "distance": "",
+        "id": "11556501",
+        "phone": "",
+        "place_name": "반곡역 역무실",
+        "place_url": "http://place.map.kakao.com/11556501",
+        "road_address_name": "",
+        "x": "127.99436984366582",
+        "y": "37.32291851496884"
+      },
+      {
+        "address_name": "강원특별자치도 원주시 반곡동 1997-1",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기",
+        "distance": "",
+        "id": "644633944",
+        "phone": "033-744-5788",
+        "place_name": "반곡역 한우 원주반곡혁신점",
+        "place_url": "http://place.map.kakao.com/644633944",
+        "road_address_name": "강원특별자치도 원주시 해오름2길 15",
+        "x": "127.993387068523",
+        "y": "37.326080258987"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "반곡역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 3
+    }
+  }
+}

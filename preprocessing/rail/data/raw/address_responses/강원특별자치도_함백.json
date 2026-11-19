@@ -1,0 +1,46 @@
+{
+  "query": "강원특별자치도 함백역",
+  "collected_at": "2026-11-20T03:06:50.647011+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 정선군 신동읍 방제리 196",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "19264957",
+        "phone": "1544-7788",
+        "place_name": "함백역 (폐역)",
+        "place_url": "http://place.map.kakao.com/19264957",
+        "road_address_name": "강원특별자치도 정선군 신동읍 함백로 596",
+        "x": "128.6973599860828",
+        "y": "37.216038380796604"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 신동읍 방제리",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "19264958",
+        "phone": "",
+        "place_name": "함백역 주차장",
+        "place_url": "http://place.map.kakao.com/19264958",
+        "road_address_name": "",
+        "x": "128.697492973469",
+        "y": "37.2162923421104"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "함백역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 2
+    }
+  }
+}

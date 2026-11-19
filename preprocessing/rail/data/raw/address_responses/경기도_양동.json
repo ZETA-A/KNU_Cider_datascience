@@ -1,0 +1,74 @@
+{
+  "query": "경기도 양동역",
+  "collected_at": "2026-11-20T03:06:44.361262+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 양평군 양동면 쌍학리 223-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "11107523",
+        "phone": "1544-7788",
+        "place_name": "양동역",
+        "place_url": "http://place.map.kakao.com/11107523",
+        "road_address_name": "경기 양평군 양동면 양동역길 19",
+        "x": "127.754478169319",
+        "y": "37.4203240745364"
+      },
+      {
+        "address_name": "경기 양평군 양동면 쌍학리 223-7",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "900104174",
+        "phone": "",
+        "place_name": "양동역 주차장",
+        "place_url": "http://place.map.kakao.com/900104174",
+        "road_address_name": "",
+        "x": "127.754071115036",
+        "y": "37.4207375267193"
+      },
+      {
+        "address_name": "경기 양평군 양동면 쌍학리 223-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "이슈 > 이벤트 > 페스티벌",
+        "distance": "",
+        "id": "1200345405",
+        "phone": "010-2728-1054",
+        "place_name": "양평부추축제",
+        "place_url": "http://place.map.kakao.com/1200345405",
+        "road_address_name": "경기 양평군 양동면 양동역길 19",
+        "x": "127.754319230204",
+        "y": "37.4202458010368"
+      },
+      {
+        "address_name": "경기 양평군 양동면 쌍학리 225-12",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 해장국 > 양평해장국",
+        "distance": "",
+        "id": "1384341546",
+        "phone": "031-771-2365",
+        "place_name": "양평해장국 양평양동역점",
+        "place_url": "http://place.map.kakao.com/1384341546",
+        "road_address_name": "경기 양평군 양동면 양동시장길 6-6",
+        "x": "127.753470348016",
+        "y": "37.420534127972"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "양동역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 6
+    }
+  }
+}

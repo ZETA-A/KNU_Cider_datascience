@@ -1,0 +1,60 @@
+{
+  "query": "경상남도 원동역",
+  "collected_at": "2026-11-20T03:07:11.740774+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 양산시 원동면 원리 1154-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "9307644",
+        "phone": "1544-7788",
+        "place_name": "원동역",
+        "place_url": "http://place.map.kakao.com/9307644",
+        "road_address_name": "경남 양산시 원동면 원동마을길 13",
+        "x": "128.920810300237",
+        "y": "35.3627446668922"
+      },
+      {
+        "address_name": "경남 양산시 원동면 원리 938",
+        "category_group_code": "AD5",
+        "category_group_name": "숙박",
+        "category_name": "여행 > 숙박 > 민박",
+        "distance": "",
+        "id": "1363854984",
+        "phone": "",
+        "place_name": "원동역민박",
+        "place_url": "http://place.map.kakao.com/1363854984",
+        "road_address_name": "경남 양산시 원동면 원동마을2길 18",
+        "x": "128.92054788061105",
+        "y": "35.36443761413043"
+      },
+      {
+        "address_name": "경남 양산시 원동면 화제리 1770-9",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "1273807550",
+        "phone": "",
+        "place_name": "화제천유역 비점오염저감시설 전기차충전소",
+        "place_url": "http://place.map.kakao.com/1273807550",
+        "road_address_name": "",
+        "x": "128.978478788756",
+        "y": "35.3440901373357"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "원동역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 3
+    }
+  }
+}

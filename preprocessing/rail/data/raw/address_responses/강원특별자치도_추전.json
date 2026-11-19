@@ -1,0 +1,32 @@
+{
+  "query": "강원특별자치도 추전역",
+  "collected_at": "2026-11-20T03:06:52.213116+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 태백시 화전동 산 12-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8115208",
+        "phone": "",
+        "place_name": "추전역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8115208",
+        "road_address_name": "강원특별자치도 태백시 싸리밭길 47-63",
+        "x": "128.9494395620145",
+        "y": "37.20004390616138"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "추전역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 1
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "query": "전북특별자치도 동산역",
+  "collected_at": "2026-11-20T03:06:59.945613+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전북특별자치도 전주시 덕진구 고랑동 782",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8335843",
+        "phone": "1544-7788",
+        "place_name": "동산화물역",
+        "place_url": "http://place.map.kakao.com/8335843",
+        "road_address_name": "",
+        "x": "127.08780148316953",
+        "y": "35.8748064006271"
+      },
+      {
+        "address_name": "전북특별자치도 전주시 덕진구 고랑동",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "7839344",
+        "phone": "",
+        "place_name": "동산역네거리",
+        "place_url": "http://place.map.kakao.com/7839344",
+        "road_address_name": "",
+        "x": "127.083184873254",
+        "y": "35.8757848410838"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "동산역",
+        "region": [],
+        "selected_region": "전북특별자치도"
+      },
+      "total_count": 2
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "query": "경상북도 분천역",
+  "collected_at": "2026-11-20T03:07:06.368811+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 봉화군 소천면 분천리 935-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7906489",
+        "phone": "1544-7788",
+        "place_name": "분천역",
+        "place_url": "http://place.map.kakao.com/7906489",
+        "road_address_name": "경북 봉화군 소천면 분천길 49",
+        "x": "129.058471280582",
+        "y": "36.9325315873734"
+      },
+      {
+        "address_name": "경북 봉화군 소천면 분천리 975",
+        "category_group_code": "CT1",
+        "category_group_name": "문화시설",
+        "category_name": "문화,예술 > 문화시설 > 전시관",
+        "distance": "",
+        "id": "1879807134",
+        "phone": "",
+        "place_name": "분천역산타우체국",
+        "place_url": "http://place.map.kakao.com/1879807134",
+        "road_address_name": "경북 봉화군 소천면 분천길 49",
+        "x": "129.058996862528",
+        "y": "36.932795455418"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "분천역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 2
+    }
+  }
+}

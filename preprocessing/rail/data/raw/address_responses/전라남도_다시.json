@@ -1,0 +1,32 @@
+{
+  "query": "전라남도 다시역",
+  "collected_at": "2026-11-20T03:07:02.951807+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 나주시 다시면 영동리 405",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8197761",
+        "phone": "1544-7788",
+        "place_name": "다시역",
+        "place_url": "http://place.map.kakao.com/8197761",
+        "road_address_name": "전남광주통합특별시 나주시 다시면 다시로 218",
+        "x": "126.6411290171368",
+        "y": "35.016678785597534"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "다시역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 1
+    }
+  }
+}

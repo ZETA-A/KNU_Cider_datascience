@@ -1,0 +1,46 @@
+{
+  "query": "경상북도 승부역",
+  "collected_at": "2026-11-20T03:07:06.064132+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 봉화군 석포면 승부리 산 105-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7967876",
+        "phone": "1544-7788",
+        "place_name": "승부역",
+        "place_url": "http://place.map.kakao.com/7967876",
+        "road_address_name": "경북 봉화군 석포면 승부길 1162-5",
+        "x": "129.08388030654817",
+        "y": "36.99360145269849"
+      },
+      {
+        "address_name": "경북 봉화군 석포면 승부리 산 1-59",
+        "category_group_code": "AT4",
+        "category_group_name": "관광명소",
+        "category_name": "여행 > 관광,명소 > 도보여행",
+        "distance": "",
+        "id": "26563987",
+        "phone": "",
+        "place_name": "승부역가는길",
+        "place_url": "http://place.map.kakao.com/26563987",
+        "road_address_name": "",
+        "x": "129.07173909448488",
+        "y": "37.020083020217065"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "승부역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 2
+    }
+  }
+}

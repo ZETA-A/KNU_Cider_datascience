@@ -1,0 +1,172 @@
+{
+  "query": "경상북도 사곡역",
+  "collected_at": "2026-11-20T03:07:07.367325+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 구미시 사곡동 495-3",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 대경선",
+        "distance": "",
+        "id": "635421299",
+        "phone": "",
+        "place_name": "사곡역 대경선",
+        "place_url": "http://place.map.kakao.com/635421299",
+        "road_address_name": "경북 구미시 상사서로 177",
+        "x": "128.356336639467",
+        "y": "36.0983550942719"
+      },
+      {
+        "address_name": "경북 구미시 사곡동 472-2",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "529055056",
+        "phone": "02-6952-8100",
+        "place_name": "사곡역 주차장",
+        "place_url": "http://place.map.kakao.com/529055056",
+        "road_address_name": "",
+        "x": "128.356947023866",
+        "y": "36.0988528213861"
+      },
+      {
+        "address_name": "경북 구미시 사곡동 662-8",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 공원 > 도시근린공원",
+        "distance": "",
+        "id": "24725477",
+        "phone": "",
+        "place_name": "사곡역공원",
+        "place_url": "http://place.map.kakao.com/24725477",
+        "road_address_name": "경북 구미시 상사서로 177",
+        "x": "128.35712582089587",
+        "y": "36.098466910131144"
+      },
+      {
+        "address_name": "경북 구미시 사곡동 515-6",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "1876609939",
+        "phone": "054-462-1278",
+        "place_name": "간이역 구미사곡역점",
+        "place_url": "http://place.map.kakao.com/1876609939",
+        "road_address_name": "경북 구미시 상사동로15길 3",
+        "x": "128.35867732632397",
+        "y": "36.096291993581794"
+      },
+      {
+        "address_name": "경북 구미시 사곡동 671-1",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > GS25",
+        "distance": "",
+        "id": "1069968100",
+        "phone": "",
+        "place_name": "GS25 구미사곡역점",
+        "place_url": "http://place.map.kakao.com/1069968100",
+        "road_address_name": "경북 구미시 상사서로 192",
+        "x": "128.357902618712",
+        "y": "36.099020420069"
+      },
+      {
+        "address_name": "경북 구미시 사곡동 674-1",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "가정,생활 > 유아 > 놀이시설 > 키즈카페 > 우리끼리",
+        "distance": "",
+        "id": "1508356335",
+        "phone": "1899-3635",
+        "place_name": "우리끼리키즈카페 자동차마을 구미사곡역점",
+        "place_url": "http://place.map.kakao.com/1508356335",
+        "road_address_name": "경북 구미시 상사서로 173-3",
+        "x": "128.356869361198",
+        "y": "36.0977588146973"
+      },
+      {
+        "address_name": "경북 구미시 사곡동 674-1",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페 > 커피전문점 > 메가MGC커피",
+        "distance": "",
+        "id": "270878732",
+        "phone": "054-714-9300",
+        "place_name": "메가MGC커피 구미사곡역점",
+        "place_url": "http://place.map.kakao.com/270878732",
+        "road_address_name": "경북 구미시 상사서로 173-3",
+        "x": "128.3569278120156",
+        "y": "36.097735624140064"
+      },
+      {
+        "address_name": "경북 구미시 사곡동 671-5",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 치킨 > 가마치통닭",
+        "distance": "",
+        "id": "1995155995",
+        "phone": "054-464-2223",
+        "place_name": "가마치통닭 구미사곡역점",
+        "place_url": "http://place.map.kakao.com/1995155995",
+        "road_address_name": "경북 구미시 상사동로 159",
+        "x": "128.35866088475194",
+        "y": "36.09875499812467"
+      },
+      {
+        "address_name": "경북 구미시 사곡동 672-12",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페 > 커피전문점 > 더벤티",
+        "distance": "",
+        "id": "768232804",
+        "phone": "010-8661-6334",
+        "place_name": "더벤티 구미사곡역점",
+        "place_url": "http://place.map.kakao.com/768232804",
+        "road_address_name": "경북 구미시 상사서로 176",
+        "x": "128.357476427236",
+        "y": "36.0980637325894"
+      },
+      {
+        "address_name": "경북 구미시 사곡동 674-1",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 패스트푸드 > 움버거앤윙스",
+        "distance": "",
+        "id": "1989559468",
+        "phone": "054-604-0620",
+        "place_name": "움버거앤윙스 구미사곡역점",
+        "place_url": "http://place.map.kakao.com/1989559468",
+        "road_address_name": "경북 구미시 상사서로 173-3",
+        "x": "128.356869361189",
+        "y": "36.0977588146689"
+      },
+      {
+        "address_name": "경북 구미시 사곡동 704-7",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 국수 > 칼국수",
+        "distance": "",
+        "id": "916228212",
+        "phone": "0507-1417-3373",
+        "place_name": "육영란얼큰칼국수 상모사곡본점",
+        "place_url": "http://place.map.kakao.com/916228212",
+        "road_address_name": "경북 구미시 사곡로 44",
+        "x": "128.3605714381139",
+        "y": "36.09454481347857"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 11,
+      "same_name": {
+        "keyword": "사곡역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 13
+    }
+  }
+}

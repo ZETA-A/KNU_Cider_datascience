@@ -1,0 +1,46 @@
+{
+  "query": "경기도 도라산역",
+  "collected_at": "2026-11-20T03:06:46.313626+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 파주시 장단면 노상리 556",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10308381",
+        "phone": "1544-7788",
+        "place_name": "도라산역",
+        "place_url": "http://place.map.kakao.com/10308381",
+        "road_address_name": "",
+        "x": "126.7099672643873",
+        "y": "37.89875122774505"
+      },
+      {
+        "address_name": "경기 파주시 장단면 노상리 556",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1134221047",
+        "phone": "",
+        "place_name": "도라산역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1134221047",
+        "road_address_name": "",
+        "x": "126.709959358734",
+        "y": "37.8987376941313"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "도라산역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 2
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "query": "경상북도 고래불역",
+  "collected_at": "2026-11-20T03:07:09.883108+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 영덕군 병곡면 병곡리 494",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "468058343",
+        "phone": "1544-7788",
+        "place_name": "고래불역",
+        "place_url": "http://place.map.kakao.com/468058343",
+        "road_address_name": "경북 영덕군 병곡면 동해대로 7417-17",
+        "x": "129.40647320395473",
+        "y": "36.60258314756304"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "고래불역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 1
+    }
+  }
+}

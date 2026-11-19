@@ -1,0 +1,60 @@
+{
+  "query": "서울특별시 서빙고역",
+  "collected_at": "2026-11-20T03:06:38.696364+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "서울 용산구 서빙고동 241-98",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경의중앙선",
+        "distance": "",
+        "id": "21160862",
+        "phone": "1544-7788",
+        "place_name": "서빙고역 경의중앙선",
+        "place_url": "http://place.map.kakao.com/21160862",
+        "road_address_name": "서울 용산구 서빙고로 238",
+        "x": "126.98841094338457",
+        "y": "37.519568139395346"
+      },
+      {
+        "address_name": "서울 용산구 서빙고동",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "15138260",
+        "phone": "",
+        "place_name": "서빙고역교차로",
+        "place_url": "http://place.map.kakao.com/15138260",
+        "road_address_name": "",
+        "x": "126.990692476866",
+        "y": "37.5202098554165"
+      },
+      {
+        "address_name": "서울 용산구 서빙고동 241-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "26335994",
+        "phone": "",
+        "place_name": "서빙고역 개방화장실",
+        "place_url": "http://place.map.kakao.com/26335994",
+        "road_address_name": "",
+        "x": "126.9893747066199",
+        "y": "37.51965202331785"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "서빙고역",
+        "region": [],
+        "selected_region": "서울특별시"
+      },
+      "total_count": 5
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "query": "경상북도 영해역",
+  "collected_at": "2026-11-20T03:07:09.976693+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 영덕군 영해면 벌영리 339-29",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "164226126",
+        "phone": "1544-7788",
+        "place_name": "영해역",
+        "place_url": "http://place.map.kakao.com/164226126",
+        "road_address_name": "경북 영덕군 영해면 창수영해로 480-45",
+        "x": "129.3966546062759",
+        "y": "36.538304286672364"
+      },
+      {
+        "address_name": "경북 영덕군 영해면 성내리 472-41",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "11044607",
+        "phone": "054-732-9280",
+        "place_name": "간이역 영해역점",
+        "place_url": "http://place.map.kakao.com/11044607",
+        "road_address_name": "경북 영덕군 영해면 예주시장4길 3",
+        "x": "129.40720055818193",
+        "y": "36.53949269163999"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "영해역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 2
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "query": "강원특별자치도 근덕역",
+  "collected_at": "2026-11-20T03:06:53.029557+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 삼척시 근덕면 초곡리 산 110-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "1705818541",
+        "phone": "1544-7788",
+        "place_name": "근덕역",
+        "place_url": "http://place.map.kakao.com/1705818541",
+        "road_address_name": "강원특별자치도 삼척시 근덕면 삼척로 2717",
+        "x": "129.27738820820383",
+        "y": "37.31457444437502"
+      },
+      {
+        "address_name": "강원특별자치도 삼척시 근덕면 장호리 3-9",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소 > 케이블카",
+        "distance": "",
+        "id": "153613586",
+        "phone": "1668-4268",
+        "place_name": "삼척해상케이블카 장호역",
+        "place_url": "http://place.map.kakao.com/153613586",
+        "road_address_name": "강원특별자치도 삼척시 근덕면 장호항길 12-10",
+        "x": "129.31877193604953",
+        "y": "37.287919883671066"
+      },
+      {
+        "address_name": "강원특별자치도 삼척시 근덕면 용화리 6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소 > 케이블카",
+        "distance": "",
+        "id": "1832162456",
+        "phone": "1668-4268",
+        "place_name": "삼척해상케이블카 용화역",
+        "place_url": "http://place.map.kakao.com/1832162456",
+        "road_address_name": "강원특별자치도 삼척시 근덕면 삼척로 2154-31",
+        "x": "129.3082554090972",
+        "y": "37.28911646950862"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "근덕역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 3
+    }
+  }
+}

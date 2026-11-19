@@ -1,0 +1,74 @@
+{
+  "query": "전라남도 해남역",
+  "collected_at": "2026-11-20T03:07:03.443392+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 해남군 계곡면 반계리 177",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "1943877637",
+        "phone": "1544-7788",
+        "place_name": "해남역",
+        "place_url": "http://place.map.kakao.com/1943877637",
+        "road_address_name": "",
+        "x": "126.63754104327062",
+        "y": "34.63713154934161"
+      },
+      {
+        "address_name": "전남광주통합특별시 해남군 계곡면 반계리 산 57-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "102265018",
+        "phone": "",
+        "place_name": "해남역 주차장",
+        "place_url": "http://place.map.kakao.com/102265018",
+        "road_address_name": "",
+        "x": "126.637942475041",
+        "y": "34.636862312415"
+      },
+      {
+        "address_name": "전남광주통합특별시 해남군 계곡면 반계리 산 58-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 교통시설 > 고속,시외버스정류장",
+        "distance": "",
+        "id": "709797920",
+        "phone": "",
+        "place_name": "해남역시외버스정류장",
+        "place_url": "http://place.map.kakao.com/709797920",
+        "road_address_name": "",
+        "x": "126.637656657354",
+        "y": "34.6373806878015"
+      },
+      {
+        "address_name": "전남광주통합특별시 해남군 계곡면 반계리 177",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "386765797",
+        "phone": "",
+        "place_name": "해남역 공중화장실",
+        "place_url": "http://place.map.kakao.com/386765797",
+        "road_address_name": "",
+        "x": "126.637471981367",
+        "y": "34.6372124728571"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "해남역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 4
+    }
+  }
+}

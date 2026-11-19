@@ -1,0 +1,60 @@
+{
+  "query": "경상북도 죽변역",
+  "collected_at": "2026-11-20T03:07:09.282782+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 울진군 죽변면 봉평리 산 9-28",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "362124239",
+        "phone": "1544-7788",
+        "place_name": "죽변역",
+        "place_url": "http://place.map.kakao.com/362124239",
+        "road_address_name": "",
+        "x": "129.40421665335592",
+        "y": "37.04928412590437"
+      },
+      {
+        "address_name": "경북 울진군 죽변면 봉평리 산 9-30",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "865158833",
+        "phone": "",
+        "place_name": "죽변역 주차장",
+        "place_url": "http://place.map.kakao.com/865158833",
+        "road_address_name": "",
+        "x": "129.40474150316",
+        "y": "37.0486428836777"
+      },
+      {
+        "address_name": "경북 울진군 죽변면 죽변리 431-9",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "16645126",
+        "phone": "",
+        "place_name": "간이역 죽변역점",
+        "place_url": "http://place.map.kakao.com/16645126",
+        "road_address_name": "경북 울진군 죽변면 죽변북로 17",
+        "x": "129.4209241857006",
+        "y": "37.060871456458926"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "죽변역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 3
+    }
+  }
+}

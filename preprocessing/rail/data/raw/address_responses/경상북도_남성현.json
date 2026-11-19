@@ -1,0 +1,32 @@
+{
+  "query": "경상북도 남성현역",
+  "collected_at": "2026-11-20T03:07:07.457544+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 청도군 화양읍 다로리 426-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8230237",
+        "phone": "1544-7788",
+        "place_name": "남성현역",
+        "place_url": "http://place.map.kakao.com/8230237",
+        "road_address_name": "경북 청도군 화양읍 다로길 39",
+        "x": "128.716319070338",
+        "y": "35.7046957013505"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "남성현역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 1
+    }
+  }
+}

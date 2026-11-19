@@ -1,0 +1,102 @@
+{
+  "query": "강원특별자치도 사북역",
+  "collected_at": "2026-11-20T03:06:49.739578+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 정선군 사북읍 사북리 산 153-17",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7915902",
+        "phone": "1588-7788",
+        "place_name": "사북역",
+        "place_url": "http://place.map.kakao.com/7915902",
+        "road_address_name": "강원특별자치도 정선군 사북읍 지장천로 616-28",
+        "x": "128.81799102597265",
+        "y": "37.22625892660476"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 사북읍 사북리 375-7",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "20517041",
+        "phone": "",
+        "place_name": "사북역 앞 공영주차장",
+        "place_url": "http://place.map.kakao.com/20517041",
+        "road_address_name": "",
+        "x": "128.8189469066792",
+        "y": "37.22641992563511"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 사북읍 사북리 산 150-14",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 택시",
+        "distance": "",
+        "id": "816107639",
+        "phone": "",
+        "place_name": "사북역 택시승강장",
+        "place_url": "http://place.map.kakao.com/816107639",
+        "road_address_name": "강원특별자치도 정선군 사북읍 지장천로 616-12",
+        "x": "128.816900098243",
+        "y": "37.2263387374921"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 사북읍 사북리 산 150-15",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 관리,운영 > 매표소",
+        "distance": "",
+        "id": "9802559",
+        "phone": "",
+        "place_name": "사북역 매표실",
+        "place_url": "http://place.map.kakao.com/9802559",
+        "road_address_name": "강원특별자치도 정선군 사북읍 지장천로 616-12",
+        "x": "128.817087618713",
+        "y": "37.2262655875401"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 사북읍 사북리 310",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "493958319",
+        "phone": "",
+        "place_name": "사북역맞은편주차장",
+        "place_url": "http://place.map.kakao.com/493958319",
+        "road_address_name": "",
+        "x": "128.8227748674304",
+        "y": "37.22560878253072"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 사북읍 사북리 300-3",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식",
+        "distance": "",
+        "id": "2140339585",
+        "phone": "010-8537-3092",
+        "place_name": "신간이역",
+        "place_url": "http://place.map.kakao.com/2140339585",
+        "road_address_name": "강원특별자치도 정선군 사북읍 파랑새길 28",
+        "x": "128.825198844026",
+        "y": "37.2236704892651"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 6,
+      "same_name": {
+        "keyword": "사북역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 6
+    }
+  }
+}

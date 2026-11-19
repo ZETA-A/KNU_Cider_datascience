@@ -1,0 +1,88 @@
+{
+  "query": "경기도 가남역",
+  "collected_at": "2026-11-20T03:06:47.805908+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 여주시 가남읍 태평리 507-7",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "1336842263",
+        "phone": "1544-7788",
+        "place_name": "가남역",
+        "place_url": "http://place.map.kakao.com/1336842263",
+        "road_address_name": "경기 여주시 가남읍 설가로 820",
+        "x": "127.53555419017886",
+        "y": "37.197791469018966"
+      },
+      {
+        "address_name": "경기 여주시 가남읍 태평리 507-7",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1350166959",
+        "phone": "",
+        "place_name": "가남역 주차장",
+        "place_url": "http://place.map.kakao.com/1350166959",
+        "road_address_name": "",
+        "x": "127.536259433402",
+        "y": "37.19717466938"
+      },
+      {
+        "address_name": "경기 여주시 가남읍 태평리 515",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 교통시설",
+        "distance": "",
+        "id": "674393623",
+        "phone": "",
+        "place_name": "가남역 택시승강장",
+        "place_url": "http://place.map.kakao.com/674393623",
+        "road_address_name": "",
+        "x": "127.536172259548",
+        "y": "37.1975895430945"
+      },
+      {
+        "address_name": "경기 여주시 가남읍 태평리 110-5",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식",
+        "distance": "",
+        "id": "1122308951",
+        "phone": "",
+        "place_name": "고향역",
+        "place_url": "http://place.map.kakao.com/1122308951",
+        "road_address_name": "경기 여주시 가남읍 태평로 15",
+        "x": "127.547205847808",
+        "y": "37.2025560870905"
+      },
+      {
+        "address_name": "경기 여주시 가남읍 태평리 507-7",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "178246046",
+        "phone": "",
+        "place_name": "코레일 가남역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/178246046",
+        "road_address_name": "경기 여주시 가남읍 설가로 820",
+        "x": "127.536343027291",
+        "y": "37.1970499472154"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "가남역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 7
+    }
+  }
+}

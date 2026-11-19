@@ -1,0 +1,116 @@
+{
+  "query": "전북특별자치도 임실역",
+  "collected_at": "2026-11-20T03:06:59.553349+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전북특별자치도 임실군 임실읍 두곡리 13-35",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10738596",
+        "phone": "1544-7788",
+        "place_name": "임실역",
+        "place_url": "http://place.map.kakao.com/10738596",
+        "road_address_name": "전북특별자치도 임실군 임실읍 춘향로 2932",
+        "x": "127.289923367353",
+        "y": "35.6329256122817"
+      },
+      {
+        "address_name": "전북특별자치도 임실군 오수면 대명리 565-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8494422",
+        "phone": "1588-7788",
+        "place_name": "오수역",
+        "place_url": "http://place.map.kakao.com/8494422",
+        "road_address_name": "전북특별자치도 임실군 오수면 충효로 1967-19",
+        "x": "127.32057667225652",
+        "y": "35.54290810051662"
+      },
+      {
+        "address_name": "전북특별자치도 임실군 오수면 봉천리 69-21",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "7902619",
+        "phone": "",
+        "place_name": "봉천역 (폐역)",
+        "place_url": "http://place.map.kakao.com/7902619",
+        "road_address_name": "전북특별자치도 임실군 오수면 춘향로 2177",
+        "x": "127.31384195948334",
+        "y": "35.581344421947605"
+      },
+      {
+        "address_name": "전북특별자치도 임실군 관촌면 병암리 353-15",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8743914",
+        "phone": "",
+        "place_name": "관촌역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8743914",
+        "road_address_name": "전북특별자치도 임실군 관촌면 춘향로 3326-1",
+        "x": "127.27660759769068",
+        "y": "35.661938591144555"
+      },
+      {
+        "address_name": "전북특별자치도 임실군 오수면 오수리 396-42",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1791882837",
+        "phone": "",
+        "place_name": "오수역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1791882837",
+        "road_address_name": "전북특별자치도 임실군 오수면 삼일로 56",
+        "x": "127.327348102093",
+        "y": "35.5438416798698"
+      },
+      {
+        "address_name": "전북특별자치도 임실군 관촌면 병암리 348-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "8183000",
+        "phone": "",
+        "place_name": "관촌역사거리",
+        "place_url": "http://place.map.kakao.com/8183000",
+        "road_address_name": "",
+        "x": "127.27586835446",
+        "y": "35.661500461629"
+      },
+      {
+        "address_name": "전북특별자치도 임실군 임실읍 두곡리 13-35",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "399815716",
+        "phone": "",
+        "place_name": "코레일 임실역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/399815716",
+        "road_address_name": "전북특별자치도 임실군 임실읍 춘향로 2932",
+        "x": "127.289315795135",
+        "y": "35.6331280595935"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 7,
+      "same_name": {
+        "keyword": "임실역",
+        "region": [],
+        "selected_region": "전북특별자치도"
+      },
+      "total_count": 7
+    }
+  }
+}

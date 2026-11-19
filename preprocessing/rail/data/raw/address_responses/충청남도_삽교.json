@@ -1,0 +1,102 @@
+{
+  "query": "충청남도 삽교역",
+  "collected_at": "2026-11-20T03:06:57.114175+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충남 예산군 삽교읍 신가리 1-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "11523148",
+        "phone": "1544-7788",
+        "place_name": "삽교역",
+        "place_url": "http://place.map.kakao.com/11523148",
+        "road_address_name": "충남 예산군 삽교읍 삽교역로 101-14",
+        "x": "126.751666527959",
+        "y": "36.6802901358633"
+      },
+      {
+        "address_name": "충남 예산군 삽교읍 두리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "15135772",
+        "phone": "",
+        "place_name": "삽교역회전교차로",
+        "place_url": "http://place.map.kakao.com/15135772",
+        "road_address_name": "",
+        "x": "126.749649111172",
+        "y": "36.685548499706"
+      },
+      {
+        "address_name": "충남 예산군 삽교읍 두리 803-142",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "282843246",
+        "phone": "041-338-2683",
+        "place_name": "삽교역공인중개사사무소",
+        "place_url": "http://place.map.kakao.com/282843246",
+        "road_address_name": "충남 예산군 삽교읍 두리1길 2",
+        "x": "126.73516609740845",
+        "y": "36.68636513006513"
+      },
+      {
+        "address_name": "충남 예산군 삽교읍 삽교리 86-3",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 서해선",
+        "distance": "",
+        "id": "176370399",
+        "phone": "",
+        "place_name": "내포역 (2027년예정)",
+        "place_url": "http://place.map.kakao.com/176370399",
+        "road_address_name": "",
+        "x": "126.72222911856",
+        "y": "36.6868574067942"
+      },
+      {
+        "address_name": "충남 예산군 삽교읍 신가리 1-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 운송",
+        "distance": "",
+        "id": "10825018",
+        "phone": "041-338-7883",
+        "place_name": "코레일로지스 삽교영업소",
+        "place_url": "http://place.map.kakao.com/10825018",
+        "road_address_name": "충남 예산군 삽교읍 삽교역로 101-14",
+        "x": "126.751608178033",
+        "y": "36.6803440818781"
+      },
+      {
+        "address_name": "충남 예산군 삽교읍 신가리 1-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "285438803",
+        "phone": "",
+        "place_name": "코레일 삽교역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/285438803",
+        "road_address_name": "충남 예산군 삽교읍 삽교역로 101-14",
+        "x": "126.75169783906739",
+        "y": "36.68029470677834"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 6,
+      "same_name": {
+        "keyword": "삽교역",
+        "region": [],
+        "selected_region": "충청남도"
+      },
+      "total_count": 7
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "query": "경상남도 횡천역",
+  "collected_at": "2026-11-20T03:07:11.530936+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 하동군 횡천면 남산리 524",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8619400",
+        "phone": "1544-7788",
+        "place_name": "횡천역",
+        "place_url": "http://place.map.kakao.com/8619400",
+        "road_address_name": "",
+        "x": "127.80166003231",
+        "y": "35.099269270891"
+      },
+      {
+        "address_name": "경남 하동군 횡천면 횡천리 159-20",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1393651851",
+        "phone": "",
+        "place_name": "횡천역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1393651851",
+        "road_address_name": "경남 하동군 횡천면 중마길 272",
+        "x": "127.808695001804",
+        "y": "35.1031055124921"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "횡천역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 2
+    }
+  }
+}

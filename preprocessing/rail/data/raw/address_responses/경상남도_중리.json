@@ -1,0 +1,88 @@
+{
+  "query": "경상남도 중리역",
+  "collected_at": "2026-11-20T03:07:11.947299+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 창원시 마산회원구 내서읍 중리 420-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8071492",
+        "phone": "1544-7788",
+        "place_name": "중리역",
+        "place_url": "http://place.map.kakao.com/8071492",
+        "road_address_name": "경남 창원시 마산회원구 내서읍 함마대로 2803-3",
+        "x": "128.518840958009",
+        "y": "35.2496665487852"
+      },
+      {
+        "address_name": "경남 창원시 마산회원구 내서읍 중리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "15145859",
+        "phone": "",
+        "place_name": "중리역교차로",
+        "place_url": "http://place.map.kakao.com/15145859",
+        "road_address_name": "",
+        "x": "128.518707450427",
+        "y": "35.2491058510864"
+      },
+      {
+        "address_name": "경남 창원시 마산회원구 내서읍 중리 385-3",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "10119952",
+        "phone": "055-232-2779",
+        "place_name": "간이역 마산중리역점",
+        "place_url": "http://place.map.kakao.com/10119952",
+        "road_address_name": "경남 창원시 마산회원구 내서읍 호원로 191",
+        "x": "128.52116125124982",
+        "y": "35.25060442912891"
+      },
+      {
+        "address_name": "경남 창원시 마산회원구 내서읍 중리 1051-13",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "사회,공공기관 > 단체,협회 > 사회복지시설 > 아동복지시설",
+        "distance": "",
+        "id": "9538224",
+        "phone": "055-231-0804",
+        "place_name": "큰샘원지역아동센터",
+        "place_url": "http://place.map.kakao.com/9538224",
+        "road_address_name": "경남 창원시 마산회원구 내서읍 중리상곡로 60-1",
+        "x": "128.507950802879",
+        "y": "35.2460896503621"
+      },
+      {
+        "address_name": "경남 창원시 마산회원구 내서읍 중리 1041-23",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "1349991656",
+        "phone": "055-232-3563",
+        "place_name": "간이역 청아역점",
+        "place_url": "http://place.map.kakao.com/1349991656",
+        "road_address_name": "경남 창원시 마산회원구 내서읍 중리상곡로 103",
+        "x": "128.509787284708",
+        "y": "35.2496239479332"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "중리역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 5
+    }
+  }
+}

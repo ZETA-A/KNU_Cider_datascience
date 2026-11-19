@@ -1,0 +1,102 @@
+{
+  "query": "충청남도 연산역",
+  "collected_at": "2026-11-20T03:06:56.418625+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충남 논산시 연산면 청동리 127-74",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "9300735",
+        "phone": "1544-7788",
+        "place_name": "연산역",
+        "place_url": "http://place.map.kakao.com/9300735",
+        "road_address_name": "충남 논산시 연산면 선비로275번길 31-2",
+        "x": "127.20081634214654",
+        "y": "36.212295849098574"
+      },
+      {
+        "address_name": "충남 논산시 연산면 청동리 127-74",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교육,학문 > 교육단체 > 체험학습장",
+        "distance": "",
+        "id": "702639734",
+        "phone": "",
+        "place_name": "연산역 철도문화체험",
+        "place_url": "http://place.map.kakao.com/702639734",
+        "road_address_name": "충남 논산시 연산면 선비로275번길 31-2",
+        "x": "127.200808536897",
+        "y": "36.212287751421"
+      },
+      {
+        "address_name": "충남 논산시 연산면 청동리 127-74",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소 > 문화유적",
+        "distance": "",
+        "id": "27052217",
+        "phone": "041-735-0804",
+        "place_name": "논산연산역급수탑",
+        "place_url": "http://place.map.kakao.com/27052217",
+        "road_address_name": "충남 논산시 연산면 선비로275번길 31-2",
+        "x": "127.200552396242",
+        "y": "36.2121457913131"
+      },
+      {
+        "address_name": "충남 논산시 연산면 청동리 127-74",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소",
+        "distance": "",
+        "id": "1401942706",
+        "phone": "",
+        "place_name": "연산역 KTX포토존",
+        "place_url": "http://place.map.kakao.com/1401942706",
+        "road_address_name": "충남 논산시 연산면 선비로275번길 31-2",
+        "x": "127.200752587839",
+        "y": "36.2121526652436"
+      },
+      {
+        "address_name": "충남 논산시 연산면 천호리 306-8",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8174000",
+        "phone": "1544-7788",
+        "place_name": "개태사역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8174000",
+        "road_address_name": "충남 논산시 연산면 계백로 2625",
+        "x": "127.227154375379",
+        "y": "36.2417512555638"
+      },
+      {
+        "address_name": "충남 논산시 연산면 고양리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 지명",
+        "distance": "",
+        "id": "25318758",
+        "phone": "",
+        "place_name": "역전리",
+        "place_url": "http://place.map.kakao.com/25318758",
+        "road_address_name": "",
+        "x": "127.199344074974",
+        "y": "36.2180452609024"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 6,
+      "same_name": {
+        "keyword": "연산역",
+        "region": [],
+        "selected_region": "충청남도"
+      },
+      "total_count": 6
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "query": "경기도 신탄리역",
+  "collected_at": "2026-11-20T03:06:45.180887+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 연천군 신서면 대광리 169-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "1797854745",
+        "phone": "1544-7788",
+        "place_name": "신탄리역",
+        "place_url": "http://place.map.kakao.com/1797854745",
+        "road_address_name": "경기 연천군 신서면 고대산길 4",
+        "x": "127.139066881642",
+        "y": "38.2128538558394"
+      },
+      {
+        "address_name": "경기 연천군 신서면 대광리 169-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "885545321",
+        "phone": "",
+        "place_name": "신탄리역 공중화장실",
+        "place_url": "http://place.map.kakao.com/885545321",
+        "road_address_name": "경기 연천군 신서면 고대산길 4",
+        "x": "127.138975442237",
+        "y": "38.2128053157336"
+      },
+      {
+        "address_name": "경기 연천군 신서면 대광리 171-37",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 치킨 > 치킨마루",
+        "distance": "",
+        "id": "1015118257",
+        "phone": "031-834-3606",
+        "place_name": "치킨마루 신탄리역점",
+        "place_url": "http://place.map.kakao.com/1015118257",
+        "road_address_name": "경기 연천군 신서면 연신로 1609",
+        "x": "127.138577098199",
+        "y": "38.2134904676645"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "신탄리역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 3
+    }
+  }
+}

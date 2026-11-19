@@ -1,0 +1,32 @@
+{
+  "query": "경기도 한탄강역",
+  "collected_at": "2026-11-20T03:06:46.705337+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 연천군 전곡읍 전곡리 120-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8145226",
+        "phone": "1544-7788",
+        "place_name": "한탄강역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8145226",
+        "road_address_name": "경기 연천군 전곡읍 한여울로 54",
+        "x": "127.06534075956303",
+        "y": "38.00692891103576"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "한탄강역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 1
+    }
+  }
+}

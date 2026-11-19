@@ -1,0 +1,130 @@
+{
+  "query": "충청남도 합덕역",
+  "collected_at": "2026-11-20T03:06:58.766436+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충남 당진시 합덕읍 도리 16-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "60868521",
+        "phone": "1544-7788",
+        "place_name": "합덕역",
+        "place_url": "http://place.map.kakao.com/60868521",
+        "road_address_name": "",
+        "x": "126.79897175336295",
+        "y": "36.796260791790985"
+      },
+      {
+        "address_name": "충남 당진시 합덕읍 도리 21-17",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1436678955",
+        "phone": "",
+        "place_name": "합덕역 제1주차장",
+        "place_url": "http://place.map.kakao.com/1436678955",
+        "road_address_name": "",
+        "x": "126.798429339007",
+        "y": "36.7958750990546"
+      },
+      {
+        "address_name": "충남 당진시 합덕읍 도리 20-18",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "2033189205",
+        "phone": "",
+        "place_name": "합덕역 제2주차장",
+        "place_url": "http://place.map.kakao.com/2033189205",
+        "road_address_name": "",
+        "x": "126.797979051705",
+        "y": "36.7966763245779"
+      },
+      {
+        "address_name": "충남 당진시 합덕읍 운산리 913-1",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "1772672405",
+        "phone": "010-2120-6343",
+        "place_name": "합덕역제일공인중개사사무소",
+        "place_url": "http://place.map.kakao.com/1772672405",
+        "road_address_name": "충남 당진시 합덕읍 미락4길 5-26",
+        "x": "126.76648505916671",
+        "y": "36.809539681770424"
+      },
+      {
+        "address_name": "충남 당진시 수청동 982",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "2060459311",
+        "phone": "041-356-7100",
+        "place_name": "합덕역공인중개사사무소",
+        "place_url": "http://place.map.kakao.com/2060459311",
+        "road_address_name": "충남 당진시 밤절로 146",
+        "x": "126.64577327133377",
+        "y": "36.90148785441726"
+      },
+      {
+        "address_name": "충남 당진시 합덕읍 도리 16-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소 > 관광안내소",
+        "distance": "",
+        "id": "852013375",
+        "phone": "",
+        "place_name": "합덕역 관광안내소",
+        "place_url": "http://place.map.kakao.com/852013375",
+        "road_address_name": "",
+        "x": "126.799148536481",
+        "y": "36.7963566082972"
+      },
+      {
+        "address_name": "충남 당진시 합덕읍 합덕리 378-3",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "790279359",
+        "phone": "",
+        "place_name": "당진합덕역부동산중개사무소",
+        "place_url": "http://place.map.kakao.com/790279359",
+        "road_address_name": "충남 당진시 합덕읍 상덕로 1023",
+        "x": "126.789330520294",
+        "y": "36.7920386165138"
+      },
+      {
+        "address_name": "충남 당진시 합덕읍 도리 21-17",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 전문대행 > 렌터카 > 롯데렌터카 G car",
+        "distance": "",
+        "id": "1698988549",
+        "phone": "041-549-0030",
+        "place_name": "롯데렌터카 합덕ITX 픽업존",
+        "place_url": "http://place.map.kakao.com/1698988549",
+        "road_address_name": "",
+        "x": "126.798429355535",
+        "y": "36.7958687912998"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 8,
+      "same_name": {
+        "keyword": "합덕역",
+        "region": [],
+        "selected_region": "충청남도"
+      },
+      "total_count": 8
+    }
+  }
+}

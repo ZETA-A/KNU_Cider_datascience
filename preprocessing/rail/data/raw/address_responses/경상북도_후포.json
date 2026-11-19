@@ -1,0 +1,32 @@
+{
+  "query": "경상북도 후포역",
+  "collected_at": "2026-11-20T03:07:09.781168+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 울진군 후포면 삼율리 462",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "1441182739",
+        "phone": "1544-7788",
+        "place_name": "후포역",
+        "place_url": "http://place.map.kakao.com/1441182739",
+        "road_address_name": "경북 울진군 후포면 삼덕로 60-17",
+        "x": "129.43720697301657",
+        "y": "36.68307078876606"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "후포역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 1
+    }
+  }
+}

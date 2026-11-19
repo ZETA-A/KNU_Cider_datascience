@@ -1,0 +1,32 @@
+{
+  "query": "대전광역시 흑석리역",
+  "collected_at": "2026-11-20T03:06:42.312743+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "대전 서구 흑석동 670-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10961436",
+        "phone": "",
+        "place_name": "흑석리화물역",
+        "place_url": "http://place.map.kakao.com/10961436",
+        "road_address_name": "대전 서구 세점길 29",
+        "x": "127.339241015135",
+        "y": "36.2552597446921"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "흑석리역",
+        "region": [],
+        "selected_region": "대전광역시"
+      },
+      "total_count": 1
+    }
+  }
+}

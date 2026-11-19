@@ -1,0 +1,46 @@
+{
+  "query": "경상북도 부조역",
+  "collected_at": "2026-11-20T03:07:07.950008+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 경주시 강동면 유금리 1096",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "7912985",
+        "phone": "",
+        "place_name": "부조역 (폐역)",
+        "place_url": "http://place.map.kakao.com/7912985",
+        "road_address_name": "",
+        "x": "129.275468823299",
+        "y": "35.9914636517219"
+      },
+      {
+        "address_name": "경북 경주시 강동면 유금리 552-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "1209220196",
+        "phone": "",
+        "place_name": "부조신호장",
+        "place_url": "http://place.map.kakao.com/1209220196",
+        "road_address_name": "",
+        "x": "129.28252657974",
+        "y": "36.0019938803797"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "부조역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 2
+    }
+  }
+}

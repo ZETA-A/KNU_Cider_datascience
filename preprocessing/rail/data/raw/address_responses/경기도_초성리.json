@@ -1,0 +1,46 @@
+{
+  "query": "경기도 초성리역",
+  "collected_at": "2026-11-20T03:06:46.608117+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 연천군 청산면 초성리 441",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1483707701",
+        "phone": "",
+        "place_name": "초성리역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1483707701",
+        "road_address_name": "경기 연천군 청산면 청신로 72",
+        "x": "127.068362796133",
+        "y": "37.9812677987238"
+      },
+      {
+        "address_name": "경기 연천군 청산면 초성리 170-1",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 수도권1호선",
+        "distance": "",
+        "id": "1701587971",
+        "phone": "1544-7788",
+        "place_name": "청산역 1호선",
+        "place_url": "http://place.map.kakao.com/1701587971",
+        "road_address_name": "경기 연천군 청산면 학담로 46",
+        "x": "127.074273958107",
+        "y": "37.9950890028797"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "초성리역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 4
+    }
+  }
+}

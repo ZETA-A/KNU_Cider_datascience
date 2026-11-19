@@ -1,0 +1,60 @@
+{
+  "query": "경상남도 북천역",
+  "collected_at": "2026-11-20T03:07:11.147235+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 하동군 북천면 직전리 522-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "9800588",
+        "phone": "1544-7788",
+        "place_name": "북천역",
+        "place_url": "http://place.map.kakao.com/9800588",
+        "road_address_name": "경남 하동군 북천면 경서대로 2347",
+        "x": "127.88362764124476",
+        "y": "35.11136327055193"
+      },
+      {
+        "address_name": "경남 하동군 북천면 직전리 1477-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1799731782",
+        "phone": "",
+        "place_name": "북천역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1799731782",
+        "road_address_name": "경남 하동군 북천면 경서대로 2446-6",
+        "x": "127.893144979903",
+        "y": "35.1134513020793"
+      },
+      {
+        "address_name": "경남 하동군 북천면 직전리 1476-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "98185598",
+        "phone": "",
+        "place_name": "북천역 화장실",
+        "place_url": "http://place.map.kakao.com/98185598",
+        "road_address_name": "경남 하동군 북천면 경서대로 2446-6",
+        "x": "127.893162528938",
+        "y": "35.1134511727716"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "북천역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 3
+    }
+  }
+}

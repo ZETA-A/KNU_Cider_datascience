@@ -1,0 +1,116 @@
+{
+  "query": "전라남도 벌교역",
+  "collected_at": "2026-11-20T03:07:02.260598+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 보성군 벌교읍 벌교리 890-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7893610",
+        "phone": "1544-7788",
+        "place_name": "벌교역",
+        "place_url": "http://place.map.kakao.com/7893610",
+        "road_address_name": "전남광주통합특별시 보성군 벌교읍 채동선로 228",
+        "x": "127.34530734535029",
+        "y": "34.842039900642376"
+      },
+      {
+        "address_name": "전남광주통합특별시 보성군 벌교읍 벌교리 890-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "1482295654",
+        "phone": "",
+        "place_name": "벌교역 광장주차장",
+        "place_url": "http://place.map.kakao.com/1482295654",
+        "road_address_name": "",
+        "x": "127.34578952371751",
+        "y": "34.842306247036184"
+      },
+      {
+        "address_name": "전남광주통합특별시 보성군 벌교읍 벌교리 625-5",
+        "category_group_code": "PM9",
+        "category_group_name": "약국",
+        "category_name": "의료,건강 > 약국",
+        "distance": "",
+        "id": "286279682",
+        "phone": "061-857-8977",
+        "place_name": "벌교역약국",
+        "place_url": "http://place.map.kakao.com/286279682",
+        "road_address_name": "전남광주통합특별시 보성군 벌교읍 채동선로 225",
+        "x": "127.34456856806563",
+        "y": "34.84263962466773"
+      },
+      {
+        "address_name": "전남광주통합특별시 보성군 벌교읍 벌교리 889-8",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "1374290289",
+        "phone": "",
+        "place_name": "벌교역 노외공영주차장",
+        "place_url": "http://place.map.kakao.com/1374290289",
+        "road_address_name": "",
+        "x": "127.34528738755839",
+        "y": "34.84249696769493"
+      },
+      {
+        "address_name": "전남광주통합특별시 보성군 벌교읍 벌교리 888-16",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 정보통신 > SK텔레콤 > SKT대리점",
+        "distance": "",
+        "id": "9243438",
+        "phone": "061-858-5111",
+        "place_name": "T world 봉화대리점 벌교역점",
+        "place_url": "http://place.map.kakao.com/9243438",
+        "road_address_name": "전남광주통합특별시 보성군 벌교읍 홍암로 1",
+        "x": "127.345106874434",
+        "y": "34.8427318443158"
+      },
+      {
+        "address_name": "전남광주통합특별시 보성군 벌교읍 벌교리 625-43",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페 > 커피전문점 > 메가MGC커피",
+        "distance": "",
+        "id": "1170053701",
+        "phone": "061-858-0086",
+        "place_name": "메가MGC커피 전남벌교역점",
+        "place_url": "http://place.map.kakao.com/1170053701",
+        "road_address_name": "전남광주통합특별시 보성군 벌교읍 계성1길 2",
+        "x": "127.344800596954",
+        "y": "34.8426975581961"
+      },
+      {
+        "address_name": "전남광주통합특별시 보성군 벌교읍 벌교리 890-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "759642903",
+        "phone": "",
+        "place_name": "코레일 벌교역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/759642903",
+        "road_address_name": "전남광주통합특별시 보성군 벌교읍 채동선로 228",
+        "x": "127.3454959191438",
+        "y": "34.84216465994242"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 7,
+      "same_name": {
+        "keyword": "벌교역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 7
+    }
+  }
+}

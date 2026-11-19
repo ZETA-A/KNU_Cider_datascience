@@ -1,0 +1,172 @@
+{
+  "query": "전라남도 화순역",
+  "collected_at": "2026-11-20T03:07:01.479503+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 화순군 화순읍 벽라리 507",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8693299",
+        "phone": "1544-7788",
+        "place_name": "화순역",
+        "place_url": "http://place.map.kakao.com/8693299",
+        "road_address_name": "전남광주통합특별시 화순군 화순읍 오성로 488-5",
+        "x": "126.96218714904089",
+        "y": "35.05154506718121"
+      },
+      {
+        "address_name": "전남광주통합특별시 화순군 화순읍 벽라리 483",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "165545486",
+        "phone": "",
+        "place_name": "화순역앞교차로",
+        "place_url": "http://place.map.kakao.com/165545486",
+        "road_address_name": "",
+        "x": "126.962033307245",
+        "y": "35.0523769888761"
+      },
+      {
+        "address_name": "전남광주통합특별시 화순군 능주면 관영리 230-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8218316",
+        "phone": "1544-7788",
+        "place_name": "능주역",
+        "place_url": "http://place.map.kakao.com/8218316",
+        "road_address_name": "전남광주통합특별시 화순군 능주면 학포로 1896-10",
+        "x": "126.963992403475",
+        "y": "34.9866858766029"
+      },
+      {
+        "address_name": "전남광주통합특별시 화순군 이양면 오류리 664-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8057352",
+        "phone": "1544-7788",
+        "place_name": "이양역",
+        "place_url": "http://place.map.kakao.com/8057352",
+        "road_address_name": "전남광주통합특별시 화순군 이양면 이양로 134",
+        "x": "126.98975695734036",
+        "y": "34.891608295796324"
+      },
+      {
+        "address_name": "전남광주통합특별시 화순군 화순읍 앵남리 754-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "24810633",
+        "phone": "",
+        "place_name": "앵남역 (폐역)",
+        "place_url": "http://place.map.kakao.com/24810633",
+        "road_address_name": "전남광주통합특별시 화순군 화순읍 지강로 646",
+        "x": "126.90629180922",
+        "y": "35.0504186965883"
+      },
+      {
+        "address_name": "전남광주통합특별시 화순군 춘양면 화림리 665",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25665906",
+        "phone": "",
+        "place_name": "석정리역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25665906",
+        "road_address_name": "",
+        "x": "126.962057347175",
+        "y": "34.9552520947564"
+      },
+      {
+        "address_name": "전남광주통합특별시 화순군 이양면 송정리 407-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8265654",
+        "phone": "",
+        "place_name": "도림역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8265654",
+        "road_address_name": "전남광주통합특별시 화순군 이양면 송정길 20-1",
+        "x": "127.011019781986",
+        "y": "34.8670612649257"
+      },
+      {
+        "address_name": "전남광주통합특별시 화순군 능주면 만수리 산 1-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25414190",
+        "phone": "",
+        "place_name": "만수역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25414190",
+        "road_address_name": "",
+        "x": "126.952657824208",
+        "y": "35.0186486316996"
+      },
+      {
+        "address_name": "전남광주통합특별시 화순군 청풍면 풍암리 57-6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25626842",
+        "phone": "",
+        "place_name": "입교역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25626842",
+        "road_address_name": "전남광주통합특별시 화순군 청풍면 차풍로 681",
+        "x": "126.985044111267",
+        "y": "34.9334614480239"
+      },
+      {
+        "address_name": "전남광주통합특별시 화순군 동면 천덕리 1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25665916",
+        "phone": "",
+        "place_name": "복암역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25665916",
+        "road_address_name": "전남광주통합특별시 화순군 동면 충의로 970-11",
+        "x": "127.062130667546",
+        "y": "35.031802103375"
+      },
+      {
+        "address_name": "전남광주통합특별시 화순군 화순읍 만연리 214",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집",
+        "distance": "",
+        "id": "12017665",
+        "phone": "",
+        "place_name": "종착역",
+        "place_url": "http://place.map.kakao.com/12017665",
+        "road_address_name": "전남광주통합특별시 화순군 화순읍 만연로 48-2",
+        "x": "126.991142425117",
+        "y": "35.0601137006803"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 11,
+      "same_name": {
+        "keyword": "화순역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 11
+    }
+  }
+}

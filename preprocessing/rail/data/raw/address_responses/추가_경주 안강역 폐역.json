@@ -1,0 +1,60 @@
+{
+  "query": "경주 안강역 폐역",
+  "collected_at": "2026-11-20T03:08:27.718145+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 경주시 안강읍 안강리 433-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1174302072",
+        "phone": "",
+        "place_name": "안강역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1174302072",
+        "road_address_name": "경북 경주시 안강읍 비화원로 15-1",
+        "x": "129.230918876663",
+        "y": "35.9891850556938"
+      },
+      {
+        "address_name": "경북 경주시 안강읍 사방리 576-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25622880",
+        "phone": "",
+        "place_name": "사방역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25622880",
+        "road_address_name": "경북 경주시 안강읍 안현로 886-3",
+        "x": "129.232378079073",
+        "y": "35.9377111565524"
+      },
+      {
+        "address_name": "경북 경주시 안강읍 청령리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "10844101",
+        "phone": "",
+        "place_name": "청령역 (폐역)",
+        "place_url": "http://place.map.kakao.com/10844101",
+        "road_address_name": "",
+        "x": "129.232814126635",
+        "y": "35.91382574709"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "안강역 폐역",
+        "region": [],
+        "selected_region": "경북 경주시"
+      },
+      "total_count": 3
+    }
+  }
+}

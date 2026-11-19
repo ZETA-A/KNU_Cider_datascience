@@ -1,0 +1,116 @@
+{
+  "query": "충청남도 강경역",
+  "collected_at": "2026-11-20T03:06:56.616244+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충남 논산시 강경읍 대흥리 32-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "792965278",
+        "phone": "1588-7788",
+        "place_name": "강경역",
+        "place_url": "http://place.map.kakao.com/792965278",
+        "road_address_name": "충남 논산시 강경읍 대흥로 1",
+        "x": "127.01552321803025",
+        "y": "36.1542436067466"
+      },
+      {
+        "address_name": "충남 논산시 강경읍 서창리 51-1",
+        "category_group_code": "CT1",
+        "category_group_name": "문화시설",
+        "category_name": "문화,예술 > 문화시설 > 전시관",
+        "distance": "",
+        "id": "26397194",
+        "phone": "041-745-3444",
+        "place_name": "강경역사관",
+        "place_url": "http://place.map.kakao.com/26397194",
+        "road_address_name": "충남 논산시 강경읍 계백로167번길 50",
+        "x": "127.015136898613",
+        "y": "36.1621049104814"
+      },
+      {
+        "address_name": "충남 논산시 강경읍 대흥리 32-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "20589265",
+        "phone": "",
+        "place_name": "강경역주차장",
+        "place_url": "http://place.map.kakao.com/20589265",
+        "road_address_name": "충남 논산시 강경읍 대흥로 1",
+        "x": "127.015811078826",
+        "y": "36.1544625632409"
+      },
+      {
+        "address_name": "충남 논산시 강경읍 서창리 51-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소 > 문화유적",
+        "distance": "",
+        "id": "12656825",
+        "phone": "",
+        "place_name": "강경역사관(구 한일은행 강경지점)",
+        "place_url": "http://place.map.kakao.com/12656825",
+        "road_address_name": "충남 논산시 강경읍 계백로167번길 50",
+        "x": "127.01512578661544",
+        "y": "36.16211392397896"
+      },
+      {
+        "address_name": "충남 논산시 강경읍 대흥리 32-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 관리,운영 > 기차역관리운영",
+        "distance": "",
+        "id": "9685723",
+        "phone": "041-746-4205",
+        "place_name": "강경역 전기분소",
+        "place_url": "http://place.map.kakao.com/9685723",
+        "road_address_name": "충남 논산시 강경읍 대흥로 1",
+        "x": "127.015517658702",
+        "y": "36.1542282868881"
+      },
+      {
+        "address_name": "충남 논산시 강경읍 대흥리 17-2",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > CU",
+        "distance": "",
+        "id": "24893298",
+        "phone": "041-745-4305",
+        "place_name": "CU 강경역점",
+        "place_url": "http://place.map.kakao.com/24893298",
+        "road_address_name": "충남 논산시 강경읍 대흥로 17-1",
+        "x": "127.01402880432929",
+        "y": "36.155555052316195"
+      },
+      {
+        "address_name": "충남 논산시 강경읍 대흥리 17-2",
+        "category_group_code": "BK9",
+        "category_group_name": "은행",
+        "category_name": "금융,보험 > 금융서비스 > 은행 > ATM",
+        "distance": "",
+        "id": "1059870631",
+        "phone": "",
+        "place_name": "CU ATM 강경역점",
+        "place_url": "http://place.map.kakao.com/1059870631",
+        "road_address_name": "충남 논산시 강경읍 대흥로 17-1",
+        "x": "127.014073255546",
+        "y": "36.1555550471005"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 7,
+      "same_name": {
+        "keyword": "강경역",
+        "region": [],
+        "selected_region": "충청남도"
+      },
+      "total_count": 7
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "query": "인천공항1터미널역",
+  "collected_at": "2026-11-20T03:08:28.530283+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "인천 영종구 운서동 2851",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 공항철도",
+        "distance": "",
+        "id": "21161050",
+        "phone": "1599-7788",
+        "place_name": "인천공항1터미널역 공항철도",
+        "place_url": "http://place.map.kakao.com/21161050",
+        "road_address_name": "인천 영종구 공항로 271",
+        "x": "126.45258454579164",
+        "y": "37.44752854508576"
+      },
+      {
+        "address_name": "인천 영종구 운서동 2851",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 교통시설",
+        "distance": "",
+        "id": "1535108967",
+        "phone": "1577-2600",
+        "place_name": "인천공항1터미널역 자기부상철도",
+        "place_url": "http://place.map.kakao.com/1535108967",
+        "road_address_name": "인천 영종구 공항로 271",
+        "x": "126.452349810171",
+        "y": "37.4476391820171"
+      },
+      {
+        "address_name": "인천 영종구 운서동 2851",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > GS25",
+        "distance": "",
+        "id": "1662657117",
+        "phone": "",
+        "place_name": "GS25 S인천공항1터미널역점",
+        "place_url": "http://place.map.kakao.com/1662657117",
+        "road_address_name": "인천 영종구 공항로 271",
+        "x": "126.452346623608",
+        "y": "37.447611236149"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "인천공항1터미널역",
+        "region": [],
+        "selected_region": ""
+      },
+      "total_count": 3
+    }
+  }
+}

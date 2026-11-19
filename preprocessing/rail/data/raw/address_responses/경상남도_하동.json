@@ -1,0 +1,172 @@
+{
+  "query": "경상남도 하동역",
+  "collected_at": "2026-11-20T03:07:11.247962+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 하동군 하동읍 비파리 239",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "9529877",
+        "phone": "1544-7788",
+        "place_name": "하동역",
+        "place_url": "http://place.map.kakao.com/9529877",
+        "road_address_name": "경남 하동군 하동읍 너뱅이길 30",
+        "x": "127.76179368400078",
+        "y": "35.06395568280527"
+      },
+      {
+        "address_name": "경남 하동군 하동읍 비파리 252-4",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1149066110",
+        "phone": "",
+        "place_name": "하동역 주차장",
+        "place_url": "http://place.map.kakao.com/1149066110",
+        "road_address_name": "",
+        "x": "127.760686830178",
+        "y": "35.0634037945755"
+      },
+      {
+        "address_name": "경남 하동군 하동읍 비파리 313-7",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페 > 테마카페 > 디저트카페",
+        "distance": "",
+        "id": "1715332346",
+        "phone": "",
+        "place_name": "1968하동역카페",
+        "place_url": "http://place.map.kakao.com/1715332346",
+        "road_address_name": "경남 하동군 하동읍 경서대로 236",
+        "x": "127.757977490877",
+        "y": "35.0709370837329"
+      },
+      {
+        "address_name": "경남 하동군 하동읍 비파리 253-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "270407175",
+        "phone": "",
+        "place_name": "하동역교차로",
+        "place_url": "http://place.map.kakao.com/270407175",
+        "road_address_name": "",
+        "x": "127.758539220366",
+        "y": "35.0623302196996"
+      },
+      {
+        "address_name": "경남 하동군 북천면 직전리 522-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "9800588",
+        "phone": "1544-7788",
+        "place_name": "북천역",
+        "place_url": "http://place.map.kakao.com/9800588",
+        "road_address_name": "경남 하동군 북천면 경서대로 2347",
+        "x": "127.88362764124476",
+        "y": "35.11136327055193"
+      },
+      {
+        "address_name": "경남 하동군 횡천면 남산리 524",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8619400",
+        "phone": "1544-7788",
+        "place_name": "횡천역",
+        "place_url": "http://place.map.kakao.com/8619400",
+        "road_address_name": "",
+        "x": "127.80166003231",
+        "y": "35.099269270891"
+      },
+      {
+        "address_name": "경남 하동군 북천면 직전리 1477-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1799731782",
+        "phone": "",
+        "place_name": "북천역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1799731782",
+        "road_address_name": "경남 하동군 북천면 경서대로 2446-6",
+        "x": "127.893144979903",
+        "y": "35.1134513020793"
+      },
+      {
+        "address_name": "경남 하동군 횡천면 횡천리 159-20",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1393651851",
+        "phone": "",
+        "place_name": "횡천역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1393651851",
+        "road_address_name": "경남 하동군 횡천면 중마길 272",
+        "x": "127.808695001804",
+        "y": "35.1031055124921"
+      },
+      {
+        "address_name": "경남 하동군 양보면 우복리 816-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "605901810",
+        "phone": "",
+        "place_name": "양보역 (폐역)",
+        "place_url": "http://place.map.kakao.com/605901810",
+        "road_address_name": "경남 하동군 양보면 하성길 13-6",
+        "x": "127.843762845679",
+        "y": "35.0896637495758"
+      },
+      {
+        "address_name": "경남 하동군 북천면 직전리 1476-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "98185598",
+        "phone": "",
+        "place_name": "북천역 화장실",
+        "place_url": "http://place.map.kakao.com/98185598",
+        "road_address_name": "경남 하동군 북천면 경서대로 2446-6",
+        "x": "127.893162528938",
+        "y": "35.1134511727716"
+      },
+      {
+        "address_name": "경남 하동군 북천면 직전리 573",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기",
+        "distance": "",
+        "id": "954838663",
+        "phone": "",
+        "place_name": "고향역한우마을",
+        "place_url": "http://place.map.kakao.com/954838663",
+        "road_address_name": "경남 하동군 북천면 경서대로 2436",
+        "x": "127.8924145858105",
+        "y": "35.11336384467763"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 11,
+      "same_name": {
+        "keyword": "하동역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 11
+    }
+  }
+}

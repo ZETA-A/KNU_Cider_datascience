@@ -1,0 +1,17 @@
+{
+  "query": "경주 구서경주역",
+  "collected_at": "2026-11-20T03:08:28.987895+09:00",
+  "response": {
+    "documents": [],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 0,
+      "same_name": {
+        "keyword": "구서경주역",
+        "region": [],
+        "selected_region": "경북 경주시"
+      },
+      "total_count": 0
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "query": "충청북도 오근장역",
+  "collected_at": "2026-11-20T03:06:54.737054+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충북 청주시 청원구 외남동 241-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "402140602",
+        "phone": "1544-7788",
+        "place_name": "오근장역",
+        "place_url": "http://place.map.kakao.com/402140602",
+        "road_address_name": "충북 청주시 청원구 토성로 443",
+        "x": "127.47856811890439",
+        "y": "36.700110454607"
+      },
+      {
+        "address_name": "충북 청주시 청원구 외남동 241-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "20519493",
+        "phone": "02-6952-8100",
+        "place_name": "오근장역 주차장",
+        "place_url": "http://place.map.kakao.com/20519493",
+        "road_address_name": "충북 청주시 청원구 토성로 443",
+        "x": "127.479127146059",
+        "y": "36.7003902563882"
+      },
+      {
+        "address_name": "충북 청주시 청원구 외남동 241-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "482994833",
+        "phone": "",
+        "place_name": "오근장역 화장실",
+        "place_url": "http://place.map.kakao.com/482994833",
+        "road_address_name": "충북 청주시 청원구 토성로 443",
+        "x": "127.478461573028",
+        "y": "36.6998919109422"
+      },
+      {
+        "address_name": "충북 청주시 청원구 오동동 765",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 부동산서비스 > 분양사무소",
+        "distance": "",
+        "id": "2067481662",
+        "phone": "",
+        "place_name": "오송역헬로우시티 주택홍보관",
+        "place_url": "http://place.map.kakao.com/2067481662",
+        "road_address_name": "",
+        "x": "127.48071251744",
+        "y": "36.6854171652224"
+      },
+      {
+        "address_name": "충북 청주시 청원구 외남동 241-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "174433084",
+        "phone": "",
+        "place_name": "코레일 오근장역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/174433084",
+        "road_address_name": "충북 청주시 청원구 토성로 443",
+        "x": "127.479129451238",
+        "y": "36.7004010605373"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "오근장역",
+        "region": [],
+        "selected_region": "충청북도"
+      },
+      "total_count": 5
+    }
+  }
+}

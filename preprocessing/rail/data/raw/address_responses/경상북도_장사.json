@@ -1,0 +1,60 @@
+{
+  "query": "경상북도 장사역",
+  "collected_at": "2026-11-20T03:07:08.469107+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 영덕군 남정면 장사리 440-63",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "354449133",
+        "phone": "1544-7788",
+        "place_name": "장사역",
+        "place_url": "http://place.map.kakao.com/354449133",
+        "road_address_name": "경북 영덕군 남정면 진불2길 26",
+        "x": "129.36946597646465",
+        "y": "36.28440650400999"
+      },
+      {
+        "address_name": "경북 영덕군 남정면 장사리 404-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1708383000",
+        "phone": "",
+        "place_name": "장사역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1708383000",
+        "road_address_name": "",
+        "x": "129.369427084278",
+        "y": "36.2840036457818"
+      },
+      {
+        "address_name": "경북 영덕군 남정면 장사리 403-2",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "645149195",
+        "phone": "",
+        "place_name": "장사역 주차장",
+        "place_url": "http://place.map.kakao.com/645149195",
+        "road_address_name": "",
+        "x": "129.369604300458",
+        "y": "36.2847118892187"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "장사역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 3
+    }
+  }
+}

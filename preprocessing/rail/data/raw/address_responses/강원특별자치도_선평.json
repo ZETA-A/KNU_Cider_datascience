@@ -1,0 +1,32 @@
+{
+  "query": "강원특별자치도 선평역",
+  "collected_at": "2026-11-20T03:06:50.834150+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 정선군 남면 낙동리 174-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7946499",
+        "phone": "1544-7788",
+        "place_name": "선평역",
+        "place_url": "http://place.map.kakao.com/7946499",
+        "road_address_name": "",
+        "x": "128.712715379224",
+        "y": "37.3218174641783"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "선평역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 1
+    }
+  }
+}

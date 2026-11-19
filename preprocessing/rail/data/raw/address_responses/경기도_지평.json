@@ -1,0 +1,88 @@
+{
+  "query": "경기도 지평역",
+  "collected_at": "2026-11-20T03:06:44.257869+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 양평군 지평면 지평리 1120-10",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "25041486",
+        "phone": "1544-7788",
+        "place_name": "지평역",
+        "place_url": "http://place.map.kakao.com/25041486",
+        "road_address_name": "경기 양평군 지평면 지평역길 32",
+        "x": "127.629671068247",
+        "y": "37.4768806832667"
+      },
+      {
+        "address_name": "경기 양평군 지평면 지평리 1120-10",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경의중앙선",
+        "distance": "",
+        "id": "2010086364",
+        "phone": "1544-7788",
+        "place_name": "지평역 경의중앙선",
+        "place_url": "http://place.map.kakao.com/2010086364",
+        "road_address_name": "경기 양평군 지평면 지평역길 32",
+        "x": "127.62890592244803",
+        "y": "37.476907283345135"
+      },
+      {
+        "address_name": "경기 양평군 지평면 지평리 1120-10",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "615046169",
+        "phone": "",
+        "place_name": "지평역 주차장",
+        "place_url": "http://place.map.kakao.com/615046169",
+        "road_address_name": "",
+        "x": "127.629168420428",
+        "y": "37.4773374626086"
+      },
+      {
+        "address_name": "경기 양평군 지평면 지평리 1120-24",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1061400259",
+        "phone": "",
+        "place_name": "지평역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1061400259",
+        "road_address_name": "",
+        "x": "127.629800075312",
+        "y": "37.4767610642903"
+      },
+      {
+        "address_name": "경기 양평군 지평면 지평리 1095-1",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > GS25",
+        "distance": "",
+        "id": "1478341640",
+        "phone": "",
+        "place_name": "GS25 양평지평리점",
+        "place_url": "http://place.map.kakao.com/1478341640",
+        "road_address_name": "경기 양평군 지평면 지평의병로 32",
+        "x": "127.63059128600504",
+        "y": "37.4772803224906"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "지평역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 6
+    }
+  }
+}

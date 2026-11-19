@@ -1,0 +1,74 @@
+{
+  "query": "충청북도 봉양역",
+  "collected_at": "2026-11-20T03:06:54.935705+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충북 제천시 봉양읍 장평리 760-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7900855",
+        "phone": "1544-7788",
+        "place_name": "봉양역",
+        "place_url": "http://place.map.kakao.com/7900855",
+        "road_address_name": "충북 제천시 봉양읍 주포로8길 58",
+        "x": "128.12978836196183",
+        "y": "37.13035471996535"
+      },
+      {
+        "address_name": "충북 제천시 봉양읍 공전리 428",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8187263",
+        "phone": "1544-7788",
+        "place_name": "공전역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8187263",
+        "road_address_name": "충북 제천시 봉양읍 의암로 698",
+        "x": "128.078156354613",
+        "y": "37.1008180891024"
+      },
+      {
+        "address_name": "충북 제천시 봉양읍 구학리 46-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25401023",
+        "phone": "",
+        "place_name": "구학역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25401023",
+        "road_address_name": "충북 제천시 봉양읍 제원로 340",
+        "x": "128.11537334449",
+        "y": "37.1573495602167"
+      },
+      {
+        "address_name": "충북 제천시 봉양읍 학산리 371-7",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25401033",
+        "phone": "",
+        "place_name": "연교역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25401033",
+        "road_address_name": "충북 제천시 봉양읍 제원로11길 77-16",
+        "x": "128.09614528371225",
+        "y": "37.18768582478173"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "봉양역",
+        "region": [],
+        "selected_region": "충청북도"
+      },
+      "total_count": 4
+    }
+  }
+}

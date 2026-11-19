@@ -1,0 +1,46 @@
+{
+  "query": "경상북도 옥산역",
+  "collected_at": "2026-11-20T03:07:05.361017+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 상주시 공성면 산현리 846-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10617914",
+        "phone": "1588-7788",
+        "place_name": "옥산역",
+        "place_url": "http://place.map.kakao.com/10617914",
+        "road_address_name": "경북 상주시 공성면 산현1길 28",
+        "x": "128.094399062852",
+        "y": "36.2829267972852"
+      },
+      {
+        "address_name": "경북 경산시 옥산동 195-3",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기 > 갈비 > 명륜진사갈비",
+        "distance": "",
+        "id": "461590371",
+        "phone": "053-814-9279",
+        "place_name": "명륜진사갈비 경북경산역점",
+        "place_url": "http://place.map.kakao.com/461590371",
+        "road_address_name": "경북 경산시 옥산로 124",
+        "x": "128.72388762350667",
+        "y": "35.82612949364904"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "옥산역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 2
+    }
+  }
+}

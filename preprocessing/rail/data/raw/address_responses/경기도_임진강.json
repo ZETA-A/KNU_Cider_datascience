@@ -1,0 +1,88 @@
+{
+  "query": "경기도 임진강역",
+  "collected_at": "2026-11-20T03:06:46.215226+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 파주시 문산읍 마정리 1253-3",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경의중앙선",
+        "distance": "",
+        "id": "809302145",
+        "phone": "",
+        "place_name": "임진강역 경의중앙선",
+        "place_url": "http://place.map.kakao.com/809302145",
+        "road_address_name": "경기 파주시 문산읍 임진각로 115",
+        "x": "126.747078454706",
+        "y": "37.8882750558283"
+      },
+      {
+        "address_name": "경기 파주시 문산읍 마정리 1253-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10749035",
+        "phone": "1544-7788",
+        "place_name": "임진강역",
+        "place_url": "http://place.map.kakao.com/10749035",
+        "road_address_name": "경기 파주시 문산읍 임진각로 115",
+        "x": "126.746977405278",
+        "y": "37.8885703484595"
+      },
+      {
+        "address_name": "경기 파주시 문산읍 마정리 1265-5",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "20563148",
+        "phone": "",
+        "place_name": "임진강역 주차장",
+        "place_url": "http://place.map.kakao.com/20563148",
+        "road_address_name": "",
+        "x": "126.748673906206",
+        "y": "37.8884586617271"
+      },
+      {
+        "address_name": "경기 파주시 문산읍 마정리 1253-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1131580622",
+        "phone": "",
+        "place_name": "임진강역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1131580622",
+        "road_address_name": "경기 파주시 문산읍 임진각로 115",
+        "x": "126.747002569065",
+        "y": "37.8885253553198"
+      },
+      {
+        "address_name": "경기 파주시 문산읍 마정리 1253-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "1661204114",
+        "phone": "",
+        "place_name": "코레일 임진강역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/1661204114",
+        "road_address_name": "경기 파주시 문산읍 임진각로 115",
+        "x": "126.74867392764445",
+        "y": "37.88845235515997"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "임진강역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 6
+    }
+  }
+}

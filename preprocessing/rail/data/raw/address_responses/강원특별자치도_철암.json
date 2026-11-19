@@ -1,0 +1,60 @@
+{
+  "query": "강원특별자치도 철암역",
+  "collected_at": "2026-11-20T03:06:48.833721+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 태백시 철암동 370-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "1164610074",
+        "phone": "1544-7788",
+        "place_name": "철암역",
+        "place_url": "http://place.map.kakao.com/1164610074",
+        "road_address_name": "강원특별자치도 태백시 동태백로 389",
+        "x": "129.036556981873",
+        "y": "37.1129964167754"
+      },
+      {
+        "address_name": "강원특별자치도 태백시 철암동 371-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소 > 문화유적",
+        "distance": "",
+        "id": "10849841",
+        "phone": "033-550-2879",
+        "place_name": "철암역두 선탄시설",
+        "place_url": "http://place.map.kakao.com/10849841",
+        "road_address_name": "강원특별자치도 태백시 상투바우길 3",
+        "x": "129.0356824732982",
+        "y": "37.114870016176035"
+      },
+      {
+        "address_name": "강원특별자치도 태백시 철암동 370-1",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점",
+        "distance": "",
+        "id": "21553319",
+        "phone": "",
+        "place_name": "스토리웨이편의점 철암역",
+        "place_url": "http://place.map.kakao.com/21553319",
+        "road_address_name": "강원특별자치도 태백시 동태백로 389",
+        "x": "129.036556885371",
+        "y": "37.1129928147975"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "철암역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 3
+    }
+  }
+}

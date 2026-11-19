@@ -1,0 +1,32 @@
+{
+  "query": "전라남도 남평역",
+  "collected_at": "2026-11-20T03:07:03.239518+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 나주시 남평읍 광촌리 549",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1493619935",
+        "phone": "",
+        "place_name": "남평역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1493619935",
+        "road_address_name": "전남광주통합특별시 나주시 남평읍 동촌로 313",
+        "x": "126.871712723349",
+        "y": "35.0569094069476"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "남평역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 1
+    }
+  }
+}

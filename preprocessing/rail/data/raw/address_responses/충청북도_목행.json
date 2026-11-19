@@ -1,0 +1,46 @@
+{
+  "query": "충청북도 목행역",
+  "collected_at": "2026-11-20T03:06:54.141134+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충북 충주시 목행동 170",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "11061943",
+        "phone": "",
+        "place_name": "목행역 (폐역)",
+        "place_url": "http://place.map.kakao.com/11061943",
+        "road_address_name": "충북 충주시 목수1길 13-10",
+        "x": "127.932122893861",
+        "y": "37.0169618009369"
+      },
+      {
+        "address_name": "충북 충주시 목행동 595-7",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "10116528",
+        "phone": "043-855-9233",
+        "place_name": "간이역 목행역점",
+        "place_url": "http://place.map.kakao.com/10116528",
+        "road_address_name": "충북 충주시 행정13길 16",
+        "x": "127.91844013548271",
+        "y": "37.014535642234975"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "목행역",
+        "region": [],
+        "selected_region": "충청북도"
+      },
+      "total_count": 2
+    }
+  }
+}
