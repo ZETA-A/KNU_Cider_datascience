@@ -1,0 +1,32 @@
+{
+  "query": "강원특별자치도 연당역",
+  "collected_at": "2026-11-20T03:06:50.553059+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 영월군 남면 연당리 1174",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8011970",
+        "phone": "",
+        "place_name": "연당역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8011970",
+        "road_address_name": "강원특별자치도 영월군 남면 영월로 792-9",
+        "x": "128.39601474097",
+        "y": "37.1850271585923"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "연당역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 1
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "query": "전북특별자치도 신태인역",
+  "collected_at": "2026-11-20T03:06:59.151456+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전북특별자치도 정읍시 신태인읍 신태인리 132-180",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7988433",
+        "phone": "1544-7788",
+        "place_name": "신태인역",
+        "place_url": "http://place.map.kakao.com/7988433",
+        "road_address_name": "전북특별자치도 정읍시 신태인읍 정신로 1163",
+        "x": "126.884446681919",
+        "y": "35.6879955184124"
+      },
+      {
+        "address_name": "전북특별자치도 정읍시 신태인읍 신태인리 132-24",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "20518733",
+        "phone": "",
+        "place_name": "신태인역주차장",
+        "place_url": "http://place.map.kakao.com/20518733",
+        "road_address_name": "",
+        "x": "126.884817709074",
+        "y": "35.6881148429374"
+      },
+      {
+        "address_name": "전북특별자치도 정읍시 신태인읍 신태인리 230-1",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > GS25",
+        "distance": "",
+        "id": "175956263",
+        "phone": "080-999-5425",
+        "place_name": "GS25 신태인역점",
+        "place_url": "http://place.map.kakao.com/175956263",
+        "road_address_name": "전북특별자치도 정읍시 신태인읍 신태인중앙로 9",
+        "x": "126.88659532244002",
+        "y": "35.68885648146656"
+      },
+      {
+        "address_name": "전북특별자치도 정읍시 신태인읍 신태인리 132-180",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "1128068789",
+        "phone": "1661-9408",
+        "place_name": "신태인역 주차장 전기차충전소",
+        "place_url": "http://place.map.kakao.com/1128068789",
+        "road_address_name": "전북특별자치도 정읍시 신태인읍 정신로 1163",
+        "x": "126.88483908161476",
+        "y": "35.68784898572177"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "신태인역",
+        "region": [],
+        "selected_region": "전북특별자치도"
+      },
+      "total_count": 4
+    }
+  }
+}

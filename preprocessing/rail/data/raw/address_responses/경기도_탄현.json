@@ -1,0 +1,144 @@
+{
+  "query": "경기도 탄현역",
+  "collected_at": "2026-11-20T03:06:45.909061+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 고양시 일산서구 덕이동 238-12",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경의중앙선",
+        "distance": "",
+        "id": "26352445",
+        "phone": "1544-7788",
+        "place_name": "탄현역 경의중앙선",
+        "place_url": "http://place.map.kakao.com/26352445",
+        "road_address_name": "경기 고양시 일산서구 경의로 856",
+        "x": "126.761078262576",
+        "y": "37.6939889446111"
+      },
+      {
+        "address_name": "경기 고양시 일산서구 일산동 655-691",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경의중앙선",
+        "distance": "",
+        "id": "26352286",
+        "phone": "1544-7788",
+        "place_name": "일산역 경의중앙선",
+        "place_url": "http://place.map.kakao.com/26352286",
+        "road_address_name": "경기 고양시 일산서구 경의로 672",
+        "x": "126.7695084298458",
+        "y": "37.68222907297604"
+      },
+      {
+        "address_name": "경기 고양시 일산서구 일산동 655-691",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 서해선",
+        "distance": "",
+        "id": "731482721",
+        "phone": "",
+        "place_name": "일산역 서해선",
+        "place_url": "http://place.map.kakao.com/731482721",
+        "road_address_name": "경기 고양시 일산서구 경의로 672",
+        "x": "126.77055391257012",
+        "y": "37.68177882144443"
+      },
+      {
+        "address_name": "경기 파주시 야당동 1088",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경의중앙선",
+        "distance": "",
+        "id": "27221936",
+        "phone": "1544-7788",
+        "place_name": "야당역 경의중앙선",
+        "place_url": "http://place.map.kakao.com/27221936",
+        "road_address_name": "경기 파주시 소리천로 10",
+        "x": "126.761453983315",
+        "y": "37.712611015679"
+      },
+      {
+        "address_name": "경기 고양시 일산서구 대화동 2221",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 수도권3호선",
+        "distance": "",
+        "id": "21160547",
+        "phone": "1544-7788",
+        "place_name": "대화역 3호선",
+        "place_url": "http://place.map.kakao.com/21160547",
+        "road_address_name": "경기 고양시 일산서구 중앙로 지하 1569",
+        "x": "126.747500970967",
+        "y": "37.676157377075"
+      },
+      {
+        "address_name": "경기 고양시 일산서구 주엽동 166-7",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 수도권3호선",
+        "distance": "",
+        "id": "8514169",
+        "phone": "1544-7788",
+        "place_name": "주엽역 3호선",
+        "place_url": "http://place.map.kakao.com/8514169",
+        "road_address_name": "경기 고양시 일산서구 중앙로 지하 1432",
+        "x": "126.761263524195",
+        "y": "37.6701494878278"
+      },
+      {
+        "address_name": "경기 고양시 일산동구 풍동 1042",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경의중앙선",
+        "distance": "",
+        "id": "26352413",
+        "phone": "1544-7788",
+        "place_name": "풍산역 경의중앙선",
+        "place_url": "http://place.map.kakao.com/26352413",
+        "road_address_name": "경기 고양시 일산동구 경의로 486",
+        "x": "126.78608384011483",
+        "y": "37.672668497783"
+      },
+      {
+        "address_name": "경기 고양시 일산동구 풍동 1042",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 서해선",
+        "distance": "",
+        "id": "202717600",
+        "phone": "",
+        "place_name": "풍산역 서해선",
+        "place_url": "http://place.map.kakao.com/202717600",
+        "road_address_name": "경기 고양시 일산동구 경의로 486",
+        "x": "126.78651327978358",
+        "y": "37.67193317670881"
+      },
+      {
+        "address_name": "경기 파주시 야당동 417-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도",
+        "distance": "",
+        "id": "1232644006",
+        "phone": "",
+        "place_name": "경의선",
+        "place_url": "http://place.map.kakao.com/1232644006",
+        "road_address_name": "",
+        "x": "126.761390064221",
+        "y": "37.7123847424595"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 9,
+      "same_name": {
+        "keyword": "역",
+        "region": [],
+        "selected_region": "경기 고양시 일산서구 탄현동"
+      },
+      "total_count": 32
+    }
+  }
+}

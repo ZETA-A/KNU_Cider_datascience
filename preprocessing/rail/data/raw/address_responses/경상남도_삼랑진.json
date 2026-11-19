@@ -1,0 +1,144 @@
+{
+  "query": "경상남도 삼랑진역",
+  "collected_at": "2026-11-20T03:07:10.368029+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 밀양시 삼랑진읍 송지리 156-193",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7927284",
+        "phone": "1544-7788",
+        "place_name": "삼랑진역",
+        "place_url": "http://place.map.kakao.com/7927284",
+        "road_address_name": "경남 밀양시 삼랑진읍 천태로 72",
+        "x": "128.843088032844",
+        "y": "35.3994363381125"
+      },
+      {
+        "address_name": "경남 밀양시 삼랑진읍 송지리 156-197",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소 > 문화유적 > 탑,비석",
+        "distance": "",
+        "id": "26959323",
+        "phone": "",
+        "place_name": "삼랑진역 급수탑",
+        "place_url": "http://place.map.kakao.com/26959323",
+        "road_address_name": "경남 밀양시 삼랑진읍 천태로 72",
+        "x": "128.8448020472461",
+        "y": "35.398739478663835"
+      },
+      {
+        "address_name": "경남 밀양시 삼랑진읍 송지리 156-197",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "763729241",
+        "phone": "",
+        "place_name": "카카오T 삼랑진역 주차장",
+        "place_url": "http://place.map.kakao.com/763729241",
+        "road_address_name": "경남 밀양시 삼랑진읍 천태로 72",
+        "x": "128.84354526712",
+        "y": "35.3994572949278"
+      },
+      {
+        "address_name": "경남 밀양시 삼랑진읍 삼랑리 10-17",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 공원",
+        "distance": "",
+        "id": "1722197607",
+        "phone": "",
+        "place_name": "낙동강역공원",
+        "place_url": "http://place.map.kakao.com/1722197607",
+        "road_address_name": "",
+        "x": "128.832257125098",
+        "y": "35.3890898925028"
+      },
+      {
+        "address_name": "경남 밀양시 삼랑진읍 삼랑리 10-15",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8203394",
+        "phone": "",
+        "place_name": "낙동강역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8203394",
+        "road_address_name": "경남 밀양시 삼랑진읍 삼랑진로 119",
+        "x": "128.831743907259",
+        "y": "35.3893644244531"
+      },
+      {
+        "address_name": "경남 밀양시 삼랑진읍 임천리 1501-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 도로명",
+        "distance": "",
+        "id": "1723497186",
+        "phone": "",
+        "place_name": "밀양역~삼랑",
+        "place_url": "http://place.map.kakao.com/1723497186",
+        "road_address_name": "",
+        "x": "128.7963827344936",
+        "y": "35.45152144814719"
+      },
+      {
+        "address_name": "경남 밀양시 삼랑진읍 송지리 156-59",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > CU",
+        "distance": "",
+        "id": "908694870",
+        "phone": "",
+        "place_name": "CU 삼랑진역점",
+        "place_url": "http://place.map.kakao.com/908694870",
+        "road_address_name": "경남 밀양시 삼랑진읍 천태로 71-1",
+        "x": "128.842899512538",
+        "y": "35.3999060209293"
+      },
+      {
+        "address_name": "경남 밀양시 삼랑진읍 송지리 156-197",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 운송",
+        "distance": "",
+        "id": "804587452",
+        "phone": "042-1544-7788",
+        "place_name": "한국철도공사 삼랑진역",
+        "place_url": "http://place.map.kakao.com/804587452",
+        "road_address_name": "경남 밀양시 삼랑진읍 천태로 72",
+        "x": "128.84308695311537",
+        "y": "35.399437255761164"
+      },
+      {
+        "address_name": "경남 밀양시 삼랑진읍 송지리 156-197",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "652378423",
+        "phone": "",
+        "place_name": "코레일 삼랑진역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/652378423",
+        "road_address_name": "경남 밀양시 삼랑진읍 천태로 72",
+        "x": "128.84034382996413",
+        "y": "35.3990816757485"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 9,
+      "same_name": {
+        "keyword": "삼랑진역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 9
+    }
+  }
+}

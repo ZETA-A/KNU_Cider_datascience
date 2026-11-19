@@ -1,0 +1,60 @@
+{
+  "query": "경상북도 입실역",
+  "collected_at": "2026-11-20T03:07:06.746016+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 경주시 외동읍 입실리 1054-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1883896790",
+        "phone": "1544-7788",
+        "place_name": "입실역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1883896790",
+        "road_address_name": "경북 경주시 외동읍 입실로3길 23",
+        "x": "129.322518003749",
+        "y": "35.7152057701489"
+      },
+      {
+        "address_name": "경북 경주시 외동읍 입실리 1011-30",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "103915966",
+        "phone": "054-772-8533",
+        "place_name": "간이역 입실역점",
+        "place_url": "http://place.map.kakao.com/103915966",
+        "road_address_name": "경북 경주시 외동읍 입실로 64-1",
+        "x": "129.324643929588",
+        "y": "35.7141483312044"
+      },
+      {
+        "address_name": "경북 경주시 외동읍 입실리 1059-10",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 해물,생선 > 매운탕,해물탕",
+        "distance": "",
+        "id": "21250651",
+        "phone": "054-776-4411",
+        "place_name": "동해민물매운탕식당",
+        "place_url": "http://place.map.kakao.com/21250651",
+        "road_address_name": "경북 경주시 외동읍 입실로3길 25",
+        "x": "129.322892554904",
+        "y": "35.7154724532822"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "입실역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 3
+    }
+  }
+}

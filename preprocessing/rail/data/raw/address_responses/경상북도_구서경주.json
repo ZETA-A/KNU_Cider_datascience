@@ -1,0 +1,17 @@
+{
+  "query": "경상북도 구서경주역",
+  "collected_at": "2026-11-20T03:07:07.654035+09:00",
+  "response": {
+    "documents": [],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 0,
+      "same_name": {
+        "keyword": "구서경주역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 0
+    }
+  }
+}

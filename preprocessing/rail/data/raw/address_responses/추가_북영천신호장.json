@@ -1,0 +1,32 @@
+{
+  "query": "북영천신호장",
+  "collected_at": "2026-11-20T03:08:28.016553+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 영천시 화룡동 281-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8400293",
+        "phone": "1544-7788",
+        "place_name": "북영천신호장",
+        "place_url": "http://place.map.kakao.com/8400293",
+        "road_address_name": "경북 영천시 장수로 65",
+        "x": "128.91734118609227",
+        "y": "35.96601305455426"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "북영천신호장",
+        "region": [],
+        "selected_region": ""
+      },
+      "total_count": 1
+    }
+  }
+}

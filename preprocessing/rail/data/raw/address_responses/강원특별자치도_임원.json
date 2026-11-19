@@ -1,0 +1,32 @@
+{
+  "query": "강원특별자치도 임원역",
+  "collected_at": "2026-11-20T03:06:53.125096+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 삼척시 원덕읍 임원리 산 186-9",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "1767057495",
+        "phone": "1544-7788",
+        "place_name": "임원역",
+        "place_url": "http://place.map.kakao.com/1767057495",
+        "road_address_name": "강원특별자치도 삼척시 원덕읍 임원안길 266",
+        "x": "129.32673259053166",
+        "y": "37.24059909016067"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "임원역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 1
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "query": "충청북도 감곡장호원역",
+  "collected_at": "2026-11-20T03:06:55.817691+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충북 음성군 감곡면 왕장리 312-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "1068519963",
+        "phone": "1544-7788",
+        "place_name": "감곡장호원역",
+        "place_url": "http://place.map.kakao.com/1068519963",
+        "road_address_name": "충북 음성군 감곡면 성주로 96",
+        "x": "127.63549873087771",
+        "y": "37.1267350395183"
+      },
+      {
+        "address_name": "충북 음성군 감곡면 왕장리 308-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 택시",
+        "distance": "",
+        "id": "814796086",
+        "phone": "",
+        "place_name": "감곡장호원역 택시승강장",
+        "place_url": "http://place.map.kakao.com/814796086",
+        "road_address_name": "",
+        "x": "127.635686569469",
+        "y": "37.1264556085956"
+      },
+      {
+        "address_name": "충북 음성군 감곡면 왕장리 587",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "947378016",
+        "phone": "",
+        "place_name": "감곡장호원역앞 회전교차로",
+        "place_url": "http://place.map.kakao.com/947378016",
+        "road_address_name": "",
+        "x": "127.634865291035",
+        "y": "37.1264780306712"
+      },
+      {
+        "address_name": "충북 음성군 감곡면 왕장리 307-4",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "755556755",
+        "phone": "",
+        "place_name": "감곡장호원역 제1주차장",
+        "place_url": "http://place.map.kakao.com/755556755",
+        "road_address_name": "",
+        "x": "127.63612579204208",
+        "y": "37.12649830493091"
+      },
+      {
+        "address_name": "충북 음성군 감곡면 왕장리 287-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "181453712",
+        "phone": "",
+        "place_name": "코레일 감곡장호원역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/181453712",
+        "road_address_name": "충북 음성군 감곡면 대학길75번길 25-17",
+        "x": "127.636272413381",
+        "y": "37.1265380652361"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "감곡장호원역",
+        "region": [],
+        "selected_region": "충청북도"
+      },
+      "total_count": 7
+    }
+  }
+}

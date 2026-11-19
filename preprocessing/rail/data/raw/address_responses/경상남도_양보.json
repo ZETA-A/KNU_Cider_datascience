@@ -1,0 +1,32 @@
+{
+  "query": "경상남도 양보역",
+  "collected_at": "2026-11-20T03:07:12.545534+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 하동군 양보면 우복리 816-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "605901810",
+        "phone": "",
+        "place_name": "양보역 (폐역)",
+        "place_url": "http://place.map.kakao.com/605901810",
+        "road_address_name": "경남 하동군 양보면 하성길 13-6",
+        "x": "127.843762845679",
+        "y": "35.0896637495758"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "양보역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 1
+    }
+  }
+}

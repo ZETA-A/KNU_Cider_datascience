@@ -1,0 +1,74 @@
+{
+  "query": "충청남도 판교(충남)역",
+  "collected_at": "2026-11-20T03:06:57.506495+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충남 서천군 판교면 저산리 308-25",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "11470508",
+        "phone": "1544-7788",
+        "place_name": "판교역(충남)",
+        "place_url": "http://place.map.kakao.com/11470508",
+        "road_address_name": "충남 서천군 판교면 저산길 8",
+        "x": "126.6794891100926",
+        "y": "36.15536577627026"
+      },
+      {
+        "address_name": "충남 서천군 판교면 저산리 308-24",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역출구",
+        "distance": "",
+        "id": "578338395",
+        "phone": "",
+        "place_name": "판교역 1번출구",
+        "place_url": "http://place.map.kakao.com/578338395",
+        "road_address_name": "충남 서천군 판교면 저산길 8",
+        "x": "126.67941894295245",
+        "y": "36.155404340308834"
+      },
+      {
+        "address_name": "충남 서천군 판교면 저산리 308-22",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "26494617",
+        "phone": "",
+        "place_name": "판교역 주차장",
+        "place_url": "http://place.map.kakao.com/26494617",
+        "road_address_name": "",
+        "x": "126.679177368731",
+        "y": "36.1557821998771"
+      },
+      {
+        "address_name": "충남 서천군 판교면 현암리 234-18",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 슈퍼마켓",
+        "distance": "",
+        "id": "10094176",
+        "phone": "041-951-5706",
+        "place_name": "판교역전슈퍼",
+        "place_url": "http://place.map.kakao.com/10094176",
+        "road_address_name": "충남 서천군 판교면 종판로 882-6",
+        "x": "126.688199029678",
+        "y": "36.154021641327"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "판교 충남 역",
+        "region": [],
+        "selected_region": "충청남도"
+      },
+      "total_count": 4
+    }
+  }
+}

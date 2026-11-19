@@ -1,0 +1,46 @@
+{
+  "query": "강원특별자치도 망상해변역",
+  "collected_at": "2026-11-20T03:06:53.316700+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 동해시 망상동 157-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1033791337",
+        "phone": "",
+        "place_name": "망상역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1033791337",
+        "road_address_name": "강원특별자치도 동해시 동해대로 6180",
+        "x": "129.097276846293",
+        "y": "37.5873815437722"
+      },
+      {
+        "address_name": "강원특별자치도 동해시 망상동 393-14",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "26927388",
+        "phone": "",
+        "place_name": "망상해수욕장역 임시승강장 (폐역)",
+        "place_url": "http://place.map.kakao.com/26927388",
+        "road_address_name": "",
+        "x": "129.08824138893388",
+        "y": "37.59290179529889"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "역",
+        "region": [],
+        "selected_region": "강원 동해시 망상해변"
+      },
+      "total_count": 2
+    }
+  }
+}

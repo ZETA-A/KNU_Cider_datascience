@@ -1,0 +1,46 @@
+{
+  "query": "경상북도 월포역",
+  "collected_at": "2026-11-20T03:07:08.366963+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 포항시 북구 청하면 월포리 404-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "2119853278",
+        "phone": "1544-7788",
+        "place_name": "월포역",
+        "place_url": "http://place.map.kakao.com/2119853278",
+        "road_address_name": "경북 포항시 북구 청하면 월포로 137",
+        "x": "129.366734648558",
+        "y": "36.2040874551025"
+      },
+      {
+        "address_name": "경북 포항시 북구 청하면 월포리 404-3",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1907248800",
+        "phone": "",
+        "place_name": "월포역 주차장",
+        "place_url": "http://place.map.kakao.com/1907248800",
+        "road_address_name": "",
+        "x": "129.366859364328",
+        "y": "36.2044633943124"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "월포역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 2
+    }
+  }
+}

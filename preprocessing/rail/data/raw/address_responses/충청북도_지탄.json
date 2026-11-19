@@ -1,0 +1,32 @@
+{
+  "query": "충청북도 지탄역",
+  "collected_at": "2026-11-20T03:06:55.518504+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충북 옥천군 이원면 지탄리 807",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "20689496",
+        "phone": "1544-7788",
+        "place_name": "지탄역",
+        "place_url": "http://place.map.kakao.com/20689496",
+        "road_address_name": "충북 옥천군 이원면 지탄1길 28",
+        "x": "127.675910725643",
+        "y": "36.2418635261235"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "지탄역",
+        "region": [],
+        "selected_region": "충청북도"
+      },
+      "total_count": 1
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "query": "충청북도 청주공항역",
+  "collected_at": "2026-11-20T03:06:55.228694+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충북 청주시 청원구 내수읍 입상리 256-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8107818",
+        "phone": "",
+        "place_name": "청주공항역",
+        "place_url": "http://place.map.kakao.com/8107818",
+        "road_address_name": "",
+        "x": "127.48957659911582",
+        "y": "36.72168258733728"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "청주공항역",
+        "region": [],
+        "selected_region": "충청북도"
+      },
+      "total_count": 1
+    }
+  }
+}

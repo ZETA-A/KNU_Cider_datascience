@@ -1,0 +1,32 @@
+{
+  "query": "경기도 신망리역",
+  "collected_at": "2026-11-20T03:06:47.008897+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 연천군 연천읍 상리 131-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7968643",
+        "phone": "1544-7788",
+        "place_name": "신망리역",
+        "place_url": "http://place.map.kakao.com/7968643",
+        "road_address_name": "경기 연천군 연천읍 연신로483번길 1",
+        "x": "127.078363004655",
+        "y": "38.1326468440811"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "신망리역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 1
+    }
+  }
+}

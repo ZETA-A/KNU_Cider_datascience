@@ -1,0 +1,32 @@
+{
+  "query": "연무대화물역",
+  "collected_at": "2026-11-20T03:08:28.337747+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충남 논산시 연무읍 안심리 179-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8499652",
+        "phone": "",
+        "place_name": "연무대화물역",
+        "place_url": "http://place.map.kakao.com/8499652",
+        "road_address_name": "충남 논산시 연무읍 왕릉로70번길 55-1",
+        "x": "127.087761423059",
+        "y": "36.1248824963656"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "연무대화물역",
+        "region": [],
+        "selected_region": ""
+      },
+      "total_count": 1
+    }
+  }
+}

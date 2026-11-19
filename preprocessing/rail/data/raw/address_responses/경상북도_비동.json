@@ -1,0 +1,32 @@
+{
+  "query": "경상북도 비동역",
+  "collected_at": "2026-11-20T03:07:10.074967+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 봉화군 소천면 분천리 219-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "23256459",
+        "phone": "",
+        "place_name": "비동역 임시승강장(폐역)",
+        "place_url": "http://place.map.kakao.com/23256459",
+        "road_address_name": "",
+        "x": "129.073601426146",
+        "y": "36.957616741062"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "비동역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 1
+    }
+  }
+}

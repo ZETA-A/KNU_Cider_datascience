@@ -1,0 +1,102 @@
+{
+  "query": "경기도 소요산역",
+  "collected_at": "2026-11-20T03:06:46.507202+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 동두천시 상봉암동 126-3",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 수도권1호선",
+        "distance": "",
+        "id": "21160793",
+        "phone": "1544-7788",
+        "place_name": "소요산역 1호선",
+        "place_url": "http://place.map.kakao.com/21160793",
+        "road_address_name": "경기 동두천시 평화로 2925",
+        "x": "127.061128608638",
+        "y": "37.9488975919392"
+      },
+      {
+        "address_name": "경기 동두천시 상봉암동 126",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "7957927",
+        "phone": "1544-7788",
+        "place_name": "소요산역 (폐역)",
+        "place_url": "http://place.map.kakao.com/7957927",
+        "road_address_name": "",
+        "x": "127.061141499986",
+        "y": "37.9479786292054"
+      },
+      {
+        "address_name": "경기 동두천시 상봉암동 129-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 택시",
+        "distance": "",
+        "id": "650529082",
+        "phone": "",
+        "place_name": "소요산역 택시승강장",
+        "place_url": "http://place.map.kakao.com/650529082",
+        "road_address_name": "",
+        "x": "127.061778245585",
+        "y": "37.9475224222794"
+      },
+      {
+        "address_name": "경기 동두천시 상봉암동 140-8",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "25829139",
+        "phone": "031-866-6662",
+        "place_name": "소요산역 공인중개사사무소",
+        "place_url": "http://place.map.kakao.com/25829139",
+        "road_address_name": "경기 동두천시 평화로 2908",
+        "x": "127.061626975371",
+        "y": "37.9462161421916"
+      },
+      {
+        "address_name": "경기 동두천시 상봉암동 128-9",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페 > 커피전문점 > 메가MGC커피",
+        "distance": "",
+        "id": "1724389758",
+        "phone": "031-865-8880",
+        "place_name": "메가MGC커피 소요산역점",
+        "place_url": "http://place.map.kakao.com/1724389758",
+        "road_address_name": "경기 동두천시 평화로2930번길 2",
+        "x": "127.06187545425574",
+        "y": "37.948121494557974"
+      },
+      {
+        "address_name": "경기 동두천시 상봉암동 131-25",
+        "category_group_code": "AD5",
+        "category_group_name": "숙박",
+        "category_name": "여행 > 숙박 > 호텔",
+        "distance": "",
+        "id": "711790041",
+        "phone": "010-3083-9490",
+        "place_name": "미타스야 료칸호텔 바이아늑 동두천 소요산역",
+        "place_url": "http://place.map.kakao.com/711790041",
+        "road_address_name": "경기 동두천시 평화로2922번길 20",
+        "x": "127.06277900249",
+        "y": "37.9470083582176"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 6,
+      "same_name": {
+        "keyword": "소요산역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 7
+    }
+  }
+}

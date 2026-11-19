@@ -1,0 +1,60 @@
+{
+  "query": "강원특별자치도 나전역",
+  "collected_at": "2026-11-20T03:06:51.025446+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 정선군 북평면 북평리 244-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "17264408",
+        "phone": "1544-7788",
+        "place_name": "나전역",
+        "place_url": "http://place.map.kakao.com/17264408",
+        "road_address_name": "강원특별자치도 정선군 북평면 북평8길 38",
+        "x": "128.66839808905783",
+        "y": "37.44981958579569"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 북평면 북평리 244-5",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페 > 커피전문점",
+        "distance": "",
+        "id": "291863218",
+        "phone": "0503-7150-1283",
+        "place_name": "나전역카페",
+        "place_url": "http://place.map.kakao.com/291863218",
+        "road_address_name": "강원특별자치도 정선군 북평면 북평8길 38",
+        "x": "128.668310055604",
+        "y": "37.4498244324949"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 북평면 북평리 202",
+        "category_group_code": "AT4",
+        "category_group_name": "관광명소",
+        "category_name": "여행 > 관광,명소 > 테마파크",
+        "distance": "",
+        "id": "912626828",
+        "phone": "",
+        "place_name": "나전역 테마파크",
+        "place_url": "http://place.map.kakao.com/912626828",
+        "road_address_name": "",
+        "x": "128.668273228609",
+        "y": "37.4484717804849"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "나전역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 3
+    }
+  }
+}

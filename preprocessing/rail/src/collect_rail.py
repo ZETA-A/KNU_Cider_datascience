@@ -8,6 +8,8 @@ load_dotenv()
 import pandas as pd
 import requests
 
+from preprocess.station_addresses import add_station_addresses
+
 SERVICE_KEY = os.environ.get("TRAIN_API_KEY")
 BASE_URL = "https://apis.data.go.kr/1613000/TrainInfo"
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -187,6 +189,9 @@ def main():
             })
 
     df = pd.DataFrame(out_rows, columns=["지역", "지역코드", "역이름", "KTX/SRT", "소요시간"])
+    address_path = RAW_DIR / "station_addresses.csv"
+    if address_path.exists():
+        df = add_station_addresses(df, address_path)
     df.to_csv(OUT_PATH, index=False, encoding="utf-8-sig")
     print(df["KTX/SRT"].value_counts(dropna=False))
     print(f"저장: {OUT_PATH}")

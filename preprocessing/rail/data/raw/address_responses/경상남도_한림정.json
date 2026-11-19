@@ -1,0 +1,32 @@
+{
+  "query": "경상남도 한림정역",
+  "collected_at": "2026-11-20T03:07:11.344971+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 김해시 한림면 장방리 1253-161",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8147650",
+        "phone": "1544-7788",
+        "place_name": "한림정역",
+        "place_url": "http://place.map.kakao.com/8147650",
+        "road_address_name": "",
+        "x": "128.803556540955",
+        "y": "35.3232129535501"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "한림정역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 1
+    }
+  }
+}

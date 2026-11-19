@@ -1,0 +1,74 @@
+{
+  "query": "경기도 삼산역",
+  "collected_at": "2026-11-20T03:06:44.758632+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 양평군 양동면 삼산리 산 91-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10890768",
+        "phone": "1544-7788",
+        "place_name": "삼산역",
+        "place_url": "http://place.map.kakao.com/10890768",
+        "road_address_name": "",
+        "x": "127.779957073254",
+        "y": "37.3926818682329"
+      },
+      {
+        "address_name": "경기 부천시 원미구 상동 529-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 지하철,전철 > 지하철출구",
+        "distance": "",
+        "id": "18501810",
+        "phone": "",
+        "place_name": "삼산체육관역 7호선 5번출구",
+        "place_url": "http://place.map.kakao.com/18501810",
+        "road_address_name": "경기 부천시 원미구 길주로 1",
+        "x": "126.7426408324644",
+        "y": "37.50698063696813"
+      },
+      {
+        "address_name": "경기 고양시 덕양구 원흥동 630",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기 > 삼산회관",
+        "distance": "",
+        "id": "1992016432",
+        "phone": "",
+        "place_name": "삼산회관 고양원흥역점",
+        "place_url": "http://place.map.kakao.com/1992016432",
+        "road_address_name": "경기 고양시 덕양구 원흥5로 25",
+        "x": "126.87575001448921",
+        "y": "37.64895798419479"
+      },
+      {
+        "address_name": "경기 고양시 일산동구 장항동 893-1",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기 > 삼산회관",
+        "distance": "",
+        "id": "646212437",
+        "phone": "031-902-5812",
+        "place_name": "삼산회관 일산마두역점",
+        "place_url": "http://place.map.kakao.com/646212437",
+        "road_address_name": "경기 고양시 일산동구 장백로 194",
+        "x": "126.77648223675516",
+        "y": "37.652138992996115"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "삼산역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 4
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "query": "경기도 일영역",
+  "collected_at": "2026-11-20T03:06:47.293026+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 양주시 장흥면 삼상리 291-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8060698",
+        "phone": "1544-7788",
+        "place_name": "일영역",
+        "place_url": "http://place.map.kakao.com/8060698",
+        "road_address_name": "경기 양주시 장흥면 일영로647번길 25",
+        "x": "126.92917309309618",
+        "y": "37.700699439139775"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "일영역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 1
+    }
+  }
+}

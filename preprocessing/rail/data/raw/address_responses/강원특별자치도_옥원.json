@@ -1,0 +1,32 @@
+{
+  "query": "강원특별자치도 옥원역",
+  "collected_at": "2026-11-20T03:06:53.222392+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 삼척시 원덕읍 옥원리 216-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "362250091",
+        "phone": "1544-7788",
+        "place_name": "옥원역",
+        "place_url": "http://place.map.kakao.com/362250091",
+        "road_address_name": "강원특별자치도 삼척시 원덕읍 옥원이천로 94",
+        "x": "129.32446104435044",
+        "y": "37.18397670608689"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "옥원역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 1
+    }
+  }
+}

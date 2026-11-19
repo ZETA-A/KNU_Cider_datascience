@@ -1,0 +1,46 @@
+{
+  "query": "전북특별자치도 함열역",
+  "collected_at": "2026-11-20T03:06:58.858400+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전북특별자치도 익산시 함열읍 와리 545-18",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8148706",
+        "phone": "1544-7788",
+        "place_name": "함열역",
+        "place_url": "http://place.map.kakao.com/8148706",
+        "road_address_name": "전북특별자치도 익산시 함열읍 함열로 71",
+        "x": "126.95695903956",
+        "y": "36.0801740422574"
+      },
+      {
+        "address_name": "전북특별자치도 익산시 함열읍 용지리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "11315478",
+        "phone": "",
+        "place_name": "다산역 (폐역)",
+        "place_url": "http://place.map.kakao.com/11315478",
+        "road_address_name": "",
+        "x": "126.948549634441",
+        "y": "36.0504231308988"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "함열역",
+        "region": [],
+        "selected_region": "전북특별자치도"
+      },
+      "total_count": 2
+    }
+  }
+}

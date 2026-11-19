@@ -1,0 +1,32 @@
+{
+  "query": "안강역 비화원로",
+  "collected_at": "2026-11-20T03:08:29.085844+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 경주시 안강읍 안강리 433-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1174302072",
+        "phone": "",
+        "place_name": "안강역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1174302072",
+        "road_address_name": "경북 경주시 안강읍 비화원로 15-1",
+        "x": "129.230918876663",
+        "y": "35.9891850556938"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "안강역 ",
+        "region": [],
+        "selected_region": "경북 경주시 안강읍 비화원로"
+      },
+      "total_count": 1
+    }
+  }
+}

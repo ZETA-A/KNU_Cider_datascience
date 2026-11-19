@@ -1,0 +1,60 @@
+{
+  "query": "충청남도 인주역",
+  "collected_at": "2026-11-20T03:06:58.674779+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충남 아산시 인주면 해암리 340-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "174931325",
+        "phone": "1544-7788",
+        "place_name": "인주역",
+        "place_url": "http://place.map.kakao.com/174931325",
+        "road_address_name": "",
+        "x": "126.88123852852245",
+        "y": "36.83831623450132"
+      },
+      {
+        "address_name": "충남 아산시 인주면 해암리 280-4",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "1684880569",
+        "phone": "041-534-3355",
+        "place_name": "인주역공인중개사사무소",
+        "place_url": "http://place.map.kakao.com/1684880569",
+        "road_address_name": "충남 아산시 인주면 현대로 862",
+        "x": "126.884278790752",
+        "y": "36.8316861842287"
+      },
+      {
+        "address_name": "충남 아산시 인주면 신성리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 지명",
+        "distance": "",
+        "id": "25318620",
+        "phone": "",
+        "place_name": "역들",
+        "place_url": "http://place.map.kakao.com/25318620",
+        "road_address_name": "",
+        "x": "126.90116942146",
+        "y": "36.8702614950392"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "인주역",
+        "region": [],
+        "selected_region": "충청남도"
+      },
+      "total_count": 3
+    }
+  }
+}

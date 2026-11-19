@@ -1,0 +1,172 @@
+{
+  "query": "경기도 송추역",
+  "collected_at": "2026-11-20T03:06:47.500371+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 양주시 장흥면 부곡리 516-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7956741",
+        "phone": "1544-7788",
+        "place_name": "송추역",
+        "place_url": "http://place.map.kakao.com/7956741",
+        "road_address_name": "경기 양주시 장흥면 호국로597번길 23",
+        "x": "126.97949855529748",
+        "y": "37.720711537977394"
+      },
+      {
+        "address_name": "경기 양주시 장흥면 부곡리 647",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "619040593",
+        "phone": "",
+        "place_name": "송추역북한산경남아너스빌아파트",
+        "place_url": "http://place.map.kakao.com/619040593",
+        "road_address_name": "경기 양주시 장흥면 호국로597번길 15",
+        "x": "126.97828281033618",
+        "y": "37.720150915487686"
+      },
+      {
+        "address_name": "경기 양주시 장흥면 울대리 378",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "24878358",
+        "phone": "",
+        "place_name": "송추역앞교차로",
+        "place_url": "http://place.map.kakao.com/24878358",
+        "road_address_name": "",
+        "x": "126.980364323554",
+        "y": "37.7194205918647"
+      },
+      {
+        "address_name": "경기 양주시 장흥면 부곡리 516-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1452445019",
+        "phone": "",
+        "place_name": "송추역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1452445019",
+        "road_address_name": "경기 양주시 장흥면 호국로597번길 23",
+        "x": "126.979436181642",
+        "y": "37.7206763891935"
+      },
+      {
+        "address_name": "경기 양주시 장흥면 부곡리 647",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 상가,아케이드 > 아파트상가",
+        "distance": "",
+        "id": "517819200",
+        "phone": "",
+        "place_name": "송추역북한산경남아너스빌아파트 상가동",
+        "place_url": "http://place.map.kakao.com/517819200",
+        "road_address_name": "경기 양주시 장흥면 호국로597번길 15",
+        "x": "126.979515761466",
+        "y": "37.7200123863997"
+      },
+      {
+        "address_name": "경기 양주시 장흥면 부곡리 647",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페 > 테마카페 > 무인카페 > 카페만월경",
+        "distance": "",
+        "id": "90205273",
+        "phone": "",
+        "place_name": "카페만월경 송추역점",
+        "place_url": "http://place.map.kakao.com/90205273",
+        "road_address_name": "경기 양주시 장흥면 호국로597번길 15",
+        "x": "126.979782290166",
+        "y": "37.7200709956152"
+      },
+      {
+        "address_name": "경기 양주시 장흥면 부곡리 647",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 취미 > 복권",
+        "distance": "",
+        "id": "901681744",
+        "phone": "",
+        "place_name": "동행복권판매점 송추역북한산행복권",
+        "place_url": "http://place.map.kakao.com/901681744",
+        "road_address_name": "경기 양주시 장흥면 호국로597번길 15",
+        "x": "126.9798197198653",
+        "y": "37.72007100202797"
+      },
+      {
+        "address_name": "경기 양주시 장흥면 부곡리 534-1",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페",
+        "distance": "",
+        "id": "10576103",
+        "phone": "02-304-7444",
+        "place_name": "프리마떼",
+        "place_url": "http://place.map.kakao.com/10576103",
+        "road_address_name": "경기 양주시 장흥면 호국로 619",
+        "x": "126.98242501612155",
+        "y": "37.72023089131078"
+      },
+      {
+        "address_name": "경기 양주시 장흥면 부곡리 647",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 미용 > 미용실",
+        "distance": "",
+        "id": "975374145",
+        "phone": "",
+        "place_name": "릿헤어",
+        "place_url": "http://place.map.kakao.com/975374145",
+        "road_address_name": "경기 양주시 장흥면 호국로597번길 15",
+        "x": "126.97970857433994",
+        "y": "37.7200367460025"
+      },
+      {
+        "address_name": "경기 양주시 장흥면 부곡리 647",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "710063170",
+        "phone": "",
+        "place_name": "송추역 북한산 경남아너스빌 전기차충전소",
+        "place_url": "http://place.map.kakao.com/710063170",
+        "road_address_name": "경기 양주시 장흥면 호국로597번길 15",
+        "x": "126.977139585844",
+        "y": "37.7198777047097"
+      },
+      {
+        "address_name": "경기 양주시 장흥면 부곡리 524-2",
+        "category_group_code": "BK9",
+        "category_group_name": "은행",
+        "category_name": "금융,보험 > 금융서비스 > 은행 > ATM",
+        "distance": "",
+        "id": "1297013920",
+        "phone": "",
+        "place_name": "롯데ATM 세븐일레븐 송추역아너스빌(CD)",
+        "place_url": "http://place.map.kakao.com/1297013920",
+        "road_address_name": "",
+        "x": "126.976235539797",
+        "y": "37.7200793437728"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 11,
+      "same_name": {
+        "keyword": "송추역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 19
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "query": "강원특별자치도 망상역",
+  "collected_at": "2026-11-20T03:06:48.730597+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 동해시 망상동 157-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1033791337",
+        "phone": "",
+        "place_name": "망상역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1033791337",
+        "road_address_name": "강원특별자치도 동해시 동해대로 6180",
+        "x": "129.097276846293",
+        "y": "37.5873815437722"
+      },
+      {
+        "address_name": "강원특별자치도 동해시 망상동 393-14",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "26927388",
+        "phone": "",
+        "place_name": "망상해수욕장역 임시승강장 (폐역)",
+        "place_url": "http://place.map.kakao.com/26927388",
+        "road_address_name": "",
+        "x": "129.08824138893388",
+        "y": "37.59290179529889"
+      },
+      {
+        "address_name": "강원특별자치도 동해시 망상동 157-7",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "20515944",
+        "phone": "",
+        "place_name": "망상역 주차장",
+        "place_url": "http://place.map.kakao.com/20515944",
+        "road_address_name": "",
+        "x": "129.09706163988",
+        "y": "37.5875385113164"
+      },
+      {
+        "address_name": "강원특별자치도 동해시 망상동 393-14",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "1135052462",
+        "phone": "",
+        "place_name": "망상해수욕장역 노상공영주차장",
+        "place_url": "http://place.map.kakao.com/1135052462",
+        "road_address_name": "",
+        "x": "129.08806836399",
+        "y": "37.5929489987596"
+      },
+      {
+        "address_name": "강원특별자치도 동해시 망상동",
+        "category_group_code": "AT4",
+        "category_group_name": "관광명소",
+        "category_name": "여행 > 관광,명소 > 도보여행",
+        "distance": "",
+        "id": "26558524",
+        "phone": "",
+        "place_name": "관동팔경녹색경관길 동해2코스(묵호역~옥계시장)",
+        "place_url": "http://place.map.kakao.com/26558524",
+        "road_address_name": "",
+        "x": "129.08113711355207",
+        "y": "37.58106418125374"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "망상역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 5
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "query": "경상남도 반성역",
+  "collected_at": "2026-11-20T03:07:10.952268+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 진주시 일반성면 운천리 893",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "18343439",
+        "phone": "1544-7788",
+        "place_name": "반성역",
+        "place_url": "http://place.map.kakao.com/18343439",
+        "road_address_name": "경남 진주시 일반성면 일사로 787",
+        "x": "128.258037681081",
+        "y": "35.1747420205248"
+      },
+      {
+        "address_name": "경남 진주시 일반성면 창촌리 653-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "10398947",
+        "phone": "",
+        "place_name": "반성역 (폐역)",
+        "place_url": "http://place.map.kakao.com/10398947",
+        "road_address_name": "경남 진주시 일반성면 동부로1960번길 9",
+        "x": "128.276088806011",
+        "y": "35.1703027266375"
+      },
+      {
+        "address_name": "경남 진주시 일반성면 운천리 905-4",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "458605351",
+        "phone": "",
+        "place_name": "반성역 주차장",
+        "place_url": "http://place.map.kakao.com/458605351",
+        "road_address_name": "",
+        "x": "128.258166551226",
+        "y": "35.1742720142837"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "반성역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 3
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "query": "충청북도 주덕역",
+  "collected_at": "2026-11-20T03:06:54.838233+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충북 충주시 주덕읍 신양리 123-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8072464",
+        "phone": "1544-7788",
+        "place_name": "주덕역",
+        "place_url": "http://place.map.kakao.com/8072464",
+        "road_address_name": "충북 충주시 주덕읍 신양로 138",
+        "x": "127.802317773764",
+        "y": "36.9733656716704"
+      },
+      {
+        "address_name": "충북 충주시 주덕읍 신양리 185-11",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "14751729",
+        "phone": "043-957-3101",
+        "place_name": "간이역 주덕역점",
+        "place_url": "http://place.map.kakao.com/14751729",
+        "road_address_name": "충북 충주시 주덕읍 신덕로 1373",
+        "x": "127.79719303854864",
+        "y": "36.97429945343914"
+      },
+      {
+        "address_name": "충북 충주시 주덕읍 신양리 159-6",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > 세븐일레븐",
+        "distance": "",
+        "id": "803997652",
+        "phone": "",
+        "place_name": "세븐일레븐 충주주덕역점",
+        "place_url": "http://place.map.kakao.com/803997652",
+        "road_address_name": "충북 충주시 주덕읍 신양로 137",
+        "x": "127.802058452686",
+        "y": "36.9740170893757"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "주덕역",
+        "region": [],
+        "selected_region": "충청북도"
+      },
+      "total_count": 3
+    }
+  }
+}

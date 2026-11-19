@@ -1,0 +1,172 @@
+{
+  "query": "전북특별자치도 김제역",
+  "collected_at": "2026-11-20T03:06:59.054843+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전북특별자치도 김제시 신풍동 13-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "8243114",
+        "phone": "1588-7788",
+        "place_name": "김제역",
+        "place_url": "http://place.map.kakao.com/8243114",
+        "road_address_name": "전북특별자치도 김제시 두월로 198",
+        "x": "126.902986005603",
+        "y": "35.7924801745285"
+      },
+      {
+        "address_name": "전북특별자치도 김제시 신풍동 13-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "20514078",
+        "phone": "",
+        "place_name": "김제역주차장",
+        "place_url": "http://place.map.kakao.com/20514078",
+        "road_address_name": "전북특별자치도 김제시 두월로 198",
+        "x": "126.903082510859",
+        "y": "35.7931724235103"
+      },
+      {
+        "address_name": "전북특별자치도 김제시 신풍동 321-10",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 관리,운영 > 매표소",
+        "distance": "",
+        "id": "2141868141",
+        "phone": "",
+        "place_name": "김제공용버스터미널 김제역매표소(전주방면)",
+        "place_url": "http://place.map.kakao.com/2141868141",
+        "road_address_name": "전북특별자치도 김제시 중앙로 284-1",
+        "x": "126.901378656316",
+        "y": "35.7934053668512"
+      },
+      {
+        "address_name": "전북특별자치도 김제시 신풍동 13-185",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "1512205241",
+        "phone": "",
+        "place_name": "김제역인근공영주차장",
+        "place_url": "http://place.map.kakao.com/1512205241",
+        "road_address_name": "",
+        "x": "126.90300744295023",
+        "y": "35.79395556172657"
+      },
+      {
+        "address_name": "전북특별자치도 김제시 백구면 월봉리 624-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "24909405",
+        "phone": "1588-7788",
+        "place_name": "부용역 (폐역)",
+        "place_url": "http://place.map.kakao.com/24909405",
+        "road_address_name": "전북특별자치도 김제시 백구면 월연대길 313",
+        "x": "126.943966339895",
+        "y": "35.8775562133685"
+      },
+      {
+        "address_name": "전북특별자치도 김제시 용지면 와룡리 127-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "24372194",
+        "phone": "1588-7788",
+        "place_name": "와룡역 (폐역)",
+        "place_url": "http://place.map.kakao.com/24372194",
+        "road_address_name": "전북특별자치도 김제시 용지면 소음방로 315",
+        "x": "126.940976616984",
+        "y": "35.8473988119556"
+      },
+      {
+        "address_name": "전북특별자치도 김제시 요촌동 594",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 운명감정 > 철학원",
+        "distance": "",
+        "id": "1835790628",
+        "phone": "",
+        "place_name": "보정역학원",
+        "place_url": "http://place.map.kakao.com/1835790628",
+        "road_address_name": "전북특별자치도 김제시 중앙로 121",
+        "x": "126.88926012707",
+        "y": "35.8037260006161"
+      },
+      {
+        "address_name": "전북특별자치도 김제시 죽산면 홍산리 212",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소",
+        "distance": "",
+        "id": "20327447",
+        "phone": "063-540-2926",
+        "place_name": "아리랑문학마을 하얼빈역",
+        "place_url": "http://place.map.kakao.com/20327447",
+        "road_address_name": "전북특별자치도 김제시 죽산면 화초로 180",
+        "x": "126.84482051684614",
+        "y": "35.77440829154209"
+      },
+      {
+        "address_name": "전북특별자치도 김제시 신풍동 13-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "861959596",
+        "phone": "1899-2100",
+        "place_name": "김제역 주차장 전기차충전소",
+        "place_url": "http://place.map.kakao.com/861959596",
+        "road_address_name": "전북특별자치도 김제시 두월로 198",
+        "x": "126.903144247597",
+        "y": "35.7933464172972"
+      },
+      {
+        "address_name": "전북특별자치도 김제시 신풍동 13-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "1257351468",
+        "phone": "1566-1704",
+        "place_name": "코레일 김제역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/1257351468",
+        "road_address_name": "전북특별자치도 김제시 두월로 198",
+        "x": "126.90308140793162",
+        "y": "35.793169718794836"
+      },
+      {
+        "address_name": "전북특별자치도 김제시 신풍동 41-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "2146479730",
+        "phone": "",
+        "place_name": "(급속)김제역 역전시장 공영주차장 전기차충전소",
+        "place_url": "http://place.map.kakao.com/2146479730",
+        "road_address_name": "전북특별자치도 김제시 중앙로 286",
+        "x": "126.901465078998",
+        "y": "35.7932936808803"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 11,
+      "same_name": {
+        "keyword": "김제역",
+        "region": [],
+        "selected_region": "전북특별자치도"
+      },
+      "total_count": 11
+    }
+  }
+}

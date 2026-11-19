@@ -1,0 +1,32 @@
+{
+  "query": "경상남도 평촌역",
+  "collected_at": "2026-11-20T03:07:11.437514+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 진주시 이반성면 평촌리 742-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "18355192",
+        "phone": "",
+        "place_name": "평촌역 (폐역)",
+        "place_url": "http://place.map.kakao.com/18355192",
+        "road_address_name": "경남 진주시 이반성면 부평길 15",
+        "x": "128.330969246392",
+        "y": "35.1864433392185"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "평촌역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 1
+    }
+  }
+}

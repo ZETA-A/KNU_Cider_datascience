@@ -1,0 +1,32 @@
+{
+  "query": "강원특별자치도 예미역",
+  "collected_at": "2026-11-20T03:06:49.533712+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 정선군 신동읍 예미리 200-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8457185",
+        "phone": "1544-7788",
+        "place_name": "예미역",
+        "place_url": "http://place.map.kakao.com/8457185",
+        "road_address_name": "강원특별자치도 정선군 신동읍 함백로 55",
+        "x": "128.64833760680807",
+        "y": "37.2124198800738"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "예미역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 1
+    }
+  }
+}

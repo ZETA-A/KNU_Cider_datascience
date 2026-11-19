@@ -1,0 +1,116 @@
+{
+  "query": "경기도 화성시청역",
+  "collected_at": "2026-11-20T03:06:48.122390+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 화성시 만세구 남양읍 신남리 89",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "175374474",
+        "phone": "1544-7788",
+        "place_name": "화성시청역",
+        "place_url": "http://place.map.kakao.com/175374474",
+        "road_address_name": "경기 화성시 만세구 남양읍 남양로 553",
+        "x": "126.8203535140045",
+        "y": "37.18983545435452"
+      },
+      {
+        "address_name": "경기 화성시 만세구 남양읍 남양리 2310",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "416484571",
+        "phone": "",
+        "place_name": "화성시청역리젠시빌란트아파트",
+        "place_url": "http://place.map.kakao.com/416484571",
+        "road_address_name": "경기 화성시 만세구 남양읍 시청로102번길 52",
+        "x": "126.82038931989595",
+        "y": "37.19991917611217"
+      },
+      {
+        "address_name": "경기 화성시 만세구 남양읍 신남리 산 96-8",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "190663148",
+        "phone": "",
+        "place_name": "화성시청역서희스타힐스4차숲속마을아파트",
+        "place_url": "http://place.map.kakao.com/190663148",
+        "road_address_name": "경기 화성시 만세구 남양읍 고향의봄길 36",
+        "x": "126.831376583494",
+        "y": "37.1896408093024"
+      },
+      {
+        "address_name": "경기 화성시 만세구 남양읍 신남리 1572",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "2085148781",
+        "phone": "",
+        "place_name": "화성시청역센트럴파크스타힐스2단지아파트",
+        "place_url": "http://place.map.kakao.com/2085148781",
+        "road_address_name": "경기 화성시 만세구 남양읍 화성시청역로 7",
+        "x": "126.817949194382",
+        "y": "37.1958381955902"
+      },
+      {
+        "address_name": "경기 화성시 만세구 남양읍 신남리 1573",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "1525504468",
+        "phone": "",
+        "place_name": "화성시청역센트럴파크스타힐스3단지아파트",
+        "place_url": "http://place.map.kakao.com/1525504468",
+        "road_address_name": "경기 화성시 만세구 남양읍 화성시청역로 14",
+        "x": "126.82007531524908",
+        "y": "37.19268956513201"
+      },
+      {
+        "address_name": "경기 화성시 만세구 남양읍 신남리 88",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "1971872268",
+        "phone": "031-355-1148",
+        "place_name": "화성시청역부동산",
+        "place_url": "http://place.map.kakao.com/1971872268",
+        "road_address_name": "경기 화성시 만세구 남양읍 신남동길 108",
+        "x": "126.8217300744404",
+        "y": "37.18923743274021"
+      },
+      {
+        "address_name": "경기 화성시 만세구 남양읍 신남리 1574",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "1491259620",
+        "phone": "",
+        "place_name": "화성시청역센트럴파크스타힐스1단지아파트",
+        "place_url": "http://place.map.kakao.com/1491259620",
+        "road_address_name": "경기 화성시 만세구 남양읍 화성시청역로 1",
+        "x": "126.816535503246",
+        "y": "37.1935653650544"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 7,
+      "same_name": {
+        "keyword": "화성시청역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 91
+    }
+  }
+}

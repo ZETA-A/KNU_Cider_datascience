@@ -1,0 +1,102 @@
+{
+  "query": "강원특별자치도 서원주역",
+  "collected_at": "2026-11-20T03:06:52.825829+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 원주시 지정면 간현리 1132",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "1790218887",
+        "phone": "1544-7788",
+        "place_name": "서원주역",
+        "place_url": "http://place.map.kakao.com/1790218887",
+        "road_address_name": "강원특별자치도 원주시 지정면 지정로 145",
+        "x": "127.83994525034443",
+        "y": "37.349047276199165"
+      },
+      {
+        "address_name": "강원특별자치도 원주시 지정면 간현리 1183-3",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1667128735",
+        "phone": "",
+        "place_name": "서원주역 주차장",
+        "place_url": "http://place.map.kakao.com/1667128735",
+        "road_address_name": "",
+        "x": "127.84094827933261",
+        "y": "37.34841395243118"
+      },
+      {
+        "address_name": "강원특별자치도 원주시 지정면 간현리 1132",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1865836925",
+        "phone": "",
+        "place_name": "서원주역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1865836925",
+        "road_address_name": "강원특별자치도 원주시 지정면 지정로 145",
+        "x": "127.839861063986",
+        "y": "37.3490884191015"
+      },
+      {
+        "address_name": "강원특별자치도 원주시 지정면 간현리 1147-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 교통시설",
+        "distance": "",
+        "id": "873770146",
+        "phone": "",
+        "place_name": "서원주역 택시승강장",
+        "place_url": "http://place.map.kakao.com/873770146",
+        "road_address_name": "",
+        "x": "127.840285880152",
+        "y": "37.3487250008049"
+      },
+      {
+        "address_name": "강원특별자치도 원주시 지정면 간현리 1133-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1272254560",
+        "phone": "",
+        "place_name": "서원주역 장애인주차장",
+        "place_url": "http://place.map.kakao.com/1272254560",
+        "road_address_name": "강원특별자치도 원주시 지정면 지정로 145",
+        "x": "127.839267668871",
+        "y": "37.349516102299"
+      },
+      {
+        "address_name": "강원특별자치도 원주시 지정면 간현리 1183-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "587750796",
+        "phone": "",
+        "place_name": "코레일 서원주역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/587750796",
+        "road_address_name": "",
+        "x": "127.84095018460434",
+        "y": "37.34838240375736"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 6,
+      "same_name": {
+        "keyword": "서원주역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 6
+    }
+  }
+}

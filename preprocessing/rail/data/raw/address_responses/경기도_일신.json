@@ -1,0 +1,74 @@
+{
+  "query": "경기도 일신역",
+  "collected_at": "2026-11-20T03:06:44.462423+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 양평군 지평면 일신리 1815-27",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "18052088",
+        "phone": "1544-7788",
+        "place_name": "일신역",
+        "place_url": "http://place.map.kakao.com/18052088",
+        "road_address_name": "",
+        "x": "127.688599498753",
+        "y": "37.4454135547486"
+      },
+      {
+        "address_name": "경기 구리시 인창동 487-32",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "23801024",
+        "phone": "",
+        "place_name": "동구릉역일신건영아파트",
+        "place_url": "http://place.map.kakao.com/23801024",
+        "road_address_name": "경기 구리시 동구릉로 93",
+        "x": "127.13417039271144",
+        "y": "37.6090766972457"
+      },
+      {
+        "address_name": "경기 안산시 단원구 신길동 1446",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "11338161",
+        "phone": "",
+        "place_name": "안산신길온천역휴먼빌1차아파트",
+        "place_url": "http://place.map.kakao.com/11338161",
+        "road_address_name": "경기 안산시 단원구 신각길 18",
+        "x": "126.7721078889325",
+        "y": "37.336990579596275"
+      },
+      {
+        "address_name": "경기 안산시 단원구 신길동 1447",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "11119955",
+        "phone": "",
+        "place_name": "안산신길온천역휴먼빌2차아파트",
+        "place_url": "http://place.map.kakao.com/11119955",
+        "road_address_name": "경기 안산시 단원구 신각길 44",
+        "x": "126.77470653115519",
+        "y": "37.33742444640944"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "일신역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 9
+    }
+  }
+}

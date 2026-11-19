@@ -1,0 +1,60 @@
+{
+  "query": "전라남도 신보성역",
+  "collected_at": "2026-11-20T03:07:03.844163+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 보성군 보성읍 우산리 83-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "131940641",
+        "phone": "1588-7788",
+        "place_name": "신보성역",
+        "place_url": "http://place.map.kakao.com/131940641",
+        "road_address_name": "",
+        "x": "127.08550000002741",
+        "y": "34.75958082739685"
+      },
+      {
+        "address_name": "전남광주통합특별시 보성군 보성읍 우산리 83-11",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "102227764",
+        "phone": "",
+        "place_name": "신보성역 주차장",
+        "place_url": "http://place.map.kakao.com/102227764",
+        "road_address_name": "",
+        "x": "127.086200377906",
+        "y": "34.7598192095995"
+      },
+      {
+        "address_name": "전남광주통합특별시 보성군 보성읍 우산리 83-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1129566336",
+        "phone": "",
+        "place_name": "신보성역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1129566336",
+        "road_address_name": "전남광주통합특별시 보성군 보성읍 우산길 75-16",
+        "x": "127.085315340927",
+        "y": "34.7595133505016"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "신보성역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 3
+    }
+  }
+}

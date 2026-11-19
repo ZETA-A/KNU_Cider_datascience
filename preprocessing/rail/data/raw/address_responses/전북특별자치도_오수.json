@@ -1,0 +1,60 @@
+{
+  "query": "전북특별자치도 오수역",
+  "collected_at": "2026-11-20T03:06:59.655872+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전북특별자치도 임실군 오수면 대명리 565-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8494422",
+        "phone": "1588-7788",
+        "place_name": "오수역",
+        "place_url": "http://place.map.kakao.com/8494422",
+        "road_address_name": "전북특별자치도 임실군 오수면 충효로 1967-19",
+        "x": "127.32057667225652",
+        "y": "35.54290810051662"
+      },
+      {
+        "address_name": "전북특별자치도 임실군 오수면 오수리 396-42",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1791882837",
+        "phone": "",
+        "place_name": "오수역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1791882837",
+        "road_address_name": "전북특별자치도 임실군 오수면 삼일로 56",
+        "x": "127.327348102093",
+        "y": "35.5438416798698"
+      },
+      {
+        "address_name": "전북특별자치도 임실군 오수면 봉천리 69-21",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "7902619",
+        "phone": "",
+        "place_name": "봉천역 (폐역)",
+        "place_url": "http://place.map.kakao.com/7902619",
+        "road_address_name": "전북특별자치도 임실군 오수면 춘향로 2177",
+        "x": "127.31384195948334",
+        "y": "35.581344421947605"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "오수역",
+        "region": [],
+        "selected_region": "전북특별자치도"
+      },
+      "total_count": 3
+    }
+  }
+}

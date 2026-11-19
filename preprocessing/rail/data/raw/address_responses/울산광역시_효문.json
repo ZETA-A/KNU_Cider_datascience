@@ -1,0 +1,46 @@
+{
+  "query": "울산광역시 효문역",
+  "collected_at": "2026-11-20T03:06:42.708609+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "울산 북구 효문동 868-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8690657",
+        "phone": "",
+        "place_name": "효문역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8690657",
+        "road_address_name": "울산 북구 산업로 900",
+        "x": "129.36129979146995",
+        "y": "35.56918141708653"
+      },
+      {
+        "address_name": "울산 북구 명촌동 677-1",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "1908075693",
+        "phone": "",
+        "place_name": "간이역 명촌역점",
+        "place_url": "http://place.map.kakao.com/1908075693",
+        "road_address_name": "울산 북구 명촌14길 15",
+        "x": "129.356312892112",
+        "y": "35.5554407059063"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "효문역",
+        "region": [],
+        "selected_region": "울산광역시"
+      },
+      "total_count": 2
+    }
+  }
+}

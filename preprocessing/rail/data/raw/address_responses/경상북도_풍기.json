@@ -1,0 +1,102 @@
+{
+  "query": "경상북도 풍기역",
+  "collected_at": "2026-11-20T03:07:04.450849+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 영주시 풍기읍 서부리 70",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "8138088",
+        "phone": "1544-7788",
+        "place_name": "풍기역",
+        "place_url": "http://place.map.kakao.com/8138088",
+        "road_address_name": "경북 영주시 풍기읍 인삼로 1",
+        "x": "128.52444099490708",
+        "y": "36.87385594076425"
+      },
+      {
+        "address_name": "경북 영주시 풍기읍 서부리 165",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "20572607",
+        "phone": "",
+        "place_name": "풍기역 주차장",
+        "place_url": "http://place.map.kakao.com/20572607",
+        "road_address_name": "경북 영주시 풍기읍 인삼로 1",
+        "x": "128.522603176803",
+        "y": "36.873588478557"
+      },
+      {
+        "address_name": "경북 영주시 풍기읍 서부리 165-12",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소 > 문화유적 > 탑,비석",
+        "distance": "",
+        "id": "727468955",
+        "phone": "",
+        "place_name": "풍기역 급수탑",
+        "place_url": "http://place.map.kakao.com/727468955",
+        "road_address_name": "",
+        "x": "128.522078001759",
+        "y": "36.8736853082918"
+      },
+      {
+        "address_name": "경북 영주시 풍기읍 수철리 195",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "11387438",
+        "phone": "",
+        "place_name": "희방사역 (폐역)",
+        "place_url": "http://place.map.kakao.com/11387438",
+        "road_address_name": "경북 영주시 풍기읍 죽령로1513번길 41-9",
+        "x": "128.465013212578",
+        "y": "36.8945168939736"
+      },
+      {
+        "address_name": "경북 영주시 풍기읍 수철리 195-1",
+        "category_group_code": "AD5",
+        "category_group_name": "숙박",
+        "category_name": "여행 > 숙박 > 야영,캠핑장 > 오토캠핑장",
+        "distance": "",
+        "id": "534517897",
+        "phone": "054-632-1042",
+        "place_name": "무쇠달마을 소백산역카라반열차펜션",
+        "place_url": "http://place.map.kakao.com/534517897",
+        "road_address_name": "",
+        "x": "128.4654071844059",
+        "y": "36.89441112114897"
+      },
+      {
+        "address_name": "경북 영주시 풍기읍 서부리 145-8",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "216453845",
+        "phone": "",
+        "place_name": "코레일 풍기역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/216453845",
+        "road_address_name": "경북 영주시 풍기읍 인삼로 2-11",
+        "x": "128.522295330311",
+        "y": "36.8736167502861"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 6,
+      "same_name": {
+        "keyword": "풍기역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 6
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "query": "대구광역시 화본역",
+  "collected_at": "2026-11-20T03:06:40.782996+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "대구 군위군 산성면 화본리 1224-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8167980",
+        "phone": "1544-7788",
+        "place_name": "화본역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8167980",
+        "road_address_name": "대구 군위군 산성면 산성가음로 711-9",
+        "x": "128.69488263069803",
+        "y": "36.12690505722286"
+      },
+      {
+        "address_name": "대구 군위군 산성면 화본리 1224-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소 > 문화유적 > 탑,비석",
+        "distance": "",
+        "id": "1927129883",
+        "phone": "",
+        "place_name": "화본역 급수탑",
+        "place_url": "http://place.map.kakao.com/1927129883",
+        "road_address_name": "",
+        "x": "128.694151558921",
+        "y": "36.1262233619794"
+      },
+      {
+        "address_name": "대구 군위군 산성면 화본리 1224-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "420480702",
+        "phone": "",
+        "place_name": "화본역 주차장",
+        "place_url": "http://place.map.kakao.com/420480702",
+        "road_address_name": "대구 군위군 산성면 산성가음로 711-9",
+        "x": "128.695083187102",
+        "y": "36.1271923706555"
+      },
+      {
+        "address_name": "대구 군위군 삼국유사면 학성리 402-8",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페",
+        "distance": "",
+        "id": "150021343",
+        "phone": "010-2763-3039",
+        "place_name": "카페댐댐",
+        "place_url": "http://place.map.kakao.com/150021343",
+        "road_address_name": "대구 군위군 삼국유사면 삼국유사로 438-16",
+        "x": "128.79542511709732",
+        "y": "36.12326105523445"
+      },
+      {
+        "address_name": "대구 군위군 산성면 화본리 823-3",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기 > 삼겹살",
+        "distance": "",
+        "id": "399567854",
+        "phone": "0502-5550-7825",
+        "place_name": "동백",
+        "place_url": "http://place.map.kakao.com/399567854",
+        "road_address_name": "대구 군위군 산성면 산성가음로 711-6",
+        "x": "128.6953937002408",
+        "y": "36.1269113393924"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "화본역",
+        "region": [],
+        "selected_region": "대구광역시"
+      },
+      "total_count": 5
+    }
+  }
+}

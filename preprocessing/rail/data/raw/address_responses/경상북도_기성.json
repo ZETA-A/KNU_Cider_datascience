@@ -1,0 +1,60 @@
+{
+  "query": "경상북도 기성역",
+  "collected_at": "2026-11-20T03:07:09.582872+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 울진군 기성면 정명리 535-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "361755450",
+        "phone": "1544-7788",
+        "place_name": "기성역",
+        "place_url": "http://place.map.kakao.com/361755450",
+        "road_address_name": "경북 울진군 기성면 기성로 527-57",
+        "x": "129.4478355212008",
+        "y": "36.79039777626961"
+      },
+      {
+        "address_name": "경북 울진군 기성면 척산리 203-1",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 실내포장마차",
+        "distance": "",
+        "id": "2119890588",
+        "phone": "054-787-2536",
+        "place_name": "기성역",
+        "place_url": "http://place.map.kakao.com/2119890588",
+        "road_address_name": "경북 울진군 기성면 척산길 76",
+        "x": "129.4521063644829",
+        "y": "36.798509552925154"
+      },
+      {
+        "address_name": "경북 울진군 기성면 정명리 577-3",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1562536094",
+        "phone": "",
+        "place_name": "기성역 주차장",
+        "place_url": "http://place.map.kakao.com/1562536094",
+        "road_address_name": "",
+        "x": "129.44776604134",
+        "y": "36.7908541512508"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "기성역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 3
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "collected_at": "2026-11-20T03:10:33.808479+09:00",
+  "station_count": 349,
+  "official_source": {
+    "title": "국가철도공단_철도역 정보_20250711",
+    "url": "https://www.data.go.kr/data/15067652/fileData.do",
+    "file": "official_station_addresses_20250711.csv",
+    "encoding": "cp949"
+  },
+  "online_source": {
+    "title": "카카오 로컬 키워드 장소검색",
+    "endpoint": "https://dapi.kakao.com/v2/local/search/keyword.json",
+    "responses": "address_responses/",
+    "response_count": 364
+  },
+  "mapping_file": "station_addresses.csv",
+  "mapping_rule": "역명과 시도를 대조. 환승·동명·폐역·화물역은 개별 검토. 주소시도·시군구는 검색 주소의 행정구역 표기이며 시군구 코드는 추가하지 않음.",
+  "source_station_columns_preserved": [
+    "지역",
+    "역이름",
+    "KTX/SRT",
+    "소요시간"
+  ],
+  "closed_label_count": 36,
+  "limitation": "주소 연결은 소재지 확인이다. 원본에 폐역·화물역이 포함되어 있어 현재 여객 정차역 총수로 바로 집계할 수 없다. 도로명주소가 없는 역은 지번주소로 보존한다."
+}

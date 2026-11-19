@@ -1,0 +1,144 @@
+{
+  "query": "경상남도 함안역",
+  "collected_at": "2026-11-20T03:07:10.764004+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 함안군 함안면 괴산리 135",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "18353584",
+        "phone": "1544-7788",
+        "place_name": "함안역",
+        "place_url": "http://place.map.kakao.com/18353584",
+        "road_address_name": "경남 함안군 함안면 진함로 1637",
+        "x": "128.424983503091",
+        "y": "35.2493411098321"
+      },
+      {
+        "address_name": "경남 함안군 함안면 괴산리 107-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 택시",
+        "distance": "",
+        "id": "815803547",
+        "phone": "",
+        "place_name": "함안역 택시승강장",
+        "place_url": "http://place.map.kakao.com/815803547",
+        "road_address_name": "",
+        "x": "128.42463913094",
+        "y": "35.2489990840343"
+      },
+      {
+        "address_name": "경남 함안군 군북면 동촌리 783",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "18343432",
+        "phone": "1544-7788",
+        "place_name": "군북역",
+        "place_url": "http://place.map.kakao.com/18343432",
+        "road_address_name": "경남 함안군 군북면 의산삼일로 1992",
+        "x": "128.3518883620817",
+        "y": "35.25207072193006"
+      },
+      {
+        "address_name": "경남 함안군 산인면 모곡리 496-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "18355189",
+        "phone": "",
+        "place_name": "산인역 (폐역)",
+        "place_url": "http://place.map.kakao.com/18355189",
+        "road_address_name": "경남 함안군 산인면 산인로 190",
+        "x": "128.455245532244",
+        "y": "35.2722330946658"
+      },
+      {
+        "address_name": "경남 함안군 군북면 덕대리 1163-6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "8673192",
+        "phone": "",
+        "place_name": "군북역사거리",
+        "place_url": "http://place.map.kakao.com/8673192",
+        "road_address_name": "",
+        "x": "128.344436624099",
+        "y": "35.261633222124715"
+      },
+      {
+        "address_name": "경남 함안군 군북면 원북리 379-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "18355191",
+        "phone": "",
+        "place_name": "원북역 (폐역)",
+        "place_url": "http://place.map.kakao.com/18355191",
+        "road_address_name": "경남 함안군 군북면 사군로 1204-2",
+        "x": "128.32622447262",
+        "y": "35.2335741664885"
+      },
+      {
+        "address_name": "경남 함안군 군북면 원북리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 지명",
+        "distance": "",
+        "id": "25318697",
+        "phone": "",
+        "place_name": "역앞들",
+        "place_url": "http://place.map.kakao.com/25318697",
+        "road_address_name": "",
+        "x": "128.327043960264",
+        "y": "35.2329018507462"
+      },
+      {
+        "address_name": "경남 함안군 칠원읍 오곡리 103",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "1837360728",
+        "phone": "055-587-9230",
+        "place_name": "간이역 자이역점",
+        "place_url": "http://place.map.kakao.com/1837360728",
+        "road_address_name": "경남 함안군 칠원읍 호암길 14",
+        "x": "128.52183300584",
+        "y": "35.2752493302551"
+      },
+      {
+        "address_name": "경남 함안군 칠서면 무릉리 1122",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "21463481",
+        "phone": "055-586-1126",
+        "place_name": "간이역 에이스역점",
+        "place_url": "http://place.map.kakao.com/21463481",
+        "road_address_name": "경남 함안군 칠서면 칠평로 69",
+        "x": "128.5049162674199",
+        "y": "35.316755585302836"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 9,
+      "same_name": {
+        "keyword": "함안역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 16
+    }
+  }
+}

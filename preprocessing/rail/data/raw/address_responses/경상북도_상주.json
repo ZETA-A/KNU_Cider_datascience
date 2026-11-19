@@ -1,0 +1,158 @@
+{
+  "query": "경상북도 상주역",
+  "collected_at": "2026-11-20T03:07:05.566149+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 상주시 성동동 621",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "25020216",
+        "phone": "1544-7788",
+        "place_name": "상주역",
+        "place_url": "http://place.map.kakao.com/25020216",
+        "road_address_name": "경북 상주시 남문1길 24",
+        "x": "128.163815432684",
+        "y": "36.4104366031736"
+      },
+      {
+        "address_name": "경북 상주시 남성동 162-11",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "603479470",
+        "phone": "",
+        "place_name": "상주역 주차장",
+        "place_url": "http://place.map.kakao.com/603479470",
+        "road_address_name": "",
+        "x": "128.16318261906045",
+        "y": "36.409566884122306"
+      },
+      {
+        "address_name": "경북 상주시 성동동 622-4",
+        "category_group_code": "CT1",
+        "category_group_name": "문화시설",
+        "category_name": "문화,예술 > 문화시설 > 공연장,연극극장",
+        "distance": "",
+        "id": "632737380",
+        "phone": "",
+        "place_name": "상주역광장 야외공연장",
+        "place_url": "http://place.map.kakao.com/632737380",
+        "road_address_name": "경북 상주시 남문1길 24",
+        "x": "128.163759973438",
+        "y": "36.4109039220042"
+      },
+      {
+        "address_name": "경북 상주시 낙양동 444",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "35014367",
+        "phone": "054-536-5567",
+        "place_name": "간이역 상주낙양역점",
+        "place_url": "http://place.map.kakao.com/35014367",
+        "road_address_name": "경북 상주시 경상대로 2910",
+        "x": "128.15039970117948",
+        "y": "36.40696934706296"
+      },
+      {
+        "address_name": "경북 상주시 함창읍 구향리 166-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10921424",
+        "phone": "1544-7788",
+        "place_name": "함창역",
+        "place_url": "http://place.map.kakao.com/10921424",
+        "road_address_name": "경북 상주시 함창읍 가야로 3",
+        "x": "128.174882340074",
+        "y": "36.5696577984383"
+      },
+      {
+        "address_name": "경북 상주시 공성면 산현리 846-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10617914",
+        "phone": "1588-7788",
+        "place_name": "옥산역",
+        "place_url": "http://place.map.kakao.com/10617914",
+        "road_address_name": "경북 상주시 공성면 산현1길 28",
+        "x": "128.094399062852",
+        "y": "36.2829267972852"
+      },
+      {
+        "address_name": "경북 상주시 청리면 원장리 833-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8090162",
+        "phone": "1544-7788",
+        "place_name": "청리역",
+        "place_url": "http://place.map.kakao.com/8090162",
+        "road_address_name": "경북 상주시 청리면 청리중앙로 135-4",
+        "x": "128.128916161914",
+        "y": "36.3391538597478"
+      },
+      {
+        "address_name": "경북 상주시 사벌국면 원흥리 1129-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "11063195",
+        "phone": "054-534-7788",
+        "place_name": "백원역 (폐역)",
+        "place_url": "http://place.map.kakao.com/11063195",
+        "road_address_name": "경북 상주시 사벌국면 북상주로 620",
+        "x": "128.174332482886",
+        "y": "36.4813086832128"
+      },
+      {
+        "address_name": "경북 상주시 외서면 연봉리 125-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "24725609",
+        "phone": "",
+        "place_name": "양정역 (폐역)",
+        "place_url": "http://place.map.kakao.com/24725609",
+        "road_address_name": "",
+        "x": "128.167423927735",
+        "y": "36.5081248461165"
+      },
+      {
+        "address_name": "경북 상주시 남성동 162-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "2078688190",
+        "phone": "",
+        "place_name": "코레일 상주역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/2078688190",
+        "road_address_name": "",
+        "x": "128.163182887729",
+        "y": "36.4095849038373"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 10,
+      "same_name": {
+        "keyword": "상주역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 10
+    }
+  }
+}

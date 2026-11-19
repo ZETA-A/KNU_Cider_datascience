@@ -1,0 +1,32 @@
+{
+  "query": "전라남도 함평역",
+  "collected_at": "2026-11-20T03:07:00.767287+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 함평군 학교면 사거리 402",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8154168",
+        "phone": "1544-7788",
+        "place_name": "함평역",
+        "place_url": "http://place.map.kakao.com/8154168",
+        "road_address_name": "전남광주통합특별시 함평군 학교면 영산로 3530",
+        "x": "126.53873423167803",
+        "y": "35.023933181898684"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "함평역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 1
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "query": "경주 서경주역 폐역",
+  "collected_at": "2026-11-20T03:08:27.814350+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 경주시 현곡면 금장리 466-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1574070897",
+        "phone": "",
+        "place_name": "서경주역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1574070897",
+        "road_address_name": "경북 경주시 현곡면 용담로 198-5",
+        "x": "129.201200562979",
+        "y": "35.8688152861223"
+      },
+      {
+        "address_name": "경북 경주시 석장동 68-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "936698033",
+        "phone": "",
+        "place_name": "서경주신호장역 (폐역)",
+        "place_url": "http://place.map.kakao.com/936698033",
+        "road_address_name": "경북 경주시 부엉길 9-34",
+        "x": "129.195591045803",
+        "y": "35.8481416724014"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "서경주역 폐역",
+        "region": [],
+        "selected_region": "경북 경주시"
+      },
+      "total_count": 2
+    }
+  }
+}

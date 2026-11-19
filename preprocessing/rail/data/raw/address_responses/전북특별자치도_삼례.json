@@ -1,0 +1,60 @@
+{
+  "query": "전북특별자치도 삼례역",
+  "collected_at": "2026-11-20T03:06:59.353858+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전북특별자치도 완주군 삼례읍 후정리 208-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7927288",
+        "phone": "1588-7788",
+        "place_name": "삼례역",
+        "place_url": "http://place.map.kakao.com/7927288",
+        "road_address_name": "전북특별자치도 완주군 삼례읍 삼례역로 85-32",
+        "x": "127.066265962047",
+        "y": "35.9042243999842"
+      },
+      {
+        "address_name": "전북특별자치도 완주군 삼례읍 후정리 210-11",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "498273651",
+        "phone": "",
+        "place_name": "삼례역 주차장",
+        "place_url": "http://place.map.kakao.com/498273651",
+        "road_address_name": "",
+        "x": "127.06593402718",
+        "y": "35.9046968365955"
+      },
+      {
+        "address_name": "전북특별자치도 완주군 삼례읍 후정리 210-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 전문대행 > 렌터카 > 롯데렌터카 G car",
+        "distance": "",
+        "id": "1809081243",
+        "phone": "063-851-8000",
+        "place_name": "롯데렌터카 삼례역 픽업존",
+        "place_url": "http://place.map.kakao.com/1809081243",
+        "road_address_name": "",
+        "x": "127.065897469543",
+        "y": "35.904695054197"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "삼례역",
+        "region": [],
+        "selected_region": "전북특별자치도"
+      },
+      "total_count": 3
+    }
+  }
+}

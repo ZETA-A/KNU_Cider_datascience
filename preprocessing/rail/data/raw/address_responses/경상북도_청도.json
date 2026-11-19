@@ -1,0 +1,144 @@
+{
+  "query": "경상북도 청도역",
+  "collected_at": "2026-11-20T03:07:04.254141+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 청도군 청도읍 고수리 969-65",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8587791",
+        "phone": "1544-7788",
+        "place_name": "청도역",
+        "place_url": "http://place.map.kakao.com/8587791",
+        "road_address_name": "경북 청도군 청도읍 청화로 214",
+        "x": "128.746499369061",
+        "y": "35.6400672601724"
+      },
+      {
+        "address_name": "경북 청도군 청도읍 고수리 969-65",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "20587649",
+        "phone": "",
+        "place_name": "청도역주차장",
+        "place_url": "http://place.map.kakao.com/20587649",
+        "road_address_name": "경북 청도군 청도읍 청화로 214",
+        "x": "128.747341489241",
+        "y": "35.6391971465043"
+      },
+      {
+        "address_name": "경북 청도군 청도읍 고수리 969-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 지하차도",
+        "distance": "",
+        "id": "22020404",
+        "phone": "",
+        "place_name": "청도역지하차도",
+        "place_url": "http://place.map.kakao.com/22020404",
+        "road_address_name": "경북 청도군 청도읍 청화로 214",
+        "x": "128.74524268348983",
+        "y": "35.641012765955395"
+      },
+      {
+        "address_name": "경북 청도군 화양읍 다로리 426-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8230237",
+        "phone": "1544-7788",
+        "place_name": "남성현역",
+        "place_url": "http://place.map.kakao.com/8230237",
+        "road_address_name": "경북 청도군 화양읍 다로길 39",
+        "x": "128.716319070338",
+        "y": "35.7046957013505"
+      },
+      {
+        "address_name": "경북 청도군 청도읍 신도리 50-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "15204274",
+        "phone": "",
+        "place_name": "신거역 (폐역)",
+        "place_url": "http://place.map.kakao.com/15204274",
+        "road_address_name": "",
+        "x": "128.7648213343761",
+        "y": "35.59783436737193"
+      },
+      {
+        "address_name": "경북 청도군 청도읍 고수리 854-7",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > GS25",
+        "distance": "",
+        "id": "929042825",
+        "phone": "",
+        "place_name": "GS25 청도역점",
+        "place_url": "http://place.map.kakao.com/929042825",
+        "road_address_name": "경북 청도군 청도읍 청화로 217-1",
+        "x": "128.747227867469",
+        "y": "35.6399107054214"
+      },
+      {
+        "address_name": "경북 청도군 청도읍 고수리 846-12",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > CU",
+        "distance": "",
+        "id": "982941239",
+        "phone": "054-371-3294",
+        "place_name": "CU 청도역점",
+        "place_url": "http://place.map.kakao.com/982941239",
+        "road_address_name": "경북 청도군 청도읍 청화로 203",
+        "x": "128.746418779561",
+        "y": "35.6410308596126"
+      },
+      {
+        "address_name": "경북 청도군 청도읍 고수리 969-17",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 분식",
+        "distance": "",
+        "id": "1872688331",
+        "phone": "054-373-8316",
+        "place_name": "김밥천국 청도역점",
+        "place_url": "http://place.map.kakao.com/1872688331",
+        "road_address_name": "경북 청도군 청도읍 청화로 202-1",
+        "x": "128.745983536643",
+        "y": "35.6409668812797"
+      },
+      {
+        "address_name": "경북 청도군 청도읍 고수리 850-1",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "가정,생활 > 식품판매 > 아이스크림판매 > 픽미픽미아이스",
+        "distance": "",
+        "id": "1673784292",
+        "phone": "",
+        "place_name": "픽미픽미아이스 청도역점",
+        "place_url": "http://place.map.kakao.com/1673784292",
+        "road_address_name": "경북 청도군 청도읍 청화로 207",
+        "x": "128.746787491661",
+        "y": "35.6407263290604"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 9,
+      "same_name": {
+        "keyword": "청도역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 9
+    }
+  }
+}

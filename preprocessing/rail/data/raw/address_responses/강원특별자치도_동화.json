@@ -1,0 +1,32 @@
+{
+  "query": "강원특별자치도 동화역",
+  "collected_at": "2026-11-20T03:06:50.353671+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 원주시 문막읍 동화리 6-8",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1257602471",
+        "phone": "",
+        "place_name": "동화역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1257602471",
+        "road_address_name": "강원특별자치도 원주시 문막읍 보통로 221",
+        "x": "127.859495387938",
+        "y": "37.3420718348785"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "동화역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 1
+    }
+  }
+}

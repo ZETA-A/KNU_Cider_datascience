@@ -1,0 +1,46 @@
+{
+  "query": "세종특별자치시 소정리역",
+  "collected_at": "2026-11-20T03:06:39.317048+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "세종특별자치시 소정면 소정리 196-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25048963",
+        "phone": "",
+        "place_name": "소정리역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25048963",
+        "road_address_name": "세종특별자치시 소정면 소정구길 159",
+        "x": "127.155963147746",
+        "y": "36.7182474187474"
+      },
+      {
+        "address_name": "세종특별자치시 소정면 소정리 196-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "176197183",
+        "phone": "",
+        "place_name": "소정리역 공중화장실",
+        "place_url": "http://place.map.kakao.com/176197183",
+        "road_address_name": "세종특별자치시 소정면 소정구길 159",
+        "x": "127.156380204282",
+        "y": "36.7185757819071"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "소정리역",
+        "region": [],
+        "selected_region": "세종특별자치시"
+      },
+      "total_count": 2
+    }
+  }
+}

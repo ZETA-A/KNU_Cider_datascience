@@ -1,0 +1,32 @@
+{
+  "query": "신창원화물역",
+  "collected_at": "2026-11-20T03:08:28.432734+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 창원시 의창구 차용동 70-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "25020207",
+        "phone": "",
+        "place_name": "신창원화물역",
+        "place_url": "http://place.map.kakao.com/25020207",
+        "road_address_name": "경남 창원시 의창구 차상로150번길 76",
+        "x": "128.6400119095861",
+        "y": "35.23351019279898"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "신창원화물역",
+        "region": [],
+        "selected_region": ""
+      },
+      "total_count": 1
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "query": "경기도 대성리역",
+  "collected_at": "2026-11-20T03:06:43.738323+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 가평군 청평면 대성리 393-3",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경춘선",
+        "distance": "",
+        "id": "12706604",
+        "phone": "1544-7788",
+        "place_name": "대성리역 경춘선",
+        "place_url": "http://place.map.kakao.com/12706604",
+        "road_address_name": "경기 가평군 청평면 경춘로 88",
+        "x": "127.379706254541",
+        "y": "37.6839900741502"
+      },
+      {
+        "address_name": "경기 가평군 청평면 대성리 393-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "671633335",
+        "phone": "",
+        "place_name": "대성리역 공중화장실",
+        "place_url": "http://place.map.kakao.com/671633335",
+        "road_address_name": "경기 가평군 청평면 경춘로 88",
+        "x": "127.379236267768",
+        "y": "37.6840861885721"
+      },
+      {
+        "address_name": "경기 가평군 청평면 대성리 396",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > 이마트24",
+        "distance": "",
+        "id": "1891223752",
+        "phone": "031-584-2976",
+        "place_name": "이마트24 대성리역점",
+        "place_url": "http://place.map.kakao.com/1891223752",
+        "road_address_name": "경기 가평군 청평면 경춘로 64-1",
+        "x": "127.378229855809",
+        "y": "37.6816883272164"
+      },
+      {
+        "address_name": "경기 가평군 청평면 대성리 399-127",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 일식 > 돈까스,우동 > 감동까스",
+        "distance": "",
+        "id": "1281926819",
+        "phone": "031-584-0010",
+        "place_name": "감동까스 대성리역점",
+        "place_url": "http://place.map.kakao.com/1281926819",
+        "road_address_name": "경기 가평군 청평면 경춘로 80",
+        "x": "127.378629577033",
+        "y": "37.6831601357509"
+      },
+      {
+        "address_name": "경기 가평군 청평면 대성리 392-13",
+        "category_group_code": "AD5",
+        "category_group_name": "숙박",
+        "category_name": "여행 > 숙박 > 야영,캠핑장 > 오토캠핑장",
+        "distance": "",
+        "id": "24751217",
+        "phone": "",
+        "place_name": "패밀리캠핑장",
+        "place_url": "http://place.map.kakao.com/24751217",
+        "road_address_name": "경기 가평군 청평면 대성강변길 34",
+        "x": "127.379550879581",
+        "y": "37.6801956751366"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "대성리역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 7
+    }
+  }
+}

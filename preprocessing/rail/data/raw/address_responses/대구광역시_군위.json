@@ -1,0 +1,102 @@
+{
+  "query": "대구광역시 군위역",
+  "collected_at": "2026-11-20T03:06:40.993732+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "대구 군위군 의흥면 연계리 640-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "1052037269",
+        "phone": "1544-7788",
+        "place_name": "군위역",
+        "place_url": "http://place.map.kakao.com/1052037269",
+        "road_address_name": "",
+        "x": "128.7459855564001",
+        "y": "36.16122214800497"
+      },
+      {
+        "address_name": "대구 군위군 산성면 화본리 1224-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8167980",
+        "phone": "1544-7788",
+        "place_name": "화본역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8167980",
+        "road_address_name": "대구 군위군 산성면 산성가음로 711-9",
+        "x": "128.69488263069803",
+        "y": "36.12690505722286"
+      },
+      {
+        "address_name": "대구 군위군 산성면 화본리 1224-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소 > 문화유적 > 탑,비석",
+        "distance": "",
+        "id": "1927129883",
+        "phone": "",
+        "place_name": "화본역 급수탑",
+        "place_url": "http://place.map.kakao.com/1927129883",
+        "road_address_name": "",
+        "x": "128.694151558921",
+        "y": "36.1262233619794"
+      },
+      {
+        "address_name": "대구 군위군 우보면 이화리 701-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "11187865",
+        "phone": "1544-7788",
+        "place_name": "우보역 (폐역)",
+        "place_url": "http://place.map.kakao.com/11187865",
+        "road_address_name": "대구 군위군 우보면 동부로 1557-10",
+        "x": "128.669060224362",
+        "y": "36.1896341652963"
+      },
+      {
+        "address_name": "대구 군위군 산성면 화본리 1224-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "420480702",
+        "phone": "",
+        "place_name": "화본역 주차장",
+        "place_url": "http://place.map.kakao.com/420480702",
+        "road_address_name": "대구 군위군 산성면 산성가음로 711-9",
+        "x": "128.695083187102",
+        "y": "36.1271923706555"
+      },
+      {
+        "address_name": "대구 군위군 산성면 봉림리 891-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "11057156",
+        "phone": "",
+        "place_name": "봉림역 (폐역)",
+        "place_url": "http://place.map.kakao.com/11057156",
+        "road_address_name": "대구 군위군 산성면 갑티로 79",
+        "x": "128.722741984364",
+        "y": "36.0916821261582"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 6,
+      "same_name": {
+        "keyword": "군위역",
+        "region": [],
+        "selected_region": "대구광역시"
+      },
+      "total_count": 6
+    }
+  }
+}

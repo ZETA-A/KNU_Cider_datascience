@@ -1,0 +1,74 @@
+{
+  "query": "경상남도 군북역",
+  "collected_at": "2026-11-20T03:07:10.860034+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 함안군 군북면 동촌리 783",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "18343432",
+        "phone": "1544-7788",
+        "place_name": "군북역",
+        "place_url": "http://place.map.kakao.com/18343432",
+        "road_address_name": "경남 함안군 군북면 의산삼일로 1992",
+        "x": "128.3518883620817",
+        "y": "35.25207072193006"
+      },
+      {
+        "address_name": "경남 함안군 군북면 덕대리 1163-6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "8673192",
+        "phone": "",
+        "place_name": "군북역사거리",
+        "place_url": "http://place.map.kakao.com/8673192",
+        "road_address_name": "",
+        "x": "128.344436624099",
+        "y": "35.261633222124715"
+      },
+      {
+        "address_name": "경남 함안군 군북면 원북리 379-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "18355191",
+        "phone": "",
+        "place_name": "원북역 (폐역)",
+        "place_url": "http://place.map.kakao.com/18355191",
+        "road_address_name": "경남 함안군 군북면 사군로 1204-2",
+        "x": "128.32622447262",
+        "y": "35.2335741664885"
+      },
+      {
+        "address_name": "경남 함안군 군북면 원북리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 지명",
+        "distance": "",
+        "id": "25318697",
+        "phone": "",
+        "place_name": "역앞들",
+        "place_url": "http://place.map.kakao.com/25318697",
+        "road_address_name": "",
+        "x": "128.327043960264",
+        "y": "35.2329018507462"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "군북역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 7
+    }
+  }
+}

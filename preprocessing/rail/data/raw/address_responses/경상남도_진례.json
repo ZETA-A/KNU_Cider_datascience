@@ -1,0 +1,74 @@
+{
+  "query": "경상남도 진례역",
+  "collected_at": "2026-11-20T03:07:12.641269+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 김해시 진례면 담안리 684",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "12748261",
+        "phone": "1544-7788",
+        "place_name": "진례역",
+        "place_url": "http://place.map.kakao.com/12748261",
+        "road_address_name": "",
+        "x": "128.763092094486",
+        "y": "35.2666957301672"
+      },
+      {
+        "address_name": "경남 김해시 진례면 담안리 208-2",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1300468817",
+        "phone": "",
+        "place_name": "진례역 옥외주차장",
+        "place_url": "http://place.map.kakao.com/1300468817",
+        "road_address_name": "",
+        "x": "128.764020279807",
+        "y": "35.2679474821215"
+      },
+      {
+        "address_name": "경남 김해시 진례면 산본리 729",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "427155249",
+        "phone": "",
+        "place_name": "신월역 (2027년 상반기 예정)",
+        "place_url": "http://place.map.kakao.com/427155249",
+        "road_address_name": "",
+        "x": "128.767848758201",
+        "y": "35.2267165612921"
+      },
+      {
+        "address_name": "경남 김해시 진례면 담안리 684",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "394378587",
+        "phone": "",
+        "place_name": "코레일 진례역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/394378587",
+        "road_address_name": "경남 김해시 진례면 테크노밸리길 94",
+        "x": "128.764053078663",
+        "y": "35.2679397941761"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "진례역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 5
+    }
+  }
+}

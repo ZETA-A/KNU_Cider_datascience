@@ -1,0 +1,32 @@
+{
+  "query": "강원특별자치도 아우라지역",
+  "collected_at": "2026-11-20T03:06:51.124487+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 정선군 여량면 여량리 212-6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10603073",
+        "phone": "1544-7788",
+        "place_name": "아우라지역",
+        "place_url": "http://place.map.kakao.com/10603073",
+        "road_address_name": "강원특별자치도 정선군 여량면 여량6길 17",
+        "x": "128.722071569173",
+        "y": "37.4728874446142"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "아우라지역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 1
+    }
+  }
+}

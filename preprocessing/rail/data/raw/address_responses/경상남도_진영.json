@@ -1,0 +1,172 @@
+{
+  "query": "경상남도 진영역",
+  "collected_at": "2026-11-20T03:07:10.468434+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 김해시 진영읍 설창리 131-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "12395948",
+        "phone": "1544-7788",
+        "place_name": "진영역",
+        "place_url": "http://place.map.kakao.com/12395948",
+        "road_address_name": "경남 김해시 진영읍 김해대로 809",
+        "x": "128.77392752974413",
+        "y": "35.29857664000541"
+      },
+      {
+        "address_name": "경남 김해시 진영읍 설창리 56-10",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "20595991",
+        "phone": "02-6952-8100",
+        "place_name": "진영역 주차장",
+        "place_url": "http://place.map.kakao.com/20595991",
+        "road_address_name": "경남 김해시 진영읍 김해대로 809",
+        "x": "128.773546716815",
+        "y": "35.2976485891901"
+      },
+      {
+        "address_name": "경남 김해시 진영읍 진영리 275-94",
+        "category_group_code": "CT1",
+        "category_group_name": "문화시설",
+        "category_name": "문화,예술 > 문화시설 > 박물관",
+        "distance": "",
+        "id": "1514952244",
+        "phone": "",
+        "place_name": "진영역철도박물관",
+        "place_url": "http://place.map.kakao.com/1514952244",
+        "road_address_name": "경남 김해시 진영읍 진영로 145-1",
+        "x": "128.729933078652",
+        "y": "35.3035560852763"
+      },
+      {
+        "address_name": "경남 김해시 진영읍 진영리 275-94",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "927959263",
+        "phone": "",
+        "place_name": "진영역철도박물관 주차장",
+        "place_url": "http://place.map.kakao.com/927959263",
+        "road_address_name": "경남 김해시 진영읍 진영로 145-1",
+        "x": "128.729588802201",
+        "y": "35.3035474927869"
+      },
+      {
+        "address_name": "경남 김해시 진영읍 설창리 121",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 자동차중개업,매매 > 중고차",
+        "distance": "",
+        "id": "2014348817",
+        "phone": "",
+        "place_name": "진영역자동차매매단지",
+        "place_url": "http://place.map.kakao.com/2014348817",
+        "road_address_name": "경남 김해시 진영읍 김해대로 826",
+        "x": "128.77311340833631",
+        "y": "35.29527128435255"
+      },
+      {
+        "address_name": "경남 김해시 진영읍 진영리 275-94",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "26330701",
+        "phone": "",
+        "place_name": "진영역 (폐역)",
+        "place_url": "http://place.map.kakao.com/26330701",
+        "road_address_name": "경남 김해시 진영읍 진영로 145-1",
+        "x": "128.729905003237",
+        "y": "35.3035799182016"
+      },
+      {
+        "address_name": "경남 김해시 진영읍 설창리 121",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 자동차중개업,매매 > 중고차",
+        "distance": "",
+        "id": "1008653060",
+        "phone": "010-2865-1188",
+        "place_name": "김해중고차는정대리",
+        "place_url": "http://place.map.kakao.com/1008653060",
+        "road_address_name": "경남 김해시 진영읍 김해대로 826",
+        "x": "128.77309985028504",
+        "y": "35.29530482742067"
+      },
+      {
+        "address_name": "경남 김해시 진영읍 설창리 131-1",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점",
+        "distance": "",
+        "id": "21487308",
+        "phone": "",
+        "place_name": "스토리웨이",
+        "place_url": "http://place.map.kakao.com/21487308",
+        "road_address_name": "경남 김해시 진영읍 김해대로 809",
+        "x": "128.77382423198173",
+        "y": "35.29857815549675"
+      },
+      {
+        "address_name": "경남 김해시 진영읍 설창리 121",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 자동차중개업,매매 > 중고차",
+        "distance": "",
+        "id": "2054996200",
+        "phone": "010-8551-5225",
+        "place_name": "명모터스",
+        "place_url": "http://place.map.kakao.com/2054996200",
+        "road_address_name": "경남 김해시 진영읍 김해대로 826",
+        "x": "128.77310206767697",
+        "y": "35.29530569609945"
+      },
+      {
+        "address_name": "경남 김해시 진영읍 설창리 121",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 자동차중개업,매매 > 중고차",
+        "distance": "",
+        "id": "1861318767",
+        "phone": "055-322-1903",
+        "place_name": "강남모터스",
+        "place_url": "http://place.map.kakao.com/1861318767",
+        "road_address_name": "경남 김해시 진영읍 김해대로 826",
+        "x": "128.77309985028504",
+        "y": "35.29530482742067"
+      },
+      {
+        "address_name": "경남 김해시 진영읍 설창리 141-8",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "284332874",
+        "phone": "",
+        "place_name": "코레일 진영역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/284332874",
+        "road_address_name": "",
+        "x": "128.77225059165022",
+        "y": "35.29648432536358"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 11,
+      "same_name": {
+        "keyword": "진영역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 11
+    }
+  }
+}

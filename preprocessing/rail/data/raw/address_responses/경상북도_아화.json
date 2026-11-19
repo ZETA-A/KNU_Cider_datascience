@@ -1,0 +1,60 @@
+{
+  "query": "경상북도 아화역",
+  "collected_at": "2026-11-20T03:07:07.558831+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 경주시 서면 심곡리 809-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "2000173926",
+        "phone": "1544-7788",
+        "place_name": "아화역",
+        "place_url": "http://place.map.kakao.com/2000173926",
+        "road_address_name": "경북 경주시 서면 심곡로 41",
+        "x": "129.05157210612646",
+        "y": "35.89782388030437"
+      },
+      {
+        "address_name": "경북 경주시 서면 아화리 411-24",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8478861",
+        "phone": "1544-7788",
+        "place_name": "아화역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8478861",
+        "road_address_name": "경북 경주시 서면 아화1길 57",
+        "x": "129.050896464598",
+        "y": "35.8910819226066"
+      },
+      {
+        "address_name": "경북 경주시 서면 심곡리 801-24",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "880439366",
+        "phone": "",
+        "place_name": "코레일 아화역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/880439366",
+        "road_address_name": "",
+        "x": "129.05215914908928",
+        "y": "35.89722725170197"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "아화역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 3
+    }
+  }
+}
