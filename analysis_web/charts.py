@@ -69,7 +69,7 @@ def profile_chart(table):
 
 
 def cluster_heatmap(result, catalog):
-    ranked = result.values.rank(pct=True).mul(100)
+    ranked = result.values.rank().sub(.5).div(result.values.count()).mul(100)
     means = ranked.groupby(result.labels).median()
     means.index = means.index.map(cluster_name)
     means.columns = [catalog[x]['label'] for x in means.columns]
