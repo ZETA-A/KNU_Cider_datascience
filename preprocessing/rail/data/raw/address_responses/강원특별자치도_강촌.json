@@ -1,0 +1,130 @@
+{
+  "query": "강원특별자치도 강촌역",
+  "collected_at": "2026-11-20T03:06:50.055597+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 춘천시 남산면 강촌리 680-7",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경춘선",
+        "distance": "",
+        "id": "8319016",
+        "phone": "1544-7788",
+        "place_name": "백양리역 경춘선",
+        "place_url": "http://place.map.kakao.com/8319016",
+        "road_address_name": "강원특별자치도 춘천시 남산면 북한강변길 690",
+        "x": "127.589324987859",
+        "y": "37.8307917497493"
+      },
+      {
+        "address_name": "강원특별자치도 춘천시 남산면 방곡리 409",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경춘선",
+        "distance": "",
+        "id": "12706616",
+        "phone": "1544-7788",
+        "place_name": "강촌역 경춘선",
+        "place_url": "http://place.map.kakao.com/12706616",
+        "road_address_name": "강원특별자치도 춘천시 남산면 강촌로 150",
+        "x": "127.634151572422",
+        "y": "37.805721704842"
+      },
+      {
+        "address_name": "강원특별자치도 춘천시 남산면 백양리 588-30",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경춘선",
+        "distance": "",
+        "id": "12706610",
+        "phone": "1544-7788",
+        "place_name": "굴봉산역 경춘선",
+        "place_url": "http://place.map.kakao.com/12706610",
+        "road_address_name": "강원특별자치도 춘천시 남산면 서백길 192",
+        "x": "127.557769861431",
+        "y": "37.8320661917515"
+      },
+      {
+        "address_name": "강원특별자치도 춘천시 신동면 증리 945-2",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경춘선",
+        "distance": "",
+        "id": "12706614",
+        "phone": "1544-7788",
+        "place_name": "김유정역 경춘선",
+        "place_url": "http://place.map.kakao.com/12706614",
+        "road_address_name": "강원특별자치도 춘천시 신동면 김유정로 1435",
+        "x": "127.714323967766",
+        "y": "37.8184490071056"
+      },
+      {
+        "address_name": "경기 가평군 가평읍 달전리 603-2",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경춘선",
+        "distance": "",
+        "id": "12706605",
+        "phone": "1544-7788",
+        "place_name": "가평역 경춘선",
+        "place_url": "http://place.map.kakao.com/12706605",
+        "road_address_name": "경기 가평군 가평읍 문화로 13-42",
+        "x": "127.51073942455",
+        "y": "37.8145200514507"
+      },
+      {
+        "address_name": "강원특별자치도 춘천시 남산면 강촌리 591-14",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25450157",
+        "phone": "",
+        "place_name": "백양리역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25450157",
+        "road_address_name": "강원특별자치도 춘천시 남산면 북한강변길 910-14",
+        "x": "127.612690442715",
+        "y": "37.8266435002098"
+      },
+      {
+        "address_name": "강원특별자치도 춘천시 남산면 서천리 226-6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8171834",
+        "phone": "",
+        "place_name": "경강역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8171834",
+        "road_address_name": "강원특별자치도 춘천시 남산면 서백길 57",
+        "x": "127.55060269784353",
+        "y": "37.84284097129187"
+      },
+      {
+        "address_name": "강원특별자치도 춘천시 신동면 증리 859-9",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8237577",
+        "phone": "",
+        "place_name": "김유정역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8237577",
+        "road_address_name": "강원특별자치도 춘천시 신동면 김유정로 1435",
+        "x": "127.716464335977",
+        "y": "37.8194594747671"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 8,
+      "same_name": {
+        "keyword": "역",
+        "region": [],
+        "selected_region": "강원 춘천시 남산면 강촌리"
+      },
+      "total_count": 14
+    }
+  }
+}

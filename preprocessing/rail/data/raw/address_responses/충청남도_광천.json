@@ -1,0 +1,102 @@
+{
+  "query": "충청남도 광천역",
+  "collected_at": "2026-11-20T03:06:57.313364+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충남 홍성군 광천읍 신진리 429-86",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10139180",
+        "phone": "1544-7788",
+        "place_name": "광천역",
+        "place_url": "http://place.map.kakao.com/10139180",
+        "road_address_name": "충남 홍성군 광천읍 광천로273번길 85",
+        "x": "126.622565789492",
+        "y": "36.5018822966776"
+      },
+      {
+        "address_name": "충남 홍성군 광천읍 광천리 205-13",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "1104077662",
+        "phone": "",
+        "place_name": "광천역-버스터미널간 노상공영주차장",
+        "place_url": "http://place.map.kakao.com/1104077662",
+        "road_address_name": "",
+        "x": "126.623152109961",
+        "y": "36.5006657921724"
+      },
+      {
+        "address_name": "충남 홍성군 광천읍 신진리 429-86",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "945730295",
+        "phone": "",
+        "place_name": "결성통 건널목-광천역간 노상공영차장",
+        "place_url": "http://place.map.kakao.com/945730295",
+        "road_address_name": "충남 홍성군 광천읍 광천로273번길 85",
+        "x": "126.62193437516223",
+        "y": "36.502727380463064"
+      },
+      {
+        "address_name": "충남 홍성군 광천읍 광천리 178-2",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "951291092",
+        "phone": "",
+        "place_name": "광천오거리-광천역간 노상공영주차장",
+        "place_url": "http://place.map.kakao.com/951291092",
+        "road_address_name": "",
+        "x": "126.62440176314",
+        "y": "36.5026126173099"
+      },
+      {
+        "address_name": "충남 홍성군 광천읍 광천리 205-5",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > CU",
+        "distance": "",
+        "id": "397929646",
+        "phone": "",
+        "place_name": "CU 뉴광천역점",
+        "place_url": "http://place.map.kakao.com/397929646",
+        "road_address_name": "충남 홍성군 광천읍 광천로273번길 66",
+        "x": "126.6231612367",
+        "y": "36.501085758022"
+      },
+      {
+        "address_name": "충남 홍성군 광천읍 신진리 546-8",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 세탁소 > 셀프빨래방 > 워시엔조이",
+        "distance": "",
+        "id": "1144090244",
+        "phone": "",
+        "place_name": "워시엔조이 광천역점",
+        "place_url": "http://place.map.kakao.com/1144090244",
+        "road_address_name": "충남 홍성군 광천읍 광천로329번길 52",
+        "x": "126.62301308042",
+        "y": "36.5021756842288"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 6,
+      "same_name": {
+        "keyword": "광천역",
+        "region": [],
+        "selected_region": "충청남도"
+      },
+      "total_count": 6
+    }
+  }
+}

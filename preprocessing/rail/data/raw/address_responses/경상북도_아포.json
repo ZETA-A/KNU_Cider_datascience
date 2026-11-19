@@ -1,0 +1,102 @@
+{
+  "query": "경상북도 아포역",
+  "collected_at": "2026-11-20T03:07:07.259798+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 김천시 아포읍 국사리 31-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "244961205",
+        "phone": "",
+        "place_name": "아포역 (폐역)",
+        "place_url": "http://place.map.kakao.com/244961205",
+        "road_address_name": "경북 김천시 아포읍 국사길 140-19",
+        "x": "128.25746502974766",
+        "y": "36.15861199414667"
+      },
+      {
+        "address_name": "경북 김천시 아포읍 국사리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "10580607",
+        "phone": "",
+        "place_name": "아포역사거리",
+        "place_url": "http://place.map.kakao.com/10580607",
+        "road_address_name": "",
+        "x": "128.258039928465",
+        "y": "36.1607921281029"
+      },
+      {
+        "address_name": "경북 김천시 아포읍 국사리 46-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 관리,운영 > 기차역관리운영",
+        "distance": "",
+        "id": "8415371",
+        "phone": "054-434-4196",
+        "place_name": "아포역 선로반",
+        "place_url": "http://place.map.kakao.com/8415371",
+        "road_address_name": "경북 김천시 아포읍 한지3길 16",
+        "x": "128.259558773057",
+        "y": "36.1587612032656"
+      },
+      {
+        "address_name": "경북 김천시 아포읍 대신리 782-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "7819498",
+        "phone": "",
+        "place_name": "대신역 (폐역)",
+        "place_url": "http://place.map.kakao.com/7819498",
+        "road_address_name": "경북 김천시 아포읍 대신길 70-14",
+        "x": "128.19560873034885",
+        "y": "36.15246901706816"
+      },
+      {
+        "address_name": "경북 김천시 아포읍 대신리 782-3",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페",
+        "distance": "",
+        "id": "1914745531",
+        "phone": "054-436-0480",
+        "place_name": "카페 대신역",
+        "place_url": "http://place.map.kakao.com/1914745531",
+        "road_address_name": "경북 김천시 아포읍 대신길 70-14",
+        "x": "128.195564837708",
+        "y": "36.1525055013598"
+      },
+      {
+        "address_name": "경북 김천시 아포읍 대신리 782-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 관리,운영 > 기차역관리운영",
+        "distance": "",
+        "id": "9716639",
+        "phone": "054-435-4952",
+        "place_name": "대신역 선로반",
+        "place_url": "http://place.map.kakao.com/9716639",
+        "road_address_name": "경북 김천시 아포읍 대신길 70-14",
+        "x": "128.19560680929263",
+        "y": "36.15248886156387"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 6,
+      "same_name": {
+        "keyword": "아포역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 6
+    }
+  }
+}

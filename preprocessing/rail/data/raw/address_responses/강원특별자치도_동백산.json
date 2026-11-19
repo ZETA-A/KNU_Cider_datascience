@@ -1,0 +1,60 @@
+{
+  "query": "강원특별자치도 동백산역",
+  "collected_at": "2026-11-20T03:06:52.306493+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 태백시 통동 153",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "17720667",
+        "phone": "1544-7788",
+        "place_name": "동백산역",
+        "place_url": "http://place.map.kakao.com/17720667",
+        "road_address_name": "강원특별자치도 태백시 동태백로 1024",
+        "x": "129.03453006634766",
+        "y": "37.15484500612967"
+      },
+      {
+        "address_name": "강원특별자치도 태백시 통동 152-2",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "423631926",
+        "phone": "",
+        "place_name": "동백산역 주차장",
+        "place_url": "http://place.map.kakao.com/423631926",
+        "road_address_name": "",
+        "x": "129.03452508508",
+        "y": "37.1555829318578"
+      },
+      {
+        "address_name": "강원특별자치도 태백시 통동 153",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "766830760",
+        "phone": "",
+        "place_name": "코레일 동백산역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/766830760",
+        "road_address_name": "강원특별자치도 태백시 동태백로 1024",
+        "x": "129.03450994707111",
+        "y": "37.154682288057366"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "동백산역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 3
+    }
+  }
+}

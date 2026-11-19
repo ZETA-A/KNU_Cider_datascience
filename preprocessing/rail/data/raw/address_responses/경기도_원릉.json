@@ -1,0 +1,46 @@
+{
+  "query": "경기도 원릉역",
+  "collected_at": "2026-11-20T03:06:47.199014+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 고양시 덕양구 성사동 539",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "21058151",
+        "phone": "1544-7788",
+        "place_name": "원릉역",
+        "place_url": "http://place.map.kakao.com/21058151",
+        "road_address_name": "경기 고양시 덕양구 원당로 130",
+        "x": "126.83987554371748",
+        "y": "37.662711473871745"
+      },
+      {
+        "address_name": "경기 고양시 덕양구 주교동",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "15137247",
+        "phone": "",
+        "place_name": "원릉역앞교차로",
+        "place_url": "http://place.map.kakao.com/15137247",
+        "road_address_name": "",
+        "x": "126.839044873827",
+        "y": "37.66267340314"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "원릉역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 2
+    }
+  }
+}

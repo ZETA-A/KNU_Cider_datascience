@@ -1,0 +1,46 @@
+{
+  "query": "경상북도 평해역",
+  "collected_at": "2026-11-20T03:07:09.680227+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 울진군 평해읍 평해리 527",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "850877389",
+        "phone": "1544-7788",
+        "place_name": "평해역",
+        "place_url": "http://place.map.kakao.com/850877389",
+        "road_address_name": "경북 울진군 평해읍 월송정로 138-17",
+        "x": "129.445675829375",
+        "y": "36.7254344182144"
+      },
+      {
+        "address_name": "경북 울진군 평해읍 평해리 527",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "2129155897",
+        "phone": "",
+        "place_name": "평해역 전용주차장",
+        "place_url": "http://place.map.kakao.com/2129155897",
+        "road_address_name": "",
+        "x": "129.445759359638",
+        "y": "36.725950711588"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "평해역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 2
+    }
+  }
+}

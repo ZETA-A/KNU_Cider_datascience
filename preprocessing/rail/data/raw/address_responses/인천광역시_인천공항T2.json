@@ -1,0 +1,32 @@
+{
+  "query": "인천광역시 인천공항T2역",
+  "collected_at": "2026-11-20T03:06:41.397930+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "인천 영종구 운서동 2868",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 공항철도",
+        "distance": "",
+        "id": "698163025",
+        "phone": "1599-7788",
+        "place_name": "인천공항2터미널역 공항철도",
+        "place_url": "http://place.map.kakao.com/698163025",
+        "road_address_name": "인천 영종구 제2터미널대로 444",
+        "x": "126.43364314215901",
+        "y": "37.46880112632082"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "인천공항T2역",
+        "region": [],
+        "selected_region": "인천광역시"
+      },
+      "total_count": 1
+    }
+  }
+}

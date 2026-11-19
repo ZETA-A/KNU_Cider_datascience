@@ -1,0 +1,60 @@
+{
+  "query": "전라남도 득량역",
+  "collected_at": "2026-11-20T03:07:02.555787+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 보성군 득량면 오봉리 909-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7854112",
+        "phone": "1544-7788",
+        "place_name": "득량역",
+        "place_url": "http://place.map.kakao.com/7854112",
+        "road_address_name": "전남광주통합특별시 보성군 득량면 역전길 28",
+        "x": "127.17016173328436",
+        "y": "34.76149219730337"
+      },
+      {
+        "address_name": "전남광주통합특별시 보성군 득량면 오봉리 909-35",
+        "category_group_code": "AT4",
+        "category_group_name": "관광명소",
+        "category_name": "여행 > 관광,명소 > 테마거리",
+        "distance": "",
+        "id": "24457088",
+        "phone": "",
+        "place_name": "득량역추억의거리",
+        "place_url": "http://place.map.kakao.com/24457088",
+        "road_address_name": "",
+        "x": "127.169993141359",
+        "y": "34.7618385771444"
+      },
+      {
+        "address_name": "전남광주통합특별시 보성군 득량면 예당리 2-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "25020227",
+        "phone": "1544-7788",
+        "place_name": "예당역",
+        "place_url": "http://place.map.kakao.com/25020227",
+        "road_address_name": "전남광주통합특별시 보성군 득량면 예당역전길 19",
+        "x": "127.20229558355315",
+        "y": "34.77864837254612"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "득량역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 3
+    }
+  }
+}

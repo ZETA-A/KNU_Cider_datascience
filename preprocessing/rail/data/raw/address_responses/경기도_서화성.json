@@ -1,0 +1,32 @@
+{
+  "query": "경기도 서화성역",
+  "collected_at": "2026-11-20T03:06:48.019234+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 화성시 만세구 남양읍 문호리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "175592347",
+        "phone": "1544-7788",
+        "place_name": "서화성역",
+        "place_url": "http://place.map.kakao.com/175592347",
+        "road_address_name": "경기 화성시 만세구 남양읍 송산비봉로 398",
+        "x": "126.78646061019681",
+        "y": "37.24879961557131"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "서화성역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 1
+    }
+  }
+}

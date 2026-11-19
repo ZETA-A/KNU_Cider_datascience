@@ -1,0 +1,46 @@
+{
+  "query": "강원특별자치도 별어곡역",
+  "collected_at": "2026-11-20T03:06:50.737838+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 정선군 남면 문곡리 127-14",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "16021368",
+        "phone": "1544-7788",
+        "place_name": "별어곡역",
+        "place_url": "http://place.map.kakao.com/16021368",
+        "road_address_name": "강원특별자치도 정선군 남면 칠현로 83",
+        "x": "128.739819110737",
+        "y": "37.2692619289976"
+      },
+      {
+        "address_name": "강원특별자치도 정선군 남면 문곡리 127-14",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "124106511",
+        "phone": "",
+        "place_name": "별어곡역앞주차장",
+        "place_url": "http://place.map.kakao.com/124106511",
+        "road_address_name": "강원특별자치도 정선군 남면 칠현로 83",
+        "x": "128.740126046232",
+        "y": "37.2692754351368"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "별어곡역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 2
+    }
+  }
+}

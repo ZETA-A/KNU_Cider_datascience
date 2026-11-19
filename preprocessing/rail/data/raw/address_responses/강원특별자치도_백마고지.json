@@ -1,0 +1,60 @@
+{
+  "query": "강원특별자치도 백마고지역",
+  "collected_at": "2026-11-20T03:06:53.418201+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 철원군 철원읍 대마리 50-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "18502294",
+        "phone": "1544-7788",
+        "place_name": "백마고지역",
+        "place_url": "http://place.map.kakao.com/18502294",
+        "road_address_name": "강원특별자치도 철원군 철원읍 평화로 3591",
+        "x": "127.166430987934",
+        "y": "38.2574304452421"
+      },
+      {
+        "address_name": "강원특별자치도 철원군 철원읍 대마리 50-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "885008019",
+        "phone": "",
+        "place_name": "백마고지역 공중화장실",
+        "place_url": "http://place.map.kakao.com/885008019",
+        "road_address_name": "강원특별자치도 철원군 철원읍 평화로 3591",
+        "x": "127.166290505785",
+        "y": "38.2574522657321"
+      },
+      {
+        "address_name": "강원특별자치도 철원군 철원읍 대마리 51-8",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "973487894",
+        "phone": "",
+        "place_name": "백마고지역 주차장",
+        "place_url": "http://place.map.kakao.com/973487894",
+        "road_address_name": "",
+        "x": "127.166575856053",
+        "y": "38.2578284326341"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "백마고지역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 3
+    }
+  }
+}

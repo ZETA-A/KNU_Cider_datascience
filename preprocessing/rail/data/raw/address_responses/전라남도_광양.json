@@ -1,0 +1,172 @@
+{
+  "query": "전라남도 광양역",
+  "collected_at": "2026-11-20T03:07:01.870898+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 광양시 광양읍 도월리 573-6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "11418437",
+        "phone": "1544-7788",
+        "place_name": "광양역",
+        "place_url": "http://place.map.kakao.com/11418437",
+        "road_address_name": "전남광주통합특별시 광양시 광양읍 해광로 800",
+        "x": "127.587713961496",
+        "y": "34.9565547158341"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 광양읍 도월리 569-6",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "24528048",
+        "phone": "",
+        "place_name": "광양역 주차장",
+        "place_url": "http://place.map.kakao.com/24528048",
+        "road_address_name": "전남광주통합특별시 광양시 광양읍 해광로 800",
+        "x": "127.587015563161",
+        "y": "34.956262442694"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 중동 1302-15",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "513097348",
+        "phone": "061-795-9282",
+        "place_name": "간이역 광양중마역점",
+        "place_url": "http://place.map.kakao.com/513097348",
+        "road_address_name": "전남광주통합특별시 광양시 중동로 95",
+        "x": "127.699048726213",
+        "y": "34.9413871398749"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 진상면 섬거리 309-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8084359",
+        "phone": "1544-7788",
+        "place_name": "진상역",
+        "place_url": "http://place.map.kakao.com/8084359",
+        "road_address_name": "전남광주통합특별시 광양시 진상면 옥진로 1112",
+        "x": "127.71943277884498",
+        "y": "35.01538623782329"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 금호동 796-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10819408",
+        "phone": "1544-7788",
+        "place_name": "태금화물역",
+        "place_url": "http://place.map.kakao.com/10819408",
+        "road_address_name": "전남광주통합특별시 광양시 제철로 1706",
+        "x": "127.715341282735",
+        "y": "34.930440716554"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 도이동 777",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "9657022",
+        "phone": "",
+        "place_name": "광양항역 (폐역)",
+        "place_url": "http://place.map.kakao.com/9657022",
+        "road_address_name": "전남광주통합특별시 광양시 항만대로 755",
+        "x": "127.685768274531",
+        "y": "34.9230505271044"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 옥곡면 신금리 1399-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "439395833",
+        "phone": "",
+        "place_name": "옥곡역 (폐역)",
+        "place_url": "http://place.map.kakao.com/439395833",
+        "road_address_name": "전남광주통합특별시 광양시 옥곡면 옥진로 620",
+        "x": "127.694915259556",
+        "y": "34.9897357713284"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 중군동 409-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25665893",
+        "phone": "1544-7788",
+        "place_name": "골약역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25665893",
+        "road_address_name": "전남광주통합특별시 광양시 옥진로 52",
+        "x": "127.65616500235286",
+        "y": "34.95998725358715"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 진상면 섬거리 309-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1629421095",
+        "phone": "",
+        "place_name": "진상역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1629421095",
+        "road_address_name": "전남광주통합특별시 광양시 진상면 옥진로 1112",
+        "x": "127.719793085097",
+        "y": "35.0164945728062"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 황길동 1400",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "17792311",
+        "phone": "",
+        "place_name": "신광양항화물역",
+        "place_url": "http://place.map.kakao.com/17792311",
+        "road_address_name": "전남광주통합특별시 광양시 컨부두로 111-1",
+        "x": "127.6473139728412",
+        "y": "34.89769481824408"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 광양읍 인서리 146-3",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식",
+        "distance": "",
+        "id": "1268986311",
+        "phone": "",
+        "place_name": "수진역",
+        "place_url": "http://place.map.kakao.com/1268986311",
+        "road_address_name": "전남광주통합특별시 광양시 광양읍 인서중앙길 35",
+        "x": "127.585673775923",
+        "y": "34.9700238666872"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 11,
+      "same_name": {
+        "keyword": "광양역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 11
+    }
+  }
+}

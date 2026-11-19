@@ -1,0 +1,74 @@
+{
+  "query": "전라남도 강진역",
+  "collected_at": "2026-11-20T03:07:03.542977+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 강진군 강진읍 목리 265-14",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "102607646",
+        "phone": "1544-7788",
+        "place_name": "강진역",
+        "place_url": "http://place.map.kakao.com/102607646",
+        "road_address_name": "전남광주통합특별시 강진군 강진읍 금릉1길 88",
+        "x": "126.77223579623333",
+        "y": "34.62862520476902"
+      },
+      {
+        "address_name": "전남광주통합특별시 강진군 강진읍 목리 124-10",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "102299177",
+        "phone": "",
+        "place_name": "강진역 주차장",
+        "place_url": "http://place.map.kakao.com/102299177",
+        "road_address_name": "",
+        "x": "126.771120026597",
+        "y": "34.6286844138692"
+      },
+      {
+        "address_name": "전남광주통합특별시 강진군 강진읍 목리 124-15",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "387518288",
+        "phone": "",
+        "place_name": "강진역 공중화장실",
+        "place_url": "http://place.map.kakao.com/387518288",
+        "road_address_name": "전남광주통합특별시 강진군 강진읍 금릉1길 88",
+        "x": "126.772352585222",
+        "y": "34.6285875624758"
+      },
+      {
+        "address_name": "전남광주통합특별시 강진군 군동면 호계리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 지명",
+        "distance": "",
+        "id": "25318556",
+        "phone": "",
+        "place_name": "역경태들",
+        "place_url": "http://place.map.kakao.com/25318556",
+        "road_address_name": "",
+        "x": "126.78603447338",
+        "y": "34.6523038339077"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "강진역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 4
+    }
+  }
+}

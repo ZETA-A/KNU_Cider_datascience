@@ -1,0 +1,74 @@
+{
+  "query": "충청남도 도고온천역",
+  "collected_at": "2026-11-20T03:06:56.821670+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충남 아산시 도고면 시전리 364-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7837436",
+        "phone": "1544-7788",
+        "place_name": "도고온천역",
+        "place_url": "http://place.map.kakao.com/7837436",
+        "road_address_name": "충남 아산시 도고면 온천대로 304",
+        "x": "126.889660739915",
+        "y": "36.7495673979861"
+      },
+      {
+        "address_name": "충남 아산시 도고면 신언리 142-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "22853540",
+        "phone": "",
+        "place_name": "도고온천역 (폐역)",
+        "place_url": "http://place.map.kakao.com/22853540",
+        "road_address_name": "충남 아산시 도고면 아산만로 199-7",
+        "x": "126.86725853765208",
+        "y": "36.761132906213255"
+      },
+      {
+        "address_name": "충남 아산시 도고면 향산리 421-7",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 전문대행 > 직업소개,인력파견",
+        "distance": "",
+        "id": "1468695114",
+        "phone": "010-6461-1682",
+        "place_name": "명장인력 아산도고점",
+        "place_url": "http://place.map.kakao.com/1468695114",
+        "road_address_name": "충남 아산시 도고면 도고산로 716",
+        "x": "126.8870825818",
+        "y": "36.7498479311506"
+      },
+      {
+        "address_name": "충남 아산시 도고면 시전리 344-1",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 국밥 > 가마솥순대국밥",
+        "distance": "",
+        "id": "315888716",
+        "phone": "041-534-6057",
+        "place_name": "가마솥순대국밥 아산도고온천역점",
+        "place_url": "http://place.map.kakao.com/315888716",
+        "road_address_name": "충남 아산시 도고면 온천대로 330",
+        "x": "126.89116451222904",
+        "y": "36.750431154581754"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "도고온천역",
+        "region": [],
+        "selected_region": "충청남도"
+      },
+      "total_count": 6
+    }
+  }
+}

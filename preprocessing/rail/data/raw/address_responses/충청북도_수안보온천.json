@@ -1,0 +1,46 @@
+{
+  "query": "충청북도 수안보온천역",
+  "collected_at": "2026-11-20T03:06:56.111742+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충북 충주시 수안보면 안보리 산 22-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "148579818",
+        "phone": "1544-7788",
+        "place_name": "수안보온천역",
+        "place_url": "http://place.map.kakao.com/148579818",
+        "road_address_name": "",
+        "x": "128.00474878444751",
+        "y": "36.84164116577137"
+      },
+      {
+        "address_name": "충북 충주시 수안보면 안보리 산 22-5",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1332287402",
+        "phone": "",
+        "place_name": "수안보온천역 주차장",
+        "place_url": "http://place.map.kakao.com/1332287402",
+        "road_address_name": "",
+        "x": "128.004362686764",
+        "y": "36.8419498902692"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "수안보온천역",
+        "region": [],
+        "selected_region": "충청북도"
+      },
+      "total_count": 2
+    }
+  }
+}

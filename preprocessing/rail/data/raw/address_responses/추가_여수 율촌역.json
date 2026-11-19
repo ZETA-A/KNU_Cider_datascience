@@ -1,0 +1,74 @@
+{
+  "query": "여수 율촌역",
+  "collected_at": "2026-11-20T03:08:28.888519+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 여수시 율촌면 조화리 888-17",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8050092",
+        "phone": "",
+        "place_name": "율촌역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8050092",
+        "road_address_name": "전남광주통합특별시 여수시 율촌면 호산길 38",
+        "x": "127.576745942988",
+        "y": "34.8755227471259"
+      },
+      {
+        "address_name": "전남광주통합특별시 여수시 율촌면 조화리 58-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "17506044",
+        "phone": "",
+        "place_name": "율촌역 (폐역)",
+        "place_url": "http://place.map.kakao.com/17506044",
+        "road_address_name": "전남광주통합특별시 여수시 율촌면 당머리길 18",
+        "x": "127.579920468221",
+        "y": "34.8833713322237"
+      },
+      {
+        "address_name": "전남광주통합특별시 여수시 율촌면 조화리 888-28",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "26494505",
+        "phone": "",
+        "place_name": "율촌역(간이역) 주차장",
+        "place_url": "http://place.map.kakao.com/26494505",
+        "road_address_name": "",
+        "x": "127.576576983736",
+        "y": "34.8757615143906"
+      },
+      {
+        "address_name": "전남광주통합특별시 여수시 율촌면 신풍리 921-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8414270",
+        "phone": "",
+        "place_name": "신풍역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8414270",
+        "road_address_name": "전남광주통합특별시 여수시 율촌면 여순로 458-1",
+        "x": "127.610447449947",
+        "y": "34.8448228452861"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "율촌역",
+        "region": [],
+        "selected_region": "전남광주 여수시"
+      },
+      "total_count": 4
+    }
+  }
+}

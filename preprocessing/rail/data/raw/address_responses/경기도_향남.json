@@ -1,0 +1,144 @@
+{
+  "query": "경기도 향남역",
+  "collected_at": "2026-11-20T03:06:48.220522+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 화성시 만세구 향남읍 평리 204-7",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "175162538",
+        "phone": "1544-7788",
+        "place_name": "향남역",
+        "place_url": "http://place.map.kakao.com/175162538",
+        "road_address_name": "경기 화성시 만세구 향남읍 행정남로 66",
+        "x": "126.91263265278076",
+        "y": "37.1227060717027"
+      },
+      {
+        "address_name": "경기 화성시 만세구 향남읍 상신리 1349",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "1071930470",
+        "phone": "",
+        "place_name": "향남역한양수자인디에스티지아파트",
+        "place_url": "http://place.map.kakao.com/1071930470",
+        "road_address_name": "경기 화성시 만세구 향남읍 향남로39번길 19",
+        "x": "126.90312332085756",
+        "y": "37.102212971659824"
+      },
+      {
+        "address_name": "경기 화성시 만세구 향남읍 행정리 455-1",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "1214996213",
+        "phone": "031-8059-5215",
+        "place_name": "향남역부동산",
+        "place_url": "http://place.map.kakao.com/1214996213",
+        "road_address_name": "경기 화성시 만세구 향남읍 행정서로1길 32",
+        "x": "126.914733904792",
+        "y": "37.1273706030291"
+      },
+      {
+        "address_name": "경기 화성시 만세구 향남읍 하길리 404-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "1738699699",
+        "phone": "",
+        "place_name": "향남역그로브스위첸아파트 (2029년06월예정)",
+        "place_url": "http://place.map.kakao.com/1738699699",
+        "road_address_name": "",
+        "x": "126.91345250513766",
+        "y": "37.11026027075769"
+      },
+      {
+        "address_name": "경기 화성시 만세구 향남읍 하길리 404-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 모델하우스",
+        "distance": "",
+        "id": "1943036135",
+        "phone": "",
+        "place_name": "향남역그로브스위첸 견본주택",
+        "place_url": "http://place.map.kakao.com/1943036135",
+        "road_address_name": "",
+        "x": "126.91498838668",
+        "y": "37.1111282066771"
+      },
+      {
+        "address_name": "경기 화성시 만세구 향남읍 상신리 1349",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 입출구",
+        "distance": "",
+        "id": "2079570687",
+        "phone": "",
+        "place_name": "향남역한양수자인디에스티지 후문",
+        "place_url": "http://place.map.kakao.com/2079570687",
+        "road_address_name": "경기 화성시 만세구 향남읍 향남로39번길 19",
+        "x": "126.902650629492",
+        "y": "37.1014980387679"
+      },
+      {
+        "address_name": "경기 화성시 만세구 향남읍 하길리 1457-3",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "1415585786",
+        "phone": "031-354-2323",
+        "place_name": "향남역로또공인중개사사무소",
+        "place_url": "http://place.map.kakao.com/1415585786",
+        "road_address_name": "경기 화성시 만세구 향남읍 한절이길 11",
+        "x": "126.915553274667",
+        "y": "37.1171224930903"
+      },
+      {
+        "address_name": "경기 화성시 만세구 향남읍 행정리 462-5",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기 > 닭요리",
+        "distance": "",
+        "id": "1557455474",
+        "phone": "031-353-3658",
+        "place_name": "춘천역닭갈비막국수",
+        "place_url": "http://place.map.kakao.com/1557455474",
+        "road_address_name": "경기 화성시 만세구 향남읍 행정중앙1로 14",
+        "x": "126.91635617012538",
+        "y": "37.1257408349365"
+      },
+      {
+        "address_name": "경기 화성시 만세구 향남읍 상신리 1350",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "1969113172",
+        "phone": "",
+        "place_name": "항남역수자인부동산",
+        "place_url": "http://place.map.kakao.com/1969113172",
+        "road_address_name": "경기 화성시 만세구 향남읍 향남로39번길 19-17",
+        "x": "126.905210402824",
+        "y": "37.1019803810763"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 9,
+      "same_name": {
+        "keyword": "향남역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 27
+    }
+  }
+}

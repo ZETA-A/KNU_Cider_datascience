@@ -1,0 +1,172 @@
+{
+  "query": "강원특별자치도 둔내역",
+  "collected_at": "2026-11-20T03:06:52.518379+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 횡성군 둔내면 자포곡리 산 165-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "1654613179",
+        "phone": "1544-7788",
+        "place_name": "둔내역",
+        "place_url": "http://place.map.kakao.com/1654613179",
+        "road_address_name": "강원특별자치도 횡성군 둔내면 고원로 116",
+        "x": "128.2212155341101",
+        "y": "37.51031792074762"
+      },
+      {
+        "address_name": "강원특별자치도 횡성군 둔내면 자포곡리 421",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기",
+        "distance": "",
+        "id": "27390288",
+        "phone": "033-343-7766",
+        "place_name": "둔내역한우",
+        "place_url": "http://place.map.kakao.com/27390288",
+        "road_address_name": "강원특별자치도 횡성군 둔내면 고원로 117",
+        "x": "128.219473246893",
+        "y": "37.510699907818"
+      },
+      {
+        "address_name": "강원특별자치도 횡성군 둔내면 자포곡리 산 165-2",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "41431583",
+        "phone": "02-6952-8100",
+        "place_name": "둔내역 주차장",
+        "place_url": "http://place.map.kakao.com/41431583",
+        "road_address_name": "",
+        "x": "128.222269405492",
+        "y": "37.5104439633455"
+      },
+      {
+        "address_name": "강원특별자치도 횡성군 둔내면 자포곡리 353",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기 > 갈비",
+        "distance": "",
+        "id": "619771744",
+        "phone": "",
+        "place_name": "둔내역갈비로가",
+        "place_url": "http://place.map.kakao.com/619771744",
+        "road_address_name": "강원특별자치도 횡성군 둔내면 고원로 147",
+        "x": "128.222647893858",
+        "y": "37.5113211756933"
+      },
+      {
+        "address_name": "강원특별자치도 횡성군 둔내면 자포곡리 421",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기",
+        "distance": "",
+        "id": "598950102",
+        "phone": "033-345-6677",
+        "place_name": "둔내역한우 신관",
+        "place_url": "http://place.map.kakao.com/598950102",
+        "road_address_name": "강원특별자치도 횡성군 둔내면 고원로 117",
+        "x": "128.219713797613",
+        "y": "37.5107478770352"
+      },
+      {
+        "address_name": "강원특별자치도 횡성군 둔내면 자포곡리 633",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 교통시설",
+        "distance": "",
+        "id": "652218065",
+        "phone": "",
+        "place_name": "둔내역 택시승강장",
+        "place_url": "http://place.map.kakao.com/652218065",
+        "road_address_name": "",
+        "x": "128.220855648017",
+        "y": "37.5103036224678"
+      },
+      {
+        "address_name": "강원특별자치도 횡성군 둔내면 자포곡리 418-6",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "1077979102",
+        "phone": "033-343-9600",
+        "place_name": "둔내역공인중개사사무소",
+        "place_url": "http://place.map.kakao.com/1077979102",
+        "road_address_name": "강원특별자치도 횡성군 둔내면 고원로 95",
+        "x": "128.216849297815",
+        "y": "37.5101395518615"
+      },
+      {
+        "address_name": "강원특별자치도 횡성군 둔내면 자포곡리 433-1",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > 씨스페이스24",
+        "distance": "",
+        "id": "1052515965",
+        "phone": "02-590-8000",
+        "place_name": "씨스페이스24 둔내역점",
+        "place_url": "http://place.map.kakao.com/1052515965",
+        "road_address_name": "강원특별자치도 횡성군 둔내면 고원로 116",
+        "x": "128.221358308223",
+        "y": "37.5102650901259"
+      },
+      {
+        "address_name": "강원특별자치도 횡성군 둔내면 자포곡리 445",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점",
+        "distance": "",
+        "id": "519609599",
+        "phone": "",
+        "place_name": "횡성시니어클럽 10호점 씨스페이스 둔내역점",
+        "place_url": "http://place.map.kakao.com/519609599",
+        "road_address_name": "강원특별자치도 횡성군 둔내면 고원로 112",
+        "x": "128.219017130154",
+        "y": "37.5101235029711"
+      },
+      {
+        "address_name": "강원특별자치도 횡성군 둔내면 자포곡리 613",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "775916902",
+        "phone": "",
+        "place_name": "코레일 둔내역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/775916902",
+        "road_address_name": "",
+        "x": "128.22258087458357",
+        "y": "37.510540745045375"
+      },
+      {
+        "address_name": "강원특별자치도 횡성군 둔내면 자포곡리 421",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "701081440",
+        "phone": "1600-4047",
+        "place_name": "횡성군 둔내역한우 전기차충전소",
+        "place_url": "http://place.map.kakao.com/701081440",
+        "road_address_name": "강원특별자치도 횡성군 둔내면 고원로 117",
+        "x": "128.2193739878561",
+        "y": "37.510646875600884"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 11,
+      "same_name": {
+        "keyword": "둔내역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 13
+    }
+  }
+}

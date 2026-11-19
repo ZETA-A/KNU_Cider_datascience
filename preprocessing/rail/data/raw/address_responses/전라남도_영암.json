@@ -1,0 +1,88 @@
+{
+  "query": "전라남도 영암역",
+  "collected_at": "2026-11-20T03:07:03.340214+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 영암군 학산면 은곡리 235-15",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "1167126268",
+        "phone": "1588-7788",
+        "place_name": "영암역",
+        "place_url": "http://place.map.kakao.com/1167126268",
+        "road_address_name": "",
+        "x": "126.53115073191688",
+        "y": "34.75875060197829"
+      },
+      {
+        "address_name": "전남광주통합특별시 영암군 학산면 은곡리 228-3",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1334076291",
+        "phone": "",
+        "place_name": "영암역 주차장",
+        "place_url": "http://place.map.kakao.com/1334076291",
+        "road_address_name": "",
+        "x": "126.531178113667",
+        "y": "34.7593167920134"
+      },
+      {
+        "address_name": "전남광주통합특별시 영암군 학산면 은곡리 235-15",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1816658082",
+        "phone": "",
+        "place_name": "영암역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1816658082",
+        "road_address_name": "",
+        "x": "126.531170758371",
+        "y": "34.7586857776617"
+      },
+      {
+        "address_name": "전남광주통합특별시 영암군 삼호읍 난전리 1685-27",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "12765432",
+        "phone": "",
+        "place_name": "대불역 (폐역)",
+        "place_url": "http://place.map.kakao.com/12765432",
+        "road_address_name": "전남광주통합특별시 영암군 삼호읍 대불로 667",
+        "x": "126.41888437326",
+        "y": "34.7732947571043"
+      },
+      {
+        "address_name": "전남광주통합특별시 영암군 영암읍 역리 347-23",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 친목 > 노인정,노인회",
+        "distance": "",
+        "id": "623254865",
+        "phone": "",
+        "place_name": "역몰경로당",
+        "place_url": "http://place.map.kakao.com/623254865",
+        "road_address_name": "전남광주통합특별시 영암군 영암읍 역촌길 52",
+        "x": "126.698058795759",
+        "y": "34.8054058860973"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "영암역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 5
+    }
+  }
+}

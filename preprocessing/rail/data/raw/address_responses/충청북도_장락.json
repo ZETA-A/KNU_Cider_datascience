@@ -1,0 +1,116 @@
+{
+  "query": "충청북도 장락역",
+  "collected_at": "2026-11-20T03:06:55.716601+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충북 제천시 영천동 1381-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "8065014",
+        "phone": "1544-7788",
+        "place_name": "제천역",
+        "place_url": "http://place.map.kakao.com/8065014",
+        "road_address_name": "충북 제천시 의림대로 1",
+        "x": "128.20550124214293",
+        "y": "37.12786542706382"
+      },
+      {
+        "address_name": "충북 제천시 고명동 537-4",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "18417328",
+        "phone": "",
+        "place_name": "고명화물역",
+        "place_url": "http://place.map.kakao.com/18417328",
+        "road_address_name": "충북 제천시 단양로10길 20-34",
+        "x": "128.241572060271",
+        "y": "37.1134265843011"
+      },
+      {
+        "address_name": "충북 제천시 천남동 471-36",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "13311520",
+        "phone": "1544-7788",
+        "place_name": "제천조차장역",
+        "place_url": "http://place.map.kakao.com/13311520",
+        "road_address_name": "충북 제천시 북부로13길 142",
+        "x": "128.17571491475633",
+        "y": "37.127762765600835"
+      },
+      {
+        "address_name": "충북 제천시 봉양읍 장평리 760-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7900855",
+        "phone": "1544-7788",
+        "place_name": "봉양역",
+        "place_url": "http://place.map.kakao.com/7900855",
+        "road_address_name": "충북 제천시 봉양읍 주포로8길 58",
+        "x": "128.12978836196183",
+        "y": "37.13035471996535"
+      },
+      {
+        "address_name": "충북 제천시 송학면 시곡리 127-6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "8532877",
+        "phone": "",
+        "place_name": "입석리역 (폐역)",
+        "place_url": "http://place.map.kakao.com/8532877",
+        "road_address_name": "충북 제천시 송학면 선돌로 144",
+        "x": "128.298349429501",
+        "y": "37.1986435780607"
+      },
+      {
+        "address_name": "충북 단양군 매포읍 삼곡리 6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "18416667",
+        "phone": "",
+        "place_name": "삼곡화물역",
+        "place_url": "http://place.map.kakao.com/18416667",
+        "road_address_name": "",
+        "x": "128.27488642926326",
+        "y": "37.0747297543213"
+      },
+      {
+        "address_name": "강원특별자치도 영월군 한반도면 쌍용리 501",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "10606998",
+        "phone": "1544-7788",
+        "place_name": "쌍룡역",
+        "place_url": "http://place.map.kakao.com/10606998",
+        "road_address_name": "강원특별자치도 영월군 한반도면 용정원길 9",
+        "x": "128.328496846284",
+        "y": "37.1746457347663"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 7,
+      "same_name": {
+        "keyword": "역",
+        "region": [],
+        "selected_region": "충북 제천시 장락동"
+      },
+      "total_count": 7
+    }
+  }
+}

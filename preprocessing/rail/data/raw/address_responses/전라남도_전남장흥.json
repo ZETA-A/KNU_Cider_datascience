@@ -1,0 +1,130 @@
+{
+  "query": "전라남도 전남장흥역",
+  "collected_at": "2026-11-20T03:07:03.640510+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 장흥군 장흥읍 평화리 153-30",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "131884877",
+        "phone": "1544-7788",
+        "place_name": "전남장흥역",
+        "place_url": "http://place.map.kakao.com/131884877",
+        "road_address_name": "전남광주통합특별시 장흥군 장흥읍 평화우산길 74",
+        "x": "126.91073498709333",
+        "y": "34.66919399393262"
+      },
+      {
+        "address_name": "전남광주통합특별시 장흥군 장흥읍 평화리 153-30",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1744499010",
+        "phone": "",
+        "place_name": "전남장흥역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1744499010",
+        "road_address_name": "전남광주통합특별시 장흥군 장흥읍 평화우산길 74",
+        "x": "126.910827753111",
+        "y": "34.6691697231517"
+      },
+      {
+        "address_name": "전남광주통합특별시 장흥군 장흥읍 평화리 153-30",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "102237804",
+        "phone": "",
+        "place_name": "장흥역 주차장",
+        "place_url": "http://place.map.kakao.com/102237804",
+        "road_address_name": "전남광주통합특별시 장흥군 장흥읍 평화우산길 74",
+        "x": "126.910445737385",
+        "y": "34.6693046579581"
+      },
+      {
+        "address_name": "전남광주통합특별시 장흥군 장동면 배산리 600",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "1610754120",
+        "phone": "1588-7788",
+        "place_name": "장동역",
+        "place_url": "http://place.map.kakao.com/1610754120",
+        "road_address_name": "전남광주통합특별시 장흥군 장동면 곰치로 23",
+        "x": "126.995067776932",
+        "y": "34.7534450338929"
+      },
+      {
+        "address_name": "전남광주통합특별시 장흥군 장동면 배산리 600",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1129639592",
+        "phone": "",
+        "place_name": "장동역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1129639592",
+        "road_address_name": "전남광주통합특별시 장흥군 장동면 곰치로 23",
+        "x": "126.995008803477",
+        "y": "34.7533864391839"
+      },
+      {
+        "address_name": "전남광주통합특별시 장흥군 용산면 계산리 산 3-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 장례 > 묘지",
+        "distance": "",
+        "id": "2042247447",
+        "phone": "",
+        "place_name": "정광노묘역",
+        "place_url": "http://place.map.kakao.com/2042247447",
+        "road_address_name": "",
+        "x": "126.956220834113",
+        "y": "34.6471508048116"
+      },
+      {
+        "address_name": "전남광주통합특별시 장흥군 부산면 부춘리",
+        "category_group_code": "AT4",
+        "category_group_name": "관광명소",
+        "category_name": "여행 > 관광,명소 > 계곡",
+        "distance": "",
+        "id": "25318791",
+        "phone": "",
+        "place_name": "역태골",
+        "place_url": "http://place.map.kakao.com/25318791",
+        "road_address_name": "",
+        "x": "126.924350802409",
+        "y": "34.716635484548"
+      },
+      {
+        "address_name": "전남광주통합특별시 장흥군 부산면 호계리",
+        "category_group_code": "AT4",
+        "category_group_name": "관광명소",
+        "category_name": "여행 > 관광,명소 > 계곡",
+        "distance": "",
+        "id": "25318792",
+        "phone": "",
+        "place_name": "역태골",
+        "place_url": "http://place.map.kakao.com/25318792",
+        "road_address_name": "",
+        "x": "126.929336159423",
+        "y": "34.7234676722709"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 8,
+      "same_name": {
+        "keyword": "전남장흥역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 8
+    }
+  }
+}

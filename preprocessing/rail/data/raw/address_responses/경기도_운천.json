@@ -1,0 +1,60 @@
+{
+  "query": "경기도 운천역",
+  "collected_at": "2026-11-20T03:06:48.523746+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 파주시 문산읍 운천리 83-64",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경의중앙선",
+        "distance": "",
+        "id": "472763206",
+        "phone": "",
+        "place_name": "운천역 경의중앙선",
+        "place_url": "http://place.map.kakao.com/472763206",
+        "road_address_name": "경기 파주시 문산읍 통일로2033번길 3",
+        "x": "126.769908998666",
+        "y": "37.8798512036962"
+      },
+      {
+        "address_name": "경기 파주시 문산읍 운천리 83-64",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "17379973",
+        "phone": "",
+        "place_name": "운천역 (폐역)",
+        "place_url": "http://place.map.kakao.com/17379973",
+        "road_address_name": "",
+        "x": "126.77006198697153",
+        "y": "37.880000158709265"
+      },
+      {
+        "address_name": "경기 파주시 문산읍 운천리 56-95",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "805995148",
+        "phone": "010-2658-3896",
+        "place_name": "운천역공인중개사사무소",
+        "place_url": "http://place.map.kakao.com/805995148",
+        "road_address_name": "경기 파주시 문산읍 통일로2018번길 7-3",
+        "x": "126.771232113034",
+        "y": "37.8802114577782"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "운천역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 4
+    }
+  }
+}

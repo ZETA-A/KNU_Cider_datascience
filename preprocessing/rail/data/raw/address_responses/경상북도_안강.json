@@ -1,0 +1,130 @@
+{
+  "query": "경상북도 안강역",
+  "collected_at": "2026-11-20T03:07:08.986034+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 경주시 안강읍 갑산리 900-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8433453",
+        "phone": "1544-7788",
+        "place_name": "안강역",
+        "place_url": "http://place.map.kakao.com/8433453",
+        "road_address_name": "",
+        "x": "129.23310830355092",
+        "y": "35.97073189645022"
+      },
+      {
+        "address_name": "경북 경주시 안강읍 안강리 433-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1174302072",
+        "phone": "",
+        "place_name": "안강역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1174302072",
+        "road_address_name": "경북 경주시 안강읍 비화원로 15-1",
+        "x": "129.230918876663",
+        "y": "35.9891850556938"
+      },
+      {
+        "address_name": "경북 경주시 안강읍 갑산리 900-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1008181041",
+        "phone": "",
+        "place_name": "안강역 주차장",
+        "place_url": "http://place.map.kakao.com/1008181041",
+        "road_address_name": "경북 경주시 안강읍 안현로 1264",
+        "x": "129.232600718335",
+        "y": "35.9706557487027"
+      },
+      {
+        "address_name": "경북 경주시 안강읍 산대리 2394-2",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "15852801",
+        "phone": "",
+        "place_name": "간이역 안강우방역점",
+        "place_url": "http://place.map.kakao.com/15852801",
+        "road_address_name": "경북 경주시 안강읍 구부랑4길 14-9",
+        "x": "129.1954437182288",
+        "y": "36.002760545201454"
+      },
+      {
+        "address_name": "경북 경주시 안강읍 사방리 576-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25622880",
+        "phone": "",
+        "place_name": "사방역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25622880",
+        "road_address_name": "경북 경주시 안강읍 안현로 886-3",
+        "x": "129.232378079073",
+        "y": "35.9377111565524"
+      },
+      {
+        "address_name": "경북 경주시 안강읍 청령리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "10844101",
+        "phone": "",
+        "place_name": "청령역 (폐역)",
+        "place_url": "http://place.map.kakao.com/10844101",
+        "road_address_name": "",
+        "x": "129.232814126635",
+        "y": "35.91382574709"
+      },
+      {
+        "address_name": "경북 경주시 안강읍 산대리 1346-3",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 술집 > 호프,요리주점 > 간이역",
+        "distance": "",
+        "id": "16428667",
+        "phone": "054-763-6510",
+        "place_name": "간이역 한동역점",
+        "place_url": "http://place.map.kakao.com/16428667",
+        "road_address_name": "경북 경주시 안강읍 피일길 86-19",
+        "x": "129.18408136205045",
+        "y": "36.00076324503536"
+      },
+      {
+        "address_name": "경북 경주시 안강읍 갑산리 900-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "1226141721",
+        "phone": "",
+        "place_name": "코레일 안강역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/1226141721",
+        "road_address_name": "경북 경주시 안강읍 안현로 1264",
+        "x": "129.232520868806",
+        "y": "35.97085095527905"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 8,
+      "same_name": {
+        "keyword": "안강역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 8
+    }
+  }
+}

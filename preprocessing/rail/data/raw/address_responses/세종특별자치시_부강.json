@@ -1,0 +1,88 @@
+{
+  "query": "세종특별자치시 부강역",
+  "collected_at": "2026-11-20T03:06:39.217053+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "세종특별자치시 부강면 부강리 401",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7898438",
+        "phone": "1544-7788",
+        "place_name": "부강역",
+        "place_url": "http://place.map.kakao.com/7898438",
+        "road_address_name": "세종특별자치시 부강면 청연로 90",
+        "x": "127.365423242438",
+        "y": "36.5321406673671"
+      },
+      {
+        "address_name": "세종특별자치시 연동면 응암리 589-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "25118894",
+        "phone": "",
+        "place_name": "부강화물역",
+        "place_url": "http://place.map.kakao.com/25118894",
+        "road_address_name": "",
+        "x": "127.349046650232",
+        "y": "36.543573016882"
+      },
+      {
+        "address_name": "세종특별자치시 금남면 부용리 613-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 도로명",
+        "distance": "",
+        "id": "184453307",
+        "phone": "",
+        "place_name": "행복도시~부강역도로",
+        "place_url": "http://place.map.kakao.com/184453307",
+        "road_address_name": "",
+        "x": "127.34905402590901",
+        "y": "36.497989212535934"
+      },
+      {
+        "address_name": "세종특별자치시 부강면 노호리 414-8",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "17150628",
+        "phone": "1544-7788",
+        "place_name": "매포역 (폐역)",
+        "place_url": "http://place.map.kakao.com/17150628",
+        "road_address_name": "세종특별자치시 부강면 시목부강로 332-3",
+        "x": "127.391220544465",
+        "y": "36.4990226861771"
+      },
+      {
+        "address_name": "세종특별자치시 부강면 부강리 401-48",
+        "category_group_code": "BK9",
+        "category_group_name": "은행",
+        "category_name": "금융,보험 > 금융서비스 > 은행 > ATM",
+        "distance": "",
+        "id": "472890561",
+        "phone": "",
+        "place_name": "롯데ATM 세븐일레븐 부강역",
+        "place_url": "http://place.map.kakao.com/472890561",
+        "road_address_name": "세종특별자치시 부강면 청연로 83",
+        "x": "127.36583589228577",
+        "y": "36.53155906296441"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "부강역",
+        "region": [],
+        "selected_region": "세종특별자치시"
+      },
+      "total_count": 5
+    }
+  }
+}

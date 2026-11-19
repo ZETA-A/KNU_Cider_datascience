@@ -1,0 +1,130 @@
+{
+  "query": "충청남도 장항역",
+  "collected_at": "2026-11-20T03:06:58.387158+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충남 서천군 마서면 덕암리 415",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "17124847",
+        "phone": "1544-7788",
+        "place_name": "장항역",
+        "place_url": "http://place.map.kakao.com/17124847",
+        "road_address_name": "충남 서천군 마서면 장항역길 55",
+        "x": "126.714943880597",
+        "y": "36.0398718136441"
+      },
+      {
+        "address_name": "충남 서천군 마서면 덕암리 370-11",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "26494538",
+        "phone": "",
+        "place_name": "장항역 주차장",
+        "place_url": "http://place.map.kakao.com/26494538",
+        "road_address_name": "",
+        "x": "126.714516452015",
+        "y": "36.0402384962398"
+      },
+      {
+        "address_name": "충남 서천군 장항읍 창선2리 632-26",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "문화,예술 > 문화시설",
+        "distance": "",
+        "id": "1158705966",
+        "phone": "",
+        "place_name": "장항도시탐험역",
+        "place_url": "http://place.map.kakao.com/1158705966",
+        "road_address_name": "충남 서천군 장항읍 장항로161번길 27",
+        "x": "126.695315378162",
+        "y": "36.0124812511732"
+      },
+      {
+        "address_name": "충남 서천군 마서면 덕암리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 도로시설 > 교차로",
+        "distance": "",
+        "id": "8060073",
+        "phone": "",
+        "place_name": "장항역사거리",
+        "place_url": "http://place.map.kakao.com/8060073",
+        "road_address_name": "",
+        "x": "126.708867917465",
+        "y": "36.0385378226793"
+      },
+      {
+        "address_name": "충남 서천군 마서면 덕암리 386",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 관리,운영 > 매표소",
+        "distance": "",
+        "id": "11161121",
+        "phone": "041-956-7788",
+        "place_name": "장항역 매표소",
+        "place_url": "http://place.map.kakao.com/11161121",
+        "road_address_name": "충남 서천군 마서면 장항역길 55",
+        "x": "126.71493083778",
+        "y": "36.0397960797931"
+      },
+      {
+        "address_name": "충남 서천군 장항읍 창선2리 632-26",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "이슈 > 이벤트 > 페스티벌",
+        "distance": "",
+        "id": "818869605",
+        "phone": "041-957-9041",
+        "place_name": "장항 1931 밤의 기행",
+        "place_url": "http://place.map.kakao.com/818869605",
+        "road_address_name": "충남 서천군 장항읍 장항로161번길 27",
+        "x": "126.695336983546",
+        "y": "36.0129202040139"
+      },
+      {
+        "address_name": "충남 서천군 마서면 덕암리 370-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 전문대행 > 렌터카 > 롯데렌터카 G car",
+        "distance": "",
+        "id": "1766179961",
+        "phone": "063-452-8000",
+        "place_name": "롯데렌터카 픽업존 장항역지점",
+        "place_url": "http://place.map.kakao.com/1766179961",
+        "road_address_name": "",
+        "x": "126.714524258561",
+        "y": "36.0402277001062"
+      },
+      {
+        "address_name": "충남 서천군 마서면 덕암리 383",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 운송",
+        "distance": "",
+        "id": "1240360490",
+        "phone": "1544-7788",
+        "place_name": "한국철도공사 장항역",
+        "place_url": "http://place.map.kakao.com/1240360490",
+        "road_address_name": "충남 서천군 마서면 장항역길 55",
+        "x": "126.71495292660417",
+        "y": "36.039824971484684"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 8,
+      "same_name": {
+        "keyword": "장항역",
+        "region": [],
+        "selected_region": "충청남도"
+      },
+      "total_count": 8
+    }
+  }
+}

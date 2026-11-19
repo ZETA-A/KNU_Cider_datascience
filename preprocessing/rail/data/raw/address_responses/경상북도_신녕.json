@@ -1,0 +1,32 @@
+{
+  "query": "경상북도 신녕역",
+  "collected_at": "2026-11-20T03:07:06.464008+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 영천시 신녕면 완전리 607",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "7972819",
+        "phone": "",
+        "place_name": "신녕역 (폐역)",
+        "place_url": "http://place.map.kakao.com/7972819",
+        "road_address_name": "경북 영천시 신녕면 장수로 1587",
+        "x": "128.791097307436",
+        "y": "36.0339795969011"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "신녕역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 1
+    }
+  }
+}

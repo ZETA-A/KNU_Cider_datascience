@@ -1,0 +1,158 @@
+{
+  "query": "전라남도 무안역",
+  "collected_at": "2026-11-20T03:07:02.860142+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 무안군 몽탄면 사창리 653",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7875613",
+        "phone": "1544-7788",
+        "place_name": "무안역",
+        "place_url": "http://place.map.kakao.com/7875613",
+        "road_address_name": "전남광주통합특별시 무안군 몽탄면 우명길 16-32",
+        "x": "126.51694260127762",
+        "y": "34.962715450660085"
+      },
+      {
+        "address_name": "전남광주통합특별시 무안군 몽탄면 사창리 686-8",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1314087752",
+        "phone": "",
+        "place_name": "무안역 주차장",
+        "place_url": "http://place.map.kakao.com/1314087752",
+        "road_address_name": "",
+        "x": "126.516849100873",
+        "y": "34.9629755769499"
+      },
+      {
+        "address_name": "전남광주통합특별시 무안군 몽탄면 사창리 653",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1806331534",
+        "phone": "",
+        "place_name": "무안역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1806331534",
+        "road_address_name": "전남광주통합특별시 무안군 몽탄면 우명길 16-32",
+        "x": "126.516894589825",
+        "y": "34.962687316975"
+      },
+      {
+        "address_name": "전남광주통합특별시 무안군 삼향읍 맥포리 222-29",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8047219",
+        "phone": "1544-7788",
+        "place_name": "일로역",
+        "place_url": "http://place.map.kakao.com/8047219",
+        "road_address_name": "전남광주통합특별시 무안군 삼향읍 국사로 5-11",
+        "x": "126.47772284235393",
+        "y": "34.84844235739621"
+      },
+      {
+        "address_name": "전남광주통합특별시 무안군 몽탄면 사천리 969",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "11298805",
+        "phone": "1544-7788",
+        "place_name": "몽탄역",
+        "place_url": "http://place.map.kakao.com/11298805",
+        "road_address_name": "전남광주통합특별시 무안군 몽탄면 몽탄로 869",
+        "x": "126.503226529158",
+        "y": "34.92986342122931"
+      },
+      {
+        "address_name": "전남광주통합특별시 무안군 삼향읍 맥포리 222-29",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "26494510",
+        "phone": "",
+        "place_name": "일로역 주차장",
+        "place_url": "http://place.map.kakao.com/26494510",
+        "road_address_name": "전남광주통합특별시 무안군 삼향읍 국사로 5-11",
+        "x": "126.478061901631",
+        "y": "34.8482527176206"
+      },
+      {
+        "address_name": "전남광주통합특별시 무안군 망운면 송현리 21",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "1697848065",
+        "phone": "061-453-4988",
+        "place_name": "공항역공인중개사사무소",
+        "place_url": "http://place.map.kakao.com/1697848065",
+        "road_address_name": "전남광주통합특별시 무안군 망운면 운해로 1205",
+        "x": "126.371270417263",
+        "y": "35.0069737255354"
+      },
+      {
+        "address_name": "전남광주통합특별시 무안군 일로읍 월암리 186-251",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식",
+        "distance": "",
+        "id": "209766911",
+        "phone": "061-285-3939",
+        "place_name": "고향역",
+        "place_url": "http://place.map.kakao.com/209766911",
+        "road_address_name": "전남광주통합특별시 무안군 일로읍 공원길 42",
+        "x": "126.49280639710587",
+        "y": "34.848435883353055"
+      },
+      {
+        "address_name": "전남광주통합특별시 목포시 무안동 11-21",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "의료,건강 > 건강식품판매",
+        "distance": "",
+        "id": "1657634701",
+        "phone": "061-244-5787",
+        "place_name": "풀무원로하스 목포역점",
+        "place_url": "http://place.map.kakao.com/1657634701",
+        "road_address_name": "전남광주통합특별시 목포시 영산로59번길 7-2",
+        "x": "126.38415662654074",
+        "y": "34.7887488666677"
+      },
+      {
+        "address_name": "전남광주통합특별시 무안군 청계면 도림리 316-1",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 분식 > 얌샘김밥",
+        "distance": "",
+        "id": "286803005",
+        "phone": "061-454-3345",
+        "place_name": "얌샘김밥 목포대점",
+        "place_url": "http://place.map.kakao.com/286803005",
+        "road_address_name": "전남광주통합특별시 무안군 청계면 승달산길 27",
+        "x": "126.4327621373578",
+        "y": "34.90973714354339"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 10,
+      "same_name": {
+        "keyword": "무안역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 10
+    }
+  }
+}

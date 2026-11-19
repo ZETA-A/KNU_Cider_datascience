@@ -1,0 +1,32 @@
+{
+  "query": "광주광역시 극락강역",
+  "collected_at": "2026-11-20T03:06:41.706230+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 광산구 신가동 212-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "11317390",
+        "phone": "1544-7788",
+        "place_name": "극락강역",
+        "place_url": "http://place.map.kakao.com/11317390",
+        "road_address_name": "전남광주통합특별시 광산구 목련로 310-23",
+        "x": "126.83029486172833",
+        "y": "35.17618120481935"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "극락강역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 1
+    }
+  }
+}

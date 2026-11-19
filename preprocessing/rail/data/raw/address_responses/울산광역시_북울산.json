@@ -1,0 +1,102 @@
+{
+  "query": "울산광역시 북울산역",
+  "collected_at": "2026-11-20T03:06:42.908340+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "울산 북구 창평동 산 46-10",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "279046719",
+        "phone": "1544-7788",
+        "place_name": "북울산역",
+        "place_url": "http://place.map.kakao.com/279046719",
+        "road_address_name": "울산 북구 오토밸리로 620",
+        "x": "129.37180096339375",
+        "y": "35.614749095310785"
+      },
+      {
+        "address_name": "울산 북구 창평동 산 65-5",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "623050501",
+        "phone": "02-6952-8100",
+        "place_name": "북울산역 주차장",
+        "place_url": "http://place.map.kakao.com/623050501",
+        "road_address_name": "",
+        "x": "129.371806163377",
+        "y": "35.6139912172339"
+      },
+      {
+        "address_name": "울산 북구 창평동 산 46-10",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 지하철,전철",
+        "distance": "",
+        "id": "373120671",
+        "phone": "",
+        "place_name": "북울산역 (2026년12월예정)",
+        "place_url": "http://place.map.kakao.com/373120671",
+        "road_address_name": "",
+        "x": "129.372453490941",
+        "y": "35.614762371751"
+      },
+      {
+        "address_name": "울산 북구 창평동 산 46-10",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "1167225137",
+        "phone": "",
+        "place_name": "북울산(박상진생가)역",
+        "place_url": "http://place.map.kakao.com/1167225137",
+        "road_address_name": "울산 북구 오토밸리로 620",
+        "x": "129.371806051811",
+        "y": "35.6147345784321"
+      },
+      {
+        "address_name": "울산 북구 창평동 산 46-10",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1256378581",
+        "phone": "",
+        "place_name": "북울산역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1256378581",
+        "road_address_name": "울산 북구 오토밸리로 620",
+        "x": "129.371826910861",
+        "y": "35.6146936207437"
+      },
+      {
+        "address_name": "울산 북구 창평동 산 65-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "587768771",
+        "phone": "",
+        "place_name": "코레일 북울산역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/587768771",
+        "road_address_name": "",
+        "x": "129.37177029488305",
+        "y": "35.61371079879785"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 6,
+      "same_name": {
+        "keyword": "북울산역",
+        "region": [],
+        "selected_region": "울산광역시"
+      },
+      "total_count": 6
+    }
+  }
+}

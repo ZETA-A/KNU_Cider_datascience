@@ -1,0 +1,46 @@
+{
+  "query": "경상북도 봉성역",
+  "collected_at": "2026-11-20T03:07:07.755444+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 봉화군 봉성면 봉성리 39-8",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "7900342",
+        "phone": "",
+        "place_name": "봉성역 (폐역)",
+        "place_url": "http://place.map.kakao.com/7900342",
+        "road_address_name": "경북 봉화군 봉성면 옥마로 173",
+        "x": "128.830488281863",
+        "y": "36.8944424769475"
+      },
+      {
+        "address_name": "경북 봉화군 봉성면 외삼리 939",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "24943312",
+        "phone": "",
+        "place_name": "거촌역 (폐역)",
+        "place_url": "http://place.map.kakao.com/24943312",
+        "road_address_name": "경북 봉화군 봉성면 도장밭길 44-41",
+        "x": "128.772949783091",
+        "y": "36.8902805607079"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "봉성역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 2
+    }
+  }
+}

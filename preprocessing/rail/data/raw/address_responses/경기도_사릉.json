@@ -1,0 +1,102 @@
+{
+  "query": "경기도 사릉역",
+  "collected_at": "2026-11-20T03:06:44.857605+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 남양주시 진건읍 사능리 605-3",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경춘선",
+        "distance": "",
+        "id": "25038390",
+        "phone": "1544-7788",
+        "place_name": "사릉역 경춘선",
+        "place_url": "http://place.map.kakao.com/25038390",
+        "road_address_name": "경기 남양주시 진건읍 진건우회로 63",
+        "x": "127.17692620365439",
+        "y": "37.65112427884554"
+      },
+      {
+        "address_name": "경기 남양주시 진건읍 사능리 산 74-4",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "20517039",
+        "phone": "",
+        "place_name": "사릉역 주차장",
+        "place_url": "http://place.map.kakao.com/20517039",
+        "road_address_name": "",
+        "x": "127.176565269577",
+        "y": "37.6518356942894"
+      },
+      {
+        "address_name": "경기 남양주시 진건읍 사능리 598-6",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페 > 커피전문점 > 파스쿠찌",
+        "distance": "",
+        "id": "1115296258",
+        "phone": "031-574-8883",
+        "place_name": "파스쿠찌 남양주사릉역DI점",
+        "place_url": "http://place.map.kakao.com/1115296258",
+        "road_address_name": "경기 남양주시 진건읍 진건우회로 75",
+        "x": "127.179371143285",
+        "y": "37.6509295785118"
+      },
+      {
+        "address_name": "경기 남양주시 진건읍 진관리 78-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 교통시설 > 카셰어링 > 투루카",
+        "distance": "",
+        "id": "1066345562",
+        "phone": "1600-6038",
+        "place_name": "투루카 사릉역 1번출구(진건 제3공영)",
+        "place_url": "http://place.map.kakao.com/1066345562",
+        "road_address_name": "경기 남양주시 진건읍 진건우회로 41-30",
+        "x": "127.174889819749",
+        "y": "37.6515841131787"
+      },
+      {
+        "address_name": "경기 남양주시 진건읍 사능리 598-6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "1024149201",
+        "phone": "",
+        "place_name": "파스쿠찌 남양주사릉역점 전기차충전소",
+        "place_url": "http://place.map.kakao.com/1024149201",
+        "road_address_name": "경기 남양주시 진건읍 진건우회로 75",
+        "x": "127.179472683232",
+        "y": "37.6512150353327"
+      },
+      {
+        "address_name": "경기 남양주시 진건읍 사능리 598-6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "690937438",
+        "phone": "",
+        "place_name": "파스쿠찌 남양주사릉역점 전기차충전소",
+        "place_url": "http://place.map.kakao.com/690937438",
+        "road_address_name": "경기 남양주시 진건읍 진건우회로 75",
+        "x": "127.179432985089",
+        "y": "37.6511997790293"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 6,
+      "same_name": {
+        "keyword": "사릉역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 7
+    }
+  }
+}

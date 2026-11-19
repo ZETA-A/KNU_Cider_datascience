@@ -1,0 +1,46 @@
+{
+  "query": "경상북도 매화역",
+  "collected_at": "2026-11-20T03:07:09.484100+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 울진군 매화면 덕신리 373",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "361879854",
+        "phone": "1544-7788",
+        "place_name": "매화역",
+        "place_url": "http://place.map.kakao.com/361879854",
+        "road_address_name": "경북 울진군 매화면 동해대로 2877-48",
+        "x": "129.41007459683823",
+        "y": "36.88278263707606"
+      },
+      {
+        "address_name": "경북 울진군 매화면 덕신리 376-3",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "859312114",
+        "phone": "",
+        "place_name": "매화역 주차장",
+        "place_url": "http://place.map.kakao.com/859312114",
+        "road_address_name": "",
+        "x": "129.41037889119",
+        "y": "36.8826521410241"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "매화역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 2
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "query": "경기도 석불역",
+  "collected_at": "2026-11-20T03:06:45.375327+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 양평군 지평면 망미리 1319-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7952303",
+        "phone": "1544-7788",
+        "place_name": "석불역",
+        "place_url": "http://place.map.kakao.com/7952303",
+        "road_address_name": "",
+        "x": "127.655043929671",
+        "y": "37.4602148786811"
+      },
+      {
+        "address_name": "경기 양평군 지평면 망미리 산 75-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "27077921",
+        "phone": "",
+        "place_name": "석불역 (폐역)",
+        "place_url": "http://place.map.kakao.com/27077921",
+        "road_address_name": "경기 양평군 지평면 지평의병로 434-25",
+        "x": "127.657448007788",
+        "y": "37.4544027109217"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "석불역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 2
+    }
+  }
+}

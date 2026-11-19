@@ -1,0 +1,46 @@
+{
+  "query": "경기도 매곡역",
+  "collected_at": "2026-11-20T03:06:44.664616+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경기 양평군 양동면 매월리 1031",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "18052093",
+        "phone": "1544-7788",
+        "place_name": "매곡역",
+        "place_url": "http://place.map.kakao.com/18052093",
+        "road_address_name": "",
+        "x": "127.730122146921",
+        "y": "37.4365796454222"
+      },
+      {
+        "address_name": "경기 양평군 양동면 매월리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "7860680",
+        "phone": "",
+        "place_name": "매곡역 (폐역)",
+        "place_url": "http://place.map.kakao.com/7860680",
+        "road_address_name": "",
+        "x": "127.71879724729",
+        "y": "37.4324720351344"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "매곡역",
+        "region": [],
+        "selected_region": "경기도"
+      },
+      "total_count": 2
+    }
+  }
+}

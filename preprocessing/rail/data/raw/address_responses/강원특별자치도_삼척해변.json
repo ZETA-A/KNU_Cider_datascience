@@ -1,0 +1,32 @@
+{
+  "query": "강원특별자치도 삼척해변역",
+  "collected_at": "2026-11-20T03:06:51.719866+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 삼척시 갈천동 산 3-16",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7935330",
+        "phone": "1544-7788",
+        "place_name": "삼척해변역",
+        "place_url": "http://place.map.kakao.com/7935330",
+        "road_address_name": "강원특별자치도 삼척시 수로부인길 542",
+        "x": "129.166293509124",
+        "y": "37.468337816298586"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "삼척해변역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 1
+    }
+  }
+}

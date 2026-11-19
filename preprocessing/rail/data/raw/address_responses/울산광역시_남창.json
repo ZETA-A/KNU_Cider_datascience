@@ -1,0 +1,116 @@
+{
+  "query": "울산광역시 남창역",
+  "collected_at": "2026-11-20T03:06:42.508922+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "울산 울주군 온양읍 남창리 42-36",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "10184234",
+        "phone": "1544-7788",
+        "place_name": "남창역",
+        "place_url": "http://place.map.kakao.com/10184234",
+        "road_address_name": "",
+        "x": "129.2826514685178",
+        "y": "35.41854789567853"
+      },
+      {
+        "address_name": "울산 울주군 온양읍 남창리 42-1",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 동해선",
+        "distance": "",
+        "id": "976807251",
+        "phone": "1544-7788",
+        "place_name": "남창역 동해선",
+        "place_url": "http://place.map.kakao.com/976807251",
+        "road_address_name": "울산 울주군 온양읍 남창역길 40",
+        "x": "129.28221160596573",
+        "y": "35.419695183492784"
+      },
+      {
+        "address_name": "울산 울주군 온양읍 남창리 42-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "2000523796",
+        "phone": "02-6952-8100",
+        "place_name": "남창역 주차장",
+        "place_url": "http://place.map.kakao.com/2000523796",
+        "road_address_name": "",
+        "x": "129.28319190006263",
+        "y": "35.41737617696666"
+      },
+      {
+        "address_name": "울산 울주군 온양읍 남창리 42-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "여행 > 관광,명소 > 문화유적",
+        "distance": "",
+        "id": "432628249",
+        "phone": "",
+        "place_name": "울산 남창역사",
+        "place_url": "http://place.map.kakao.com/432628249",
+        "road_address_name": "울산 울주군 온양읍 남창역길 40",
+        "x": "129.28322030549",
+        "y": "35.417485572023"
+      },
+      {
+        "address_name": "울산 울주군 온양읍 남창리 42-40",
+        "category_group_code": "CS2",
+        "category_group_name": "편의점",
+        "category_name": "가정,생활 > 편의점 > 씨스페이스24",
+        "distance": "",
+        "id": "1771272313",
+        "phone": "02-590-8000",
+        "place_name": "씨스페이스24 남창역점",
+        "place_url": "http://place.map.kakao.com/1771272313",
+        "road_address_name": "울산 울주군 온양읍 남창역길 55",
+        "x": "129.282155797589",
+        "y": "35.418536543067"
+      },
+      {
+        "address_name": "울산 울주군 온양읍 남창리 235-17",
+        "category_group_code": "CE7",
+        "category_group_name": "카페",
+        "category_name": "음식점 > 카페 > 커피전문점 > 메가MGC커피",
+        "distance": "",
+        "id": "440827008",
+        "phone": "052-238-7808",
+        "place_name": "메가MGC커피 울산남창역점",
+        "place_url": "http://place.map.kakao.com/440827008",
+        "road_address_name": "울산 울주군 온양읍 남창1길 25-1",
+        "x": "129.281325395127",
+        "y": "35.4183657155411"
+      },
+      {
+        "address_name": "울산 울주군 온양읍 남창리 42-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "747320150",
+        "phone": "",
+        "place_name": "코레일 남창역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/747320150",
+        "road_address_name": "울산 울주군 온양읍 남창역길 40",
+        "x": "129.28288695551632",
+        "y": "35.417609017772776"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 7,
+      "same_name": {
+        "keyword": "남창역",
+        "region": [],
+        "selected_region": "울산광역시"
+      },
+      "total_count": 8
+    }
+  }
+}

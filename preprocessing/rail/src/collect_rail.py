@@ -10,6 +10,9 @@ load_dotenv(Path(__file__).resolve().parents[2] / ".env")
 import pandas as pd
 import requests
 
+from preprocess.station_addresses import add_station_addresses
+from preprocess.map_regions import map_regions
+
 SERVICE_KEY = os.environ.get("TRAIN_API_KEY")
 BASE_URL = "https://apis.data.go.kr/1613000/TrainInfo"
 SESSION = requests.Session()
@@ -136,8 +139,12 @@ def collect_stations():
                 if it["nodeid"] in seen:
                     continue
                 seen.add(it["nodeid"])
-                rows.append({"지역": it.get("cityname", c["cityname"]),
-                             "역이름": it["nodename"], "역ID": it["nodeid"]})
+                rows.append({
+                    "지역": it.get("cityname", c["cityname"]),
+                    "지역코드": c["citycode"],
+                    "역이름": it["nodename"],
+                    "역ID": it["nodeid"]
+                })
             if len(items) < 100:
                 break
             page += 1
@@ -158,8 +165,13 @@ def main():
             sid = st["역ID"]
 
             if sid in TARGET_IDS:
-                out_rows.append({"지역": st["지역"], "역이름": st["역이름"],
-                                 "KTX/SRT": True, "소요시간": "기준역"})
+                out_rows.append({
+                    "지역": st["지역"],
+                    "지역코드": st["지역코드"],
+                    "역이름": st["역이름"],
+                    "KTX/SRT": True,
+                    "소요시간": "기준역"
+                })
                 continue
 
             ktx_srt, all_ok, best = False, True, None
@@ -191,18 +203,31 @@ def main():
             else:
                 duration = "직행없음" if all_ok else "조회실패"
 
-            out_rows.append({"지역": st["지역"], "역이름": st["역이름"],
-                             "KTX/SRT": flag, "소요시간": duration})
+            out_rows.append({
+                "지역": st["지역"],
+                "지역코드": st["지역코드"],
+                "역이름": st["역이름"],
+                "KTX/SRT": flag,
+                "소요시간": duration
+            })
 
             if i % 20 == 0:
                 print(f"{i}/{len(stations)} 진행 중")
     except QuotaExceeded as e:
         print(f"[중단] 트래픽 한도 초과: {e}")
         for st in stations[len(out_rows):]:
-            out_rows.append({"지역": st["지역"], "역이름": st["역이름"],
-                             "KTX/SRT": "조회실패", "소요시간": "조회실패"})
+            out_rows.append({
+                "지역": st["지역"],
+                "지역코드": st["지역코드"],
+                "역이름": st["역이름"],
+                "KTX/SRT": "조회실패",
+                "소요시간": "조회실패"
+            })
 
-    df = pd.DataFrame(out_rows, columns=["지역", "역이름", "KTX/SRT", "소요시간"])
+    df = pd.DataFrame(out_rows, columns=["지역", "지역코드", "역이름", "KTX/SRT", "소요시간"])
+    address_path = RAW_DIR / "station_addresses.csv"
+    if address_path.exists():
+        df = map_regions(add_station_addresses(df, address_path))
     df.to_csv(OUT_PATH, index=False, encoding="utf-8-sig")
     print(df["KTX/SRT"].value_counts(dropna=False))
     print(f"저장: {OUT_PATH}")

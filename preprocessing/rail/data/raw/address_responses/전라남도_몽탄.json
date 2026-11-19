@@ -1,0 +1,74 @@
+{
+  "query": "전라남도 몽탄역",
+  "collected_at": "2026-11-20T03:07:02.655871+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 무안군 몽탄면 사천리 969",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "11298805",
+        "phone": "1544-7788",
+        "place_name": "몽탄역",
+        "place_url": "http://place.map.kakao.com/11298805",
+        "road_address_name": "전남광주통합특별시 무안군 몽탄면 몽탄로 869",
+        "x": "126.503226529158",
+        "y": "34.92986342122931"
+      },
+      {
+        "address_name": "전남광주통합특별시 무안군 몽탄면 사창리 653",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7875613",
+        "phone": "1544-7788",
+        "place_name": "무안역",
+        "place_url": "http://place.map.kakao.com/7875613",
+        "road_address_name": "전남광주통합특별시 무안군 몽탄면 우명길 16-32",
+        "x": "126.51694260127762",
+        "y": "34.962715450660085"
+      },
+      {
+        "address_name": "전남광주통합특별시 무안군 몽탄면 사창리 686-8",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1314087752",
+        "phone": "",
+        "place_name": "무안역 주차장",
+        "place_url": "http://place.map.kakao.com/1314087752",
+        "road_address_name": "",
+        "x": "126.516849100873",
+        "y": "34.9629755769499"
+      },
+      {
+        "address_name": "전남광주통합특별시 무안군 몽탄면 사창리 653",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "가정,생활 > 화장실",
+        "distance": "",
+        "id": "1806331534",
+        "phone": "",
+        "place_name": "무안역 공중화장실",
+        "place_url": "http://place.map.kakao.com/1806331534",
+        "road_address_name": "전남광주통합특별시 무안군 몽탄면 우명길 16-32",
+        "x": "126.516894589825",
+        "y": "34.962687316975"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "몽탄역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 4
+    }
+  }
+}

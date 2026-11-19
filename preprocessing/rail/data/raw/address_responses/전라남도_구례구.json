@@ -1,0 +1,88 @@
+{
+  "query": "전라남도 구례구역",
+  "collected_at": "2026-11-20T03:07:01.166867+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 순천시 황전면 선변리 850-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "8210548",
+        "phone": "1544-7788",
+        "place_name": "구례구역",
+        "place_url": "http://place.map.kakao.com/8210548",
+        "road_address_name": "전남광주통합특별시 순천시 황전면 섬진강로 217",
+        "x": "127.45257855850603",
+        "y": "35.16342970258208"
+      },
+      {
+        "address_name": "전남광주통합특별시 순천시 황전면 선변리 850-4",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1285652850",
+        "phone": "",
+        "place_name": "구례구역 주차장",
+        "place_url": "http://place.map.kakao.com/1285652850",
+        "road_address_name": "전남광주통합특별시 순천시 황전면 섬진강로 217",
+        "x": "127.453150520507",
+        "y": "35.1630535044713"
+      },
+      {
+        "address_name": "전남광주통합특별시 순천시 황전면 선변리 850-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 택시",
+        "distance": "",
+        "id": "639444200",
+        "phone": "",
+        "place_name": "구례구역 택시승강장",
+        "place_url": "http://place.map.kakao.com/639444200",
+        "road_address_name": "전남광주통합특별시 순천시 황전면 섬진강로 217",
+        "x": "127.452613637267",
+        "y": "35.1636197562883"
+      },
+      {
+        "address_name": "전남광주통합특별시 순천시 황전면 선변리 850-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 전문대행 > 렌터카 > 롯데렌터카 G car",
+        "distance": "",
+        "id": "378163188",
+        "phone": "061-724-8000",
+        "place_name": "롯데렌터카 픽업존 구례구역지점",
+        "place_url": "http://place.map.kakao.com/378163188",
+        "road_address_name": "전남광주통합특별시 순천시 황전면 섬진강로 217",
+        "x": "127.453148345343",
+        "y": "35.1630571179627"
+      },
+      {
+        "address_name": "전남광주통합특별시 순천시 황전면 비촌리 9-2",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 해물,생선 > 매운탕,해물탕",
+        "distance": "",
+        "id": "8744623",
+        "phone": "061-782-4531",
+        "place_name": "고향산천",
+        "place_url": "http://place.map.kakao.com/8744623",
+        "road_address_name": "전남광주통합특별시 순천시 황전면 섬진강로 262",
+        "x": "127.449114488022",
+        "y": "35.1660213551306"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "구례구역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 5
+    }
+  }
+}

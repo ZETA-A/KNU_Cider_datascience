@@ -1,0 +1,60 @@
+{
+  "query": "경상북도 신동역",
+  "collected_at": "2026-11-20T03:07:06.953724+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경북 칠곡군 지천면 신리 506",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "7974459",
+        "phone": "1544-7788",
+        "place_name": "신동역",
+        "place_url": "http://place.map.kakao.com/7974459",
+        "road_address_name": "경북 칠곡군 지천면 신동로7길 37",
+        "x": "128.486004882203",
+        "y": "35.9557495405605"
+      },
+      {
+        "address_name": "경북 칠곡군 지천면 연화리 700",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "25092032",
+        "phone": "",
+        "place_name": "신동화물역",
+        "place_url": "http://place.map.kakao.com/25092032",
+        "road_address_name": "경북 칠곡군 지천면 금호로 272",
+        "x": "128.450690138788",
+        "y": "35.9592564094416"
+      },
+      {
+        "address_name": "경북 칠곡군 지천면 신리 506",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1071189868",
+        "phone": "",
+        "place_name": "신동역 주차장",
+        "place_url": "http://place.map.kakao.com/1071189868",
+        "road_address_name": "경북 칠곡군 지천면 신동로7길 37",
+        "x": "128.48574820772896",
+        "y": "35.95577434648149"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "신동역",
+        "region": [],
+        "selected_region": "경상북도"
+      },
+      "total_count": 3
+    }
+  }
+}

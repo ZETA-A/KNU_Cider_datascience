@@ -1,0 +1,46 @@
+{
+  "query": "충청북도 심천역",
+  "collected_at": "2026-11-20T03:06:55.125414+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충북 영동군 심천면 심천리 318-6",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8476152",
+        "phone": "",
+        "place_name": "심천역",
+        "place_url": "http://place.map.kakao.com/8476152",
+        "road_address_name": "충북 영동군 심천면 심천로5길 5",
+        "x": "127.72033715448265",
+        "y": "36.23770939100707"
+      },
+      {
+        "address_name": "충북 영동군 심천면 각계리 511-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "22028350",
+        "phone": "1544-7788",
+        "place_name": "각계역",
+        "place_url": "http://place.map.kakao.com/22028350",
+        "road_address_name": "충북 영동군 심천면 각계길 55",
+        "x": "127.725443667032",
+        "y": "36.2082586730078"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "심천역",
+        "region": [],
+        "selected_region": "충청북도"
+      },
+      "total_count": 2
+    }
+  }
+}

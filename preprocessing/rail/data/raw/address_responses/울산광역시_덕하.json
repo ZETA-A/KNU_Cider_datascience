@@ -1,0 +1,88 @@
+{
+  "query": "울산광역시 덕하역",
+  "collected_at": "2026-11-20T03:06:42.608793+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "울산 울주군 청량읍 상남리 533-5",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 동해선",
+        "distance": "",
+        "id": "1650634882",
+        "phone": "",
+        "place_name": "덕하역 동해선",
+        "place_url": "http://place.map.kakao.com/1650634882",
+        "road_address_name": "울산 울주군 청량읍 덕하로 229",
+        "x": "129.303090637139",
+        "y": "35.4940157803806"
+      },
+      {
+        "address_name": "울산 울주군 청량읍 상남리 522-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1889451584",
+        "phone": "",
+        "place_name": "덕하역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1889451584",
+        "road_address_name": "울산 울주군 청량읍 덕하로 269-5",
+        "x": "129.305209407884",
+        "y": "35.4949025003759"
+      },
+      {
+        "address_name": "울산 울주군 청량읍 상남리 533-23",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "113580287",
+        "phone": "02-6952-8100",
+        "place_name": "덕하역 주차장",
+        "place_url": "http://place.map.kakao.com/113580287",
+        "road_address_name": "",
+        "x": "129.303465698273",
+        "y": "35.4932598275292"
+      },
+      {
+        "address_name": "울산 울주군 청량읍 덕하리 409-28",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 주거시설 > 아파트",
+        "distance": "",
+        "id": "1678556234",
+        "phone": "",
+        "place_name": "울산덕하역신일해피트리더루츠아파트 (예정)",
+        "place_url": "http://place.map.kakao.com/1678556234",
+        "road_address_name": "",
+        "x": "129.29584699111786",
+        "y": "35.48672455258792"
+      },
+      {
+        "address_name": "울산 울주군 청량읍 상남리 533-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "962388746",
+        "phone": "",
+        "place_name": "코레일 덕하역 전기차충전소",
+        "place_url": "http://place.map.kakao.com/962388746",
+        "road_address_name": "울산 울주군 청량읍 덕하로 229",
+        "x": "129.303585407485",
+        "y": "35.4929376609356"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 5,
+      "same_name": {
+        "keyword": "덕하역",
+        "region": [],
+        "selected_region": "울산광역시"
+      },
+      "total_count": 12
+    }
+  }
+}

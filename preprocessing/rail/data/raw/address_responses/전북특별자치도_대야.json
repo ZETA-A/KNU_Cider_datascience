@@ -1,0 +1,74 @@
+{
+  "query": "전북특별자치도 대야역",
+  "collected_at": "2026-11-20T03:07:00.366612+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전북특별자치도 군산시 대야면 산월리 248-27",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "21188975",
+        "phone": "1544-7788",
+        "place_name": "대야역",
+        "place_url": "http://place.map.kakao.com/21188975",
+        "road_address_name": "전북특별자치도 군산시 대야면 대야관통로 162",
+        "x": "126.82404650104158",
+        "y": "35.945163632439574"
+      },
+      {
+        "address_name": "전북특별자치도 군산시 대야면 지경리 699-25",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "9710061",
+        "phone": "",
+        "place_name": "대야역 (폐역)",
+        "place_url": "http://place.map.kakao.com/9710061",
+        "road_address_name": "전북특별자치도 군산시 대야면 대야관통로 46-6",
+        "x": "126.811020808663",
+        "y": "35.9435756730301"
+      },
+      {
+        "address_name": "전북특별자치도 군산시 대야면 산월리 249-27",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "1289146843",
+        "phone": "",
+        "place_name": "대야역 주차장",
+        "place_url": "http://place.map.kakao.com/1289146843",
+        "road_address_name": "",
+        "x": "126.823333271348",
+        "y": "35.9449246572691"
+      },
+      {
+        "address_name": "전북특별자치도 군산시 대야면 지경리 721-2",
+        "category_group_code": "AG2",
+        "category_group_name": "중개업소",
+        "category_name": "부동산 > 부동산서비스 > 부동산중개업",
+        "distance": "",
+        "id": "10231717",
+        "phone": "",
+        "place_name": "대야역부동산",
+        "place_url": "http://place.map.kakao.com/10231717",
+        "road_address_name": "전북특별자치도 군산시 대야면 백마길 19",
+        "x": "126.810761672116",
+        "y": "35.9444188260434"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 4,
+      "same_name": {
+        "keyword": "대야역",
+        "region": [],
+        "selected_region": "전북특별자치도"
+      },
+      "total_count": 4
+    }
+  }
+}

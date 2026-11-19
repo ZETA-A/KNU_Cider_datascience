@@ -1,0 +1,32 @@
+{
+  "query": "경상남도 진성역",
+  "collected_at": "2026-11-20T03:07:12.357550+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "경남 진주시 진성면 구천리 501-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "16018541",
+        "phone": "",
+        "place_name": "진성역 (폐역)",
+        "place_url": "http://place.map.kakao.com/16018541",
+        "road_address_name": "경남 진주시 진성면 진성로259번길 5-1",
+        "x": "128.227036763409",
+        "y": "35.1611441777517"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "진성역",
+        "region": [],
+        "selected_region": "경상남도"
+      },
+      "total_count": 1
+    }
+  }
+}

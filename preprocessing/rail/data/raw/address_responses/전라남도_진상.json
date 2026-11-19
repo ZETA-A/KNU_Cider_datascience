@@ -1,0 +1,60 @@
+{
+  "query": "전라남도 진상역",
+  "collected_at": "2026-11-20T03:07:01.671892+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "전남광주통합특별시 광양시 진상면 섬거리 309-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역",
+        "distance": "",
+        "id": "8084359",
+        "phone": "1544-7788",
+        "place_name": "진상역",
+        "place_url": "http://place.map.kakao.com/8084359",
+        "road_address_name": "전남광주통합특별시 광양시 진상면 옥진로 1112",
+        "x": "127.71943277884498",
+        "y": "35.01538623782329"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 진상면 섬거리 309-11",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1629421095",
+        "phone": "",
+        "place_name": "진상역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1629421095",
+        "road_address_name": "전남광주통합특별시 광양시 진상면 옥진로 1112",
+        "x": "127.719793085097",
+        "y": "35.0164945728062"
+      },
+      {
+        "address_name": "전남광주통합특별시 광양시 진상면 섬거리 309-11",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기",
+        "distance": "",
+        "id": "23584472",
+        "phone": "",
+        "place_name": "한우촌",
+        "place_url": "http://place.map.kakao.com/23584472",
+        "road_address_name": "전남광주통합특별시 광양시 진상면 옥진로 1112",
+        "x": "127.71979303770938",
+        "y": "35.016489164948155"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 3,
+      "same_name": {
+        "keyword": "진상역",
+        "region": [],
+        "selected_region": "전남광주통합특별시"
+      },
+      "total_count": 3
+    }
+  }
+}

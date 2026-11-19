@@ -1,0 +1,144 @@
+{
+  "query": "충청남도 계룡역",
+  "collected_at": "2026-11-20T03:06:57.723068+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "충남 계룡시 두마면 두계리 136-149",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > KTX정차역",
+        "distance": "",
+        "id": "8180580",
+        "phone": "1544-7788",
+        "place_name": "계룡역",
+        "place_url": "http://place.map.kakao.com/8180580",
+        "road_address_name": "충남 계룡시 두마면 팥거리로 95",
+        "x": "127.265253922439",
+        "y": "36.2729874718231"
+      },
+      {
+        "address_name": "충남 계룡시 두마면 두계리 134-1",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+        "distance": "",
+        "id": "25659770",
+        "phone": "",
+        "place_name": "계룡역 공영주차장",
+        "place_url": "http://place.map.kakao.com/25659770",
+        "road_address_name": "",
+        "x": "127.262755081228",
+        "y": "36.2725676262939"
+      },
+      {
+        "address_name": "충남 계룡시 두마면 두계리 136-149",
+        "category_group_code": "PK6",
+        "category_group_name": "주차장",
+        "category_name": "교통,수송 > 교통시설 > 주차장",
+        "distance": "",
+        "id": "12519976",
+        "phone": "",
+        "place_name": "계룡역 주차장",
+        "place_url": "http://place.map.kakao.com/12519976",
+        "road_address_name": "충남 계룡시 두마면 팥거리로 95",
+        "x": "127.266315459832",
+        "y": "36.2722713704779"
+      },
+      {
+        "address_name": "충남 계룡시 엄사면 엄사리 225-3",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "25145392",
+        "phone": "",
+        "place_name": "신도역 (폐역)",
+        "place_url": "http://place.map.kakao.com/25145392",
+        "road_address_name": "충남 계룡시 엄사면 양정향한길 12",
+        "x": "127.24153217088502",
+        "y": "36.28327974914237"
+      },
+      {
+        "address_name": "충남 계룡시 두마면 두계리 136-149",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "서비스,산업 > 전문대행 > 렌터카 > 롯데렌터카 G car",
+        "distance": "",
+        "id": "1410774290",
+        "phone": "042-252-8000",
+        "place_name": "롯데렌터카 픽업존 계룡역지점",
+        "place_url": "http://place.map.kakao.com/1410774290",
+        "road_address_name": "충남 계룡시 두마면 팥거리로 95",
+        "x": "127.266313273776",
+        "y": "36.2722830907873"
+      },
+      {
+        "address_name": "충남 계룡시 두마면 두계리 136-149",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 운송",
+        "distance": "",
+        "id": "1100398244",
+        "phone": "1544-7788",
+        "place_name": "한국철도공사 계룡역",
+        "place_url": "http://place.map.kakao.com/1100398244",
+        "road_address_name": "충남 계룡시 두마면 팥거리로 95",
+        "x": "127.26525388585917",
+        "y": "36.27297665762785"
+      },
+      {
+        "address_name": "충남 계룡시 금암동 15-4",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 찌개,전골",
+        "distance": "",
+        "id": "933601960",
+        "phone": "042-840-7777",
+        "place_name": "더하고부대찌개",
+        "place_url": "http://place.map.kakao.com/933601960",
+        "road_address_name": "충남 계룡시 금암로 140",
+        "x": "127.25643799990719",
+        "y": "36.27492713496315"
+      },
+      {
+        "address_name": "충남 계룡시 두마면 두계리 134-1",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "1722600500",
+        "phone": "",
+        "place_name": "계룡역 공영주차장 전기차충전소",
+        "place_url": "http://place.map.kakao.com/1722600500",
+        "road_address_name": "",
+        "x": "127.26277304806757",
+        "y": "36.27261534985406"
+      },
+      {
+        "address_name": "충남 계룡시 두마면 두계리 134-2",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 자동차 > 전기차 충전소",
+        "distance": "",
+        "id": "132341958",
+        "phone": "",
+        "place_name": "계룡역 공영주차장 전기차충전소",
+        "place_url": "http://place.map.kakao.com/132341958",
+        "road_address_name": "충남 계룡시 두마면 팥거리4길 28",
+        "x": "127.262257194866",
+        "y": "36.2721136182286"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 9,
+      "same_name": {
+        "keyword": "계룡역",
+        "region": [],
+        "selected_region": "충청남도"
+      },
+      "total_count": 9
+    }
+  }
+}

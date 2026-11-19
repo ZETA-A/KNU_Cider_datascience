@@ -1,0 +1,17 @@
+{
+  "query": "장락역 폐역",
+  "collected_at": "2026-11-20T03:08:27.549458+09:00",
+  "response": {
+    "documents": [],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 0,
+      "same_name": {
+        "keyword": "폐역",
+        "region": [],
+        "selected_region": "충북 제천시 장락역"
+      },
+      "total_count": 0
+    }
+  }
+}

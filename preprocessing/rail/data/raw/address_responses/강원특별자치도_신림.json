@@ -1,0 +1,46 @@
+{
+  "query": "강원특별자치도 신림역",
+  "collected_at": "2026-11-20T03:06:50.451666+09:00",
+  "response": {
+    "documents": [
+      {
+        "address_name": "강원특별자치도 원주시 신림면 용암리 591-5",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+        "distance": "",
+        "id": "1956542452",
+        "phone": "",
+        "place_name": "신림역 (폐역)",
+        "place_url": "http://place.map.kakao.com/1956542452",
+        "road_address_name": "강원특별자치도 원주시 신림면 정암길 12",
+        "x": "128.091450987321",
+        "y": "37.2175344833699"
+      },
+      {
+        "address_name": "강원특별자치도 원주시 신림면 용암리",
+        "category_group_code": "",
+        "category_group_name": "",
+        "category_name": "부동산 > 지명",
+        "distance": "",
+        "id": "25318612",
+        "phone": "",
+        "place_name": "역뒤",
+        "place_url": "http://place.map.kakao.com/25318612",
+        "road_address_name": "",
+        "x": "128.094249933846",
+        "y": "37.2163175275328"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 2,
+      "same_name": {
+        "keyword": "신림역",
+        "region": [],
+        "selected_region": "강원특별자치도"
+      },
+      "total_count": 2
+    }
+  }
+}
