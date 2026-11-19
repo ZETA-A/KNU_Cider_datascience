@@ -80,26 +80,40 @@ def build_annual(source, regions):
     return panel.sort_values(["year", KEY])
 
 
-def growth_rate(panel, column):
-    by_year = panel.pivot(index=KEY, columns="year", values=column)
-    start, end = by_year[YEARS[0]], by_year[YEARS[-1]]
-    return end.div(start.where(start.gt(0))).sub(1).mul(100)
-
-
-def add_province_rail(features, source):
+def add_region_rail(features, source):
     rail = read_csv(source / "station_classification.csv")
+    required = {KEY, "역이름", "KTX/SRT", "역상태", "화물역표기"}
+    if rail.empty or not required.issubset(rail):
+        raise ValueError("시군구 코드·역상태가 있는 철도 전처리 결과가 필요합니다.")
+    require_unique(rail, [KEY, "역이름"], "station_classification.csv")
+    if not rail[KEY].isin(features[KEY]).all():
+        raise ValueError("철도역에 공통 코드표 밖의 지역코드가 있습니다.")
     flags = rail["KTX/SRT"].astype(str).str.strip().str.lower()
-    unknown = ~flags.isin(["true", "false"])
-    if unknown.any():
+    if not flags.isin(["true", "false", "조회실패"]).all():
         raise ValueError("철도역 분류에 확인되지 않은 값이 있습니다.")
-    unmatched = sorted(set(rail["지역"]) - set(features["province"]))
-    if unmatched:
-        raise ValueError(f"철도역 분류에 연결되지 않은 시도가 있습니다. {unmatched}")
-    counts = rail.assign(
-        province_ktx_srt_station_count=flags.eq("true"),
-        province_regular_rail_station_count=flags.eq("false"),
-    ).groupby("지역")[["province_ktx_srt_station_count", "province_regular_rail_station_count"]].sum()
-    return features.join(counts, on="province", validate="many_to_one")
+    if not rail["역상태"].isin(["미확인", "폐역표기", "신호장표기"]).all():
+        raise ValueError("확인되지 않은 역상태가 있습니다.")
+    if not rail["화물역표기"].isin(["있음", "미확인"]).all():
+        raise ValueError("확인되지 않은 화물역 표기가 있습니다.")
+
+    closed = rail["역상태"].eq("폐역표기")
+    freight = rail["화물역표기"].eq("있음") & ~closed
+    signal = rail["역상태"].eq("신호장표기") & ~closed & ~freight
+    remaining = ~(closed | freight | signal)
+    counts = rail[[KEY]].assign(
+        rail_station_count=1,
+        ktx_srt_station_count=flags.eq("true") & remaining,
+        regular_rail_station_count=flags.eq("false") & remaining,
+        freight_station_count=freight,
+        closed_station_count=closed,
+        signal_station_count=signal,
+        unclassified_rail_station_count=flags.eq("조회실패") & remaining,
+        rail_status_unverified_count=rail["역상태"].eq("미확인"),
+    ).groupby(KEY).sum().astype(int)
+    count_columns = counts.columns.tolist()
+    result = features.merge(counts, on=KEY, how="left", validate="one_to_one")
+    result[count_columns] = result[count_columns].fillna(0).astype(int)
+    return result
 
 
 def build_features(source, panel):
@@ -112,23 +126,6 @@ def build_features(source, panel):
     features[business_columns] = latest_business[business_columns]
     features["business_reference_year"] = business_year
 
-    total = features["business_establishment_count"]
-    for column in business_columns:
-        if column != "business_establishment_count":
-            features[column.removesuffix("_count") + "_share"] = features[column].div(
-                total.where(total.gt(0))
-            )
-
-    visitors = features["total_tourist_count"]
-    for column in ["accommodation_count", "restaurant_count_estimate"]:
-        features[column + "_per_10000_tourists"] = features[column].div(
-            visitors.where(visitors.gt(0))
-        ).mul(10000)
-
-    features["mean_annual_tourists_2023_2025"] = panel.groupby(KEY)["total_tourist_count"].mean()
-    for column in ["total_tourist_count", "accommodation_count", "restaurant_count_estimate"]:
-        features[column + "_change_pct_2023_2025"] = growth_rate(panel, column)
-
     features = features.reset_index()
     for name, aliases in SNAPSHOTS.items():
         data = read_csv(source / name).rename(columns=aliases)
@@ -138,7 +135,7 @@ def build_features(source, panel):
         )
     features["land_size_reference_month"] = "2025-12"
     features["subway_reference_date"] = "2026-06-30"
-    return add_province_rail(features, source).sort_values(KEY)
+    return add_region_rail(features, source).sort_values(KEY)
 
 
 def main():
