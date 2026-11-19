@@ -19,49 +19,49 @@
   },
   "total_tourist_count": {
     "label": "외지인 방문자",
-    "group": "관광·문화",
+    "group": "방문자",
     "unit": "명",
     "reference": "annual_reference_year"
   },
   "total_resource_count": {
     "label": "관광자원",
-    "group": "관광·문화",
+    "group": "관광자원",
     "unit": "개",
     "reference": "tourism_resources_collected_at"
   },
   "cultural_facility_count": {
     "label": "문화기반시설",
-    "group": "관광·문화",
+    "group": "문화기반시설",
     "unit": "개",
     "reference": "annual_reference_year"
   },
   "cultural_heritage_count_estimate": {
     "label": "문화유산 추정치",
-    "group": "관광·문화",
+    "group": "문화유산",
     "unit": "개",
     "reference": "annual_reference_year"
   },
   "planned_festival_count": {
     "label": "개최 예정 축제",
-    "group": "관광·문화",
+    "group": "축제",
     "unit": "건",
     "reference": "annual_reference_year"
   },
   "business_establishment_count": {
     "label": "사업체",
-    "group": "산업·숙박·음식점",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year"
   },
   "accommodation_count": {
     "label": "숙박업소",
-    "group": "산업·숙박·음식점",
+    "group": "숙박",
     "unit": "개",
     "reference": "annual_reference_year"
   },
   "restaurant_count_estimate": {
     "label": "음식점 추정치",
-    "group": "산업·숙박·음식점",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year"
   },
@@ -69,55 +69,55 @@
     "label": "철도역 원본 목록 전체",
     "group": "교통",
     "unit": "개",
-    "reference": "原자료 시점"
+    "reference": "source_snapshot"
   },
   "ktx_srt_station_count": {
     "label": "KTX·SRT 분류역",
     "group": "교통",
     "unit": "개",
-    "reference": "原자료 시점"
+    "reference": "source_snapshot"
   },
   "regular_rail_station_count": {
     "label": "일반역 분류",
     "group": "교통",
     "unit": "개",
-    "reference": "原자료 시점"
+    "reference": "source_snapshot"
   },
   "freight_station_count": {
     "label": "화물역 표기",
     "group": "교통",
     "unit": "개",
-    "reference": "原자료 시점"
+    "reference": "source_snapshot"
   },
   "closed_station_count": {
     "label": "폐역 표기",
     "group": "교통",
     "unit": "개",
-    "reference": "原자료 시점"
+    "reference": "source_snapshot"
   },
   "signal_station_count": {
     "label": "신호장 표기",
     "group": "교통",
     "unit": "개",
-    "reference": "原자료 시점"
+    "reference": "source_snapshot"
   },
   "unclassified_rail_station_count": {
     "label": "열차 분류 미확인",
     "group": "교통",
     "unit": "개",
-    "reference": "原자료 시점"
+    "reference": "source_snapshot"
   },
   "rail_status_unverified_count": {
     "label": "운영상태 미확인",
     "group": "교통",
     "unit": "개",
-    "reference": "原자료 시점"
+    "reference": "source_snapshot"
   },
   "bus_terminal_count": {
     "label": "버스 터미널",
     "group": "교통",
     "unit": "개",
-    "reference": "原자료 시점"
+    "reference": "source_snapshot"
   },
   "seoul_bound_bus_count": {
     "label": "서울행 예정 배차",
@@ -141,13 +141,13 @@
     "label": "IC",
     "group": "교통",
     "unit": "개",
-    "reference": "原자료 시점"
+    "reference": "source_snapshot"
   },
   "nearest_ic_km": {
     "label": "최근접 IC 직선거리",
     "group": "교통",
     "unit": "km",
-    "reference": "原자료 시점"
+    "reference": "source_snapshot"
   },
   "subway_station_count": {
     "label": "지하철역",
@@ -210,189 +210,189 @@
   },
   "agriculture_forestry_fishing_count": {
     "label": "농업·임업·어업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "mining_count": {
     "label": "광업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "manufacturing_count": {
     "label": "제조업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "electricity_gas_steam_count": {
     "label": "전기·가스·증기·공기조절 공급업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "water_waste_recycling_count": {
     "label": "수도·하수·폐기물 처리·원료 재생업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "construction_count": {
     "label": "건설업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "wholesale_retail_count": {
     "label": "도매·소매업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "transport_storage_count": {
     "label": "운수·창고업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "accommodation_food_count": {
     "label": "숙박·음식점업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "information_communication_count": {
     "label": "정보통신업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "finance_insurance_count": {
     "label": "금융·보험업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "real_estate_count": {
     "label": "부동산업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "professional_scientific_technical_count": {
     "label": "전문·과학·기술 서비스업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "business_support_rental_count": {
     "label": "사업시설 관리·사업 지원·임대 서비스업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "public_administration_count": {
     "label": "공공행정·국방·사회보장 행정",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "education_count": {
     "label": "교육 서비스업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "health_social_work_count": {
     "label": "보건업·사회복지 서비스업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "arts_sports_recreation_count": {
     "label": "예술·스포츠·여가 관련 서비스업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "other_services_count": {
     "label": "협회·단체·수리·기타 개인 서비스업",
-    "group": "산업 대분류",
+    "group": "산업",
     "unit": "개",
     "reference": "business_reference_year",
     "total": "business_establishment_count"
   },
   "inn_count": {
     "label": "여관",
-    "group": "숙박업태",
+    "group": "숙박",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "accommodation_count"
   },
   "small_inn_count": {
     "label": "여인숙",
-    "group": "숙박업태",
+    "group": "숙박",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "accommodation_count"
   },
   "general_hotel_count": {
     "label": "일반호텔",
-    "group": "숙박업태",
+    "group": "숙박",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "accommodation_count"
   },
   "tourist_hotel_count": {
     "label": "관광호텔",
-    "group": "숙박업태",
+    "group": "숙박",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "accommodation_count"
   },
   "residential_lodging_count": {
     "label": "생활숙박",
-    "group": "숙박업태",
+    "group": "숙박",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "accommodation_count"
   },
   "resort_condominium_count": {
     "label": "휴양콘도",
-    "group": "숙박업태",
+    "group": "숙박",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "accommodation_count"
   },
   "other_accommodation_count": {
     "label": "기타 숙박",
-    "group": "숙박업태",
+    "group": "숙박",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "accommodation_count"
   },
   "unclassified_accommodation_count": {
     "label": "미분류 숙박",
-    "group": "숙박업태",
+    "group": "숙박",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "accommodation_count"
@@ -462,301 +462,301 @@
   },
   "national_designated_count_estimate": {
     "label": "국가지정",
-    "group": "문화유산 · 추정치",
+    "group": "문화유산",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "cultural_heritage_count_estimate"
   },
   "provincial_designated_count_estimate": {
     "label": "시도지정",
-    "group": "문화유산 · 추정치",
+    "group": "문화유산",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "cultural_heritage_count_estimate"
   },
   "national_registered_count_estimate": {
     "label": "국가등록",
-    "group": "문화유산 · 추정치",
+    "group": "문화유산",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "cultural_heritage_count_estimate"
   },
   "provincial_registered_count_estimate": {
     "label": "시도등록",
-    "group": "문화유산 · 추정치",
+    "group": "문화유산",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "cultural_heritage_count_estimate"
   },
   "domestic_visitor_count": {
     "label": "국내 외지인 방문자",
-    "group": "외지인 방문자",
+    "group": "방문자",
     "unit": "명",
     "reference": "annual_reference_year",
     "total": "total_tourist_count"
   },
   "foreign_visitor_count": {
     "label": "외국인 방문자",
-    "group": "외지인 방문자",
+    "group": "방문자",
     "unit": "명",
     "reference": "annual_reference_year",
     "total": "total_tourist_count"
   },
   "restaurant_count_간이주점": {
     "label": "간이주점",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_감성주점": {
     "label": "감성주점",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_경양식": {
     "label": "경양식",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_기타": {
     "label": "기타",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_기타 휴게음식점": {
     "label": "기타 휴게음식점",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_김밥(도시락)": {
     "label": "김밥(도시락)",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_까페": {
     "label": "까페",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_냉면집": {
     "label": "냉면집",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_다방": {
     "label": "다방",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_라이브카페": {
     "label": "라이브카페",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_룸살롱": {
     "label": "룸살롱",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_복어취급": {
     "label": "복어취급",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_분식": {
     "label": "분식",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_뷔페식": {
     "label": "뷔페식",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_식육(숯불구이)": {
     "label": "식육(숯불구이)",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_식품등 수입판매업": {
     "label": "식품등 수입판매업",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_식품소분업": {
     "label": "식품소분업",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_외국음식전문점(인도,태국등)": {
     "label": "외국음식전문점(인도,태국등)",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_이동조리": {
     "label": "이동조리",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_일반조리판매": {
     "label": "일반조리판매",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_일식": {
     "label": "일식",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_전통찻집": {
     "label": "전통찻집",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_정종/대포집/소주방": {
     "label": "정종/대포집/소주방",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_제과점영업": {
     "label": "제과점영업",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_중국식": {
     "label": "중국식",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_출장조리": {
     "label": "출장조리",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_커피숍": {
     "label": "커피숍",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_키즈카페": {
     "label": "키즈카페",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_탕류(보신용)": {
     "label": "탕류(보신용)",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_통닭(치킨)": {
     "label": "통닭(치킨)",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_패밀리레스트랑": {
     "label": "패밀리레스트랑",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_패스트푸드": {
     "label": "패스트푸드",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_푸드트럭": {
     "label": "푸드트럭",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_한식": {
     "label": "한식",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_호프/통닭": {
     "label": "호프/통닭",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_횟집": {
     "label": "횟집",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"
   },
   "restaurant_count_미분류": {
     "label": "미분류",
-    "group": "음식점 업태",
+    "group": "음식점",
     "unit": "개",
     "reference": "annual_reference_year",
     "total": "restaurant_count_estimate"

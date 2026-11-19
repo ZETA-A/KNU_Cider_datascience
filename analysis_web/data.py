@@ -11,7 +11,7 @@ def load_data(path=None):
     path = Path(path) if path else ROOT / 'analysis/data/region_features.csv'
     if not path.is_file():
         raise ValueError('통합 CSV가 없습니다. python3 analysis/build_region_data.py를 먼저 실행하세요.')
-    frame = pd.read_csv(path, dtype={'region_code': str}).set_index('region_code')
+    frame = pd.read_csv(path, dtype={'region_code': str}).set_index('region_code').copy()
     if frame.index.has_duplicates or frame.index.isna().any():
         raise ValueError('지역코드가 중복되거나 비어 있습니다.')
     frame['지역명'] = frame['province'] + ' ' + frame['region']
