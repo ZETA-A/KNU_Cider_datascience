@@ -28,8 +28,8 @@ def run_analysis(values, catalog, weights, missing='제외', scaling='표준화'
     active = [column for column in values if weights.get(catalog[column]['group'], 1) > 0]
     if not active:
         raise ValueError('가중치가 0보다 큰 지표를 선택하세요.')
-    selected = values[active].copy()
-    removed = selected.columns[selected.notna().sum().eq(0)].tolist()
+    selected = values[active].replace([np.inf, -np.inf], np.nan).copy()
+    removed = selected.columns[selected.nunique().le(1)].tolist()
     selected = selected.drop(columns=removed)
     if selected.empty:
         raise ValueError('선택한 지표에서 관측된 값이 없습니다.')
@@ -79,6 +79,6 @@ def run_analysis(values, catalog, weights, missing='제외', scaling='표준화'
                            init='pca', learning_rate='auto').fit_transform(matrix)
     points = pd.DataFrame(coordinates, index=matrix.index, columns=['x', 'y'])
     loadings = pd.DataFrame(pca.components_.T, index=matrix.columns, columns=['PC1', 'PC2'])
-    return Analysis(included, matrix, labels, points, excluded, imputed, removed,
+    return Analysis(included[matrix.columns], matrix, labels, points, excluded, imputed[matrix.columns], removed,
                     {'silhouette': score, 'clusters': int(groups), 'noise': int(labels.eq(-1).sum()),
                      'pca_variance': pca.explained_variance_ratio_.tolist()}, loadings)
