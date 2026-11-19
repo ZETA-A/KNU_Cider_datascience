@@ -2,7 +2,7 @@
 
 ## 사용방법
 
-[한국관광공사 국문 관광정보 서비스](https://www.data.go.kr/data/15101578/openapi.do)를 활용 신청하고 `.env`에 `API_KEY` 또는 `TOUR_API_KEY`를 설정한다.
+[한국관광공사 국문 관광정보 서비스](https://www.data.go.kr/data/15101578/openapi.do)를 활용 신청하고 `preprocessing/.env`에 `API_KEY` 또는 `TOUR_API_KEY`를 설정한다.
 
 ```sh
 python3 -m pip install -r requirements.txt

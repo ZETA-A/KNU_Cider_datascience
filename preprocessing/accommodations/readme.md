@@ -13,7 +13,7 @@ python3 src/preprocess_accommodations.py
 
 여관·여인숙·일반호텔·관광호텔·생활숙박·기타·휴양콘도 등 파일의 모든 업태를 포함하며, 업태 빈값도 제외하지 않는다.
 
-공식 코드표는 함께 보존한다. 갱신이 필요할 때만 `python3 src/collect_region_codes.py`를 실행한다.
+공식 코드표는 공통 `../region_code/data/raw/`의 `region_code_dates.csv`, `legal_region_codes.txt`를 사용한다. 갱신이 필요할 때만 `python3 ../region_code/src/collect_region_codes.py`를 실행한다.
 
 ## 출력
 

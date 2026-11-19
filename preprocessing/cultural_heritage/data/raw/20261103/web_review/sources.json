@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-03",
+  "sources": {
+    "incheon_heritage_202412.hwp": "https://www.incheon.go.kr/culture/CU050201/2231412",
+    "jeju_designations_20250101.csv": "https://www.data.go.kr/data/15056262/fileData.do",
+    "suncheon_heritage_11.json": "https://www.suncheon.go.kr/kr/info/0013/0002/?pageIdx=11"
+  },
+  "sha256": {
+    "jeju_designations_20250101.csv": "0477fe7031cab4ace5a23a0ca6c7e414d3c8f315b1ceb31e710d4dd1585e2439",
+    "incheon_heritage_202412.hwp": "c7c7c81060ee079f31a3294257bc55950d4549e1031a61883e81a9b2cdd9b137",
+    "incheon_heritage_202412.txt": "78c36f8fe1a1c2c31d1e25a61a4f1b29f470d3ff8202c746a84beab8edcaa9fb",
+    "suncheon_heritage_11.json": "c635c4098e24684d5554e5cd3a447484aeee354a633881739c0f19e447d53168"
+  }
+}

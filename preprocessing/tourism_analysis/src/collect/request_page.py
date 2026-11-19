@@ -57,7 +57,7 @@ def request_page(
 
             print(
                 f"요청 실패 "
-                f"({attempt + 1}/3): {error}"
+                f"({attempt + 1}/3): {type(error).__name__}"
             )
 
             time.sleep(2)

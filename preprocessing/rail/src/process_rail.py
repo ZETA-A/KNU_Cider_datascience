@@ -11,6 +11,7 @@ RAW_PATH = BASE_DIR / "data" / "raw" / "station_rail_raw.csv"
 PROCESS_DIR = BASE_DIR / "data" / "processed"
 OUT_PATH = PROCESS_DIR / "station_classification.csv"
 
+
 def main():
     if not RAW_PATH.exists():
         raise FileNotFoundError(f"원본 파일이 없습니다: {RAW_PATH}")

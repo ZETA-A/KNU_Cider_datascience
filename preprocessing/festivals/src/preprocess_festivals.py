@@ -11,7 +11,8 @@ from preprocess.build_region_reference import build_region_reference
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 RAW_DATA_DIR = BASE_DIR / "data" / "raw"
-REGION_DATE_FILE = RAW_DATA_DIR / "region_code_dates.csv"
+CODE_DIR = BASE_DIR.parent / "region_code" / "data" / "raw"
+REGION_DATE_FILE = CODE_DIR / "region_code_dates.csv"
 REGION_REFERENCE_FILE = RAW_DATA_DIR / "region_reference_2025.csv"
 PROCESSED_DIR = BASE_DIR / "data" / "processed"
 ANNUAL_FILE = PROCESSED_DIR / "festival_annual_2023_2025.csv"
