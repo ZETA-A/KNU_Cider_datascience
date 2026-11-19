@@ -2,6 +2,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from .map_regions import map_regions
+
 KEYS = ["지역", "역이름"]
 
 
@@ -24,7 +26,7 @@ def add_station_addresses(stations, address_path):
 def save_with_addresses(raw_path, address_path):
     raw_path = Path(raw_path)
     stations = pd.read_csv(raw_path, dtype=str).fillna("")
-    enriched = add_station_addresses(stations, address_path)
+    enriched = map_regions(add_station_addresses(stations, address_path))
     backup_path = raw_path.with_name(raw_path.stem + "_before_addresses.csv")
     if not backup_path.exists():
         backup_path.write_bytes(raw_path.read_bytes())
