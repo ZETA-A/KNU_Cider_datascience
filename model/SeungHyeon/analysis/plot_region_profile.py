@@ -10,7 +10,7 @@ from profile_categories import (
     SHARE_PREFIX, composition_columns, composition_groups, composition_reference,
 )
 
-DATA = ROOT / "analysis" / "data"
+DATA = Path(__file__).resolve().parents[1] / "data"
 SOURCE = ROOT / "preprocessing" / "result"
 PROVINCE_TRANSPORT = {
     "ktx_srt_station_count": "KTX·SRT 분류역",

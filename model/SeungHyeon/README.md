@@ -1,21 +1,23 @@
 # 전국 지역 비교 웹
 
-전국 229개 시군구의 지표를 선택하고 지역별 특징과 군집 결과를 비교합니다. API 키 없이 로컬 통합 CSV로 실행합니다.
+김승현의 군집화·지역 비교 작업입니다. 전국 229개 시군구의 지표를 선택하고 지역별 특징과 군집 결과를 비교합니다. API 키 없이 로컬 통합 CSV로 실행합니다.
+
+분석 과정과 실행 결과는 [보고서](report.md), 기본 설정의 결과 파일은 [results/](results/)에서 확인합니다.
 
 ## 실행
 
 저장소 루트에서 실행합니다. Python 3.14 환경에서 확인했습니다.
 
 ```sh
-python3 -m venv analysis_web/.venv
-analysis_web/.venv/bin/python -m pip install -r analysis_web/requirements.txt
-analysis_web/.venv/bin/python -m streamlit run analysis_web/app.py --server.address=127.0.0.1 --browser.gatherUsageStats=false
+python3 -m venv model/SeungHyeon/.venv
+model/SeungHyeon/.venv/bin/python -m pip install -r model/SeungHyeon/requirements.txt
+model/SeungHyeon/.venv/bin/python -m streamlit run model/SeungHyeon/app.py --server.address=127.0.0.1 --browser.gatherUsageStats=false
 ```
 
-입력 `analysis/data/region_features.csv`가 없으면 먼저 실행합니다.
+입력 `model/SeungHyeon/data/region_features.csv`가 없으면 먼저 실행합니다.
 
 ```sh
-python3 analysis/build_region_data.py
+python3 model/SeungHyeon/analysis/build_region_data.py
 ```
 
 `region_year.csv`가 있으면 연도별 그래프와 변화율을 제공합니다. `preprocessing/result/`의 방문자 월별·일별 CSV가 있으면 계절성 지표도 제공합니다. 입력은 읽기만 하며 기존 전처리와 분석 코드는 변경하지 않습니다.
@@ -67,4 +69,4 @@ python3 analysis/build_region_data.py
 - `charts.py`: 전국·지역·군집 그래프
 - `exports.py`: 설정과 결과 내보내기
 
-기능별 로컬 커밋으로 관리합니다. 원격 푸시와 PR은 별도 요청이 있을 때 진행합니다.
+입력 CSV 두 개를 `data/`에 포함합니다. 전처리 결과를 갱신했으면 통합 코드를 다시 실행합니다. `analysis/`에는 통합 CSV 생성 코드와 기존 지역 특성 이미지 생성 코드를 함께 보관합니다. API 키와 가상환경은 업로드하지 않습니다.

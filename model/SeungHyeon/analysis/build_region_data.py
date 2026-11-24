@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 KEY = "region_code"
 YEAR_KEY = [KEY, "year"]
 IDENTITY = [KEY, "province", "region"]
@@ -141,7 +141,7 @@ def build_features(source, panel):
 def main():
     parser = argparse.ArgumentParser(description="시군구별 분석용 CSV 생성")
     parser.add_argument("--source", type=Path, default=ROOT / "preprocessing" / "result")
-    parser.add_argument("--output", type=Path, default=ROOT / "analysis" / "data")
+    parser.add_argument("--output", type=Path, default=Path(__file__).resolve().parents[1] / "data")
     args = parser.parse_args()
 
     regions = read_csv(args.source / "region_codes.csv")

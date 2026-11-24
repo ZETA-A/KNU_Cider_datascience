@@ -3,10 +3,10 @@
 저장소 루트에서 pandas를 설치한 환경으로 실행합니다.
 
 ```sh
-python3 analysis/build_region_data.py
+python3 model/SeungHyeon/analysis/build_region_data.py
 ```
 
-입력은 `preprocessing/result/`이고, 출력은 `analysis/data/`입니다. 경로는 `--source`와 `--output`으로 바꿀 수 있습니다.
+입력은 `preprocessing/result/`이고, 출력은 `model/SeungHyeon/data/`입니다. 경로는 `--source`와 `--output`으로 바꿀 수 있습니다.
 
 | 파일 | 기준 |
 | --- | --- |
@@ -20,10 +20,10 @@ python3 analysis/build_region_data.py
 통합 CSV를 만든 뒤 matplotlib를 설치한 환경에서 실행합니다.
 
 ```sh
-python3 analysis/plot_region_profile.py 남원시
+python3 model/SeungHyeon/analysis/plot_region_profile.py 남원시
 ```
 
-`analysis/data/region_52190_profile.png`에 분야별 지표를 한 장으로 저장합니다. 다른 지역은 시군구 코드 또는 지역명으로 조회합니다. 전국 229개 시군구를 비교 기준으로 사용합니다. 지표별 중앙값과 백분위는 값이 확인된 지역을 대상으로 계산합니다. 방문 월별·일별 자료는 각각 상위 3개월 비중과 주말·평일 평균의 비율에 사용합니다. 해안 여부는 현황으로 표시합니다. 한글 글꼴은 `--font`로 지정할 수 있습니다.
+`model/SeungHyeon/data/region_52190_profile.png`에 분야별 지표를 한 장으로 저장합니다. 다른 지역은 시군구 코드 또는 지역명으로 조회합니다. 전국 229개 시군구를 비교 기준으로 사용합니다. 지표별 중앙값과 백분위는 값이 확인된 지역을 대상으로 계산합니다. 방문 월별·일별 자료는 각각 상위 3개월 비중과 주말·평일 평균의 비율에 사용합니다. 해안 여부는 현황으로 표시합니다. 한글 글꼴은 `--font`로 지정할 수 있습니다.
 
 음식점은 원자료의 업태 전체를 지역 내 비중 순으로 표시합니다. 지역의 업소 수와 비중을 함께 적고, 전국 중앙값은 업태별 비중으로 계산합니다.
 
@@ -34,7 +34,7 @@ python3 analysis/plot_region_profile.py 남원시
 전국 시도 교통시설 그래프도 저장하려면 다음처럼 실행합니다.
 
 ```sh
-python3 analysis/plot_region_profile.py 남원시 --province-output analysis/data/province_transport.png
+python3 model/SeungHyeon/analysis/plot_region_profile.py 남원시 --province-output model/SeungHyeon/data/province_transport.png
 ```
 
 세부 구성은 관광자원 5개, 산업 대분류 19개, 숙박업태 8개, 문화기반시설 9개, 문화유산 4개, 외지인 방문자 2개, 음식점 37개로 총 84개 유형을 모두 표시합니다. 각 분야 안에서 해당 지역의 개수가 큰 순서로 정렬하며 실제 개수·구성비와 전국 중앙값을 함께 적습니다. 사업체는 2024년, 나머지 연도별 자료는 2025년 기준이고 관광자원은 수집 시점 값입니다. 비공개·결측과 전체 수가 0인 경우의 비율은 자료 없음으로 표시합니다.

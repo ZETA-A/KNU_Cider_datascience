@@ -6,12 +6,12 @@ import plotly.express as px
 import streamlit as st
 
 from charts import cluster_heatmap, cluster_name, profile_chart, profile_table, scatter
-from data import ROOT, available_modes, load_data, transform_values, load_annual, add_changes, add_seasonality, input_revision
+from data import MODEL_DIR, available_modes, load_data, transform_values, load_annual, add_changes, add_seasonality, input_revision
 from engine import run_analysis
 from exports import export_bundle
 
 st.set_page_config(page_title='전국 지역 비교', page_icon='◉', layout='wide')
-SOURCE = ROOT / 'analysis/data/region_features.csv'
+SOURCE = MODEL_DIR / 'data/region_features.csv'
 
 
 @st.cache_data

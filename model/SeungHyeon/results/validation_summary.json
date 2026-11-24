@@ -1,0 +1,29 @@
+{
+  "regions": 229,
+  "annual_rows": 687,
+  "metrics": 135,
+  "included": 199,
+  "excluded": 30,
+  "cluster_sizes": {
+    "1": 32,
+    "2": 69,
+    "3": 70,
+    "4": 28
+  },
+  "silhouette": 0.2311652761051224,
+  "pca_variance": [
+    0.34782470942078864,
+    0.24786179001583922
+  ],
+  "imputed_cells": 0,
+  "tourism_coverage": 199,
+  "dbscan_imputed_included": 229,
+  "projection_preserves_clusters": true,
+  "versions": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "streamlit": "1.67.0",
+    "plotly": "7.1.0"
+  }
+}

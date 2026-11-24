@@ -4,13 +4,14 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
+MODEL_DIR = Path(__file__).resolve().parent
 
 
 def load_data(path=None):
-    path = Path(path) if path else ROOT / 'analysis/data/region_features.csv'
+    path = Path(path) if path else MODEL_DIR / 'data/region_features.csv'
     if not path.is_file():
-        raise ValueError('통합 CSV가 없습니다. python3 analysis/build_region_data.py를 먼저 실행하세요.')
+        raise ValueError('통합 CSV가 없습니다. python3 model/SeungHyeon/analysis/build_region_data.py를 먼저 실행하세요.')
     frame = pd.read_csv(path, dtype={'region_code': str}).set_index('region_code').copy()
     if frame.index.has_duplicates or frame.index.isna().any():
         raise ValueError('지역코드가 중복되거나 비어 있습니다.')
@@ -56,7 +57,7 @@ def available_modes(metric):
 
 
 def load_annual():
-    path = ROOT / 'analysis/data/region_year.csv'
+    path = MODEL_DIR / 'data/region_year.csv'
     if not path.exists():
         return pd.DataFrame()
     annual = pd.read_csv(path, dtype={'region_code': str})
@@ -114,10 +115,10 @@ def add_seasonality(frame, catalog):
 
 
 def input_paths():
-    return [ROOT/'analysis/data/region_features.csv',ROOT/'analysis/data/region_year.csv',
+    return [MODEL_DIR/'data/region_features.csv',MODEL_DIR/'data/region_year.csv',
             ROOT/'preprocessing/result/visitor_monthly_2023_2025.csv',
             ROOT/'preprocessing/result/visitor_daily_2023_2025.csv']
 
 
 def input_revision():
-    return tuple((str(path),path.stat().st_mtime_ns,path.stat().st_size) for path in input_paths() if path.exists())
+    return tuple((str(path.relative_to(ROOT)),path.stat().st_mtime_ns,path.stat().st_size) for path in input_paths() if path.exists())
