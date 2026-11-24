@@ -1,7 +1,7 @@
 """방문자 수 선형회귀 분석 실행 진입점.
 
-저장소 루트에서: python3 Model/Jeongu/visitor_regression/src/run_regression.py
-결과는 Model/Jeongu/visitor_regression/result/에 저장된다.
+저장소 루트에서: python3 model/Jeongu/visitor_regression/src/run_regression.py
+결과는 model/Jeongu/visitor_regression/result/에 저장된다.
 """
 
 import platform
