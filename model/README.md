@@ -5,3 +5,4 @@
 | 작성자 | 폴더 | 내용 |
 | --- | --- | --- |
 | 김승현 | [SeungHyeon](SeungHyeon/) | K-means·DBSCAN 군집화, PCA·t-SNE 시각화와 전국 지역 비교 웹 |
+| 대훈 | [daehun](daehun/) | Random Forest 방문자 수 예측과 유사 지역 비교 |
