@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-RESULT_DIR = Path(__file__).resolve().parents[4] / 'preprocessing' / 'result'
+RESULT_DIR = Path(__file__).resolve().parents[5] / 'preprocessing' / 'result'
 
 # 서울특별시청 좌표 (WGS84)
 SEOUL_CITY_HALL = (37.5665, 126.9780)

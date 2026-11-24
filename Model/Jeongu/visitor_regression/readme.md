@@ -5,8 +5,8 @@
 방문자·인구·면적은 지역 간 규모가 수백 배 차이 나므로 **로그를 씌운 값**을 쓴다. 회귀식은 그대로 선형이고 해석이 '%' 단위가 될 뿐이다. 변환 없이 적합하면 인구가 적고 서울에서 먼 군 8곳(평창·영양·울릉 등)의 기대 방문자가 음수로 나오고, 대도시 숫자에 맞춰진 직선 때문에 지역 비교가 왜곡됐다.
 
 ```bash
-pip install -r Model/visitor_regression/requirements.txt
-python3 Model/visitor_regression/src/run_regression.py
+pip install -r Model/Jeongu/visitor_regression/requirements.txt
+python3 Model/Jeongu/visitor_regression/src/run_regression.py
 ```
 
 ## 분석 단위와 변수
