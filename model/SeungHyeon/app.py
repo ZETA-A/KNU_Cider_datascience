@@ -9,6 +9,7 @@ from charts import cluster_heatmap, cluster_name, profile_chart, profile_table, 
 from data import MODEL_DIR, available_modes, load_data, transform_values, load_annual, add_changes, add_seasonality, input_revision
 from engine import run_analysis
 from exports import export_bundle
+from regression import render_regression
 
 st.set_page_config(page_title='전국 지역 비교', page_icon='◉', layout='wide')
 SOURCE = MODEL_DIR / 'data/region_features.csv'
@@ -42,12 +43,22 @@ def csv_bytes(frame):
 def main():
     st.title('전국 지역 비교')
     st.caption('지역의 규모와 구성, 서로 닮은 특성을 탐색합니다.')
+    tabs = st.tabs(['전국 분포', '지역 상세', '군집 비교', '자료·분석 내역', '회귀분석 결과'],
+                   key='view', on_change='rerun')
+    if tabs[4].open:
+        with tabs[4]:
+            render_regression(MODEL_DIR.parent / 'Jeongu/visitor_regression/result')
+    render_clusters(tabs)
+
+
+def render_clusters(tabs):
     try:
         revision=input_revision()
         frame, catalog, annual = read_source(revision)
     except (ValueError, OSError) as error:
-        st.error(str(error))
-        st.stop()
+        if not tabs[4].open:
+            st.error(str(error))
+        return
     groups = list(dict.fromkeys(item['group'] for item in catalog.values()))
     with st.sidebar:
         st.header('분석 기준')
@@ -93,7 +104,10 @@ def main():
         projection=st.selectbox('점 배치',['PCA','t-SNE'])
         perplexity=st.slider('t-SNE perplexity',2,80,25) if projection=='t-SNE' else 25
         seed=st.number_input('난수 시드',min_value=0,max_value=2147483647,value=42)
-        submitted=st.button('분석 실행',type='primary',width='stretch',key='run_analysis')
+        submitted=st.button('분석 실행',type='primary',width='stretch',key='run_analysis',
+                            disabled=tabs[4].open)
+    if tabs[4].open:
+        return
     settings=dict(missing=missing,scaling=scaling,algorithm=algorithm,k=k,eps=eps,
                   min_samples=min_samples,projection=projection,perplexity=perplexity,seed=seed,weights=weights)
     request=dict(selected=selected,modes=modes,settings=settings,revision=revision)
@@ -107,7 +121,6 @@ def main():
             with st.spinner('선택한 지표로 지역을 분석하고 있습니다.'):
                 result=analyze(values,catalog,settings)
             st.session_state.analysis=(result,values,request,fingerprint)
-            st.session_state.pop('region_choice',None)
             st.session_state.pop('last_point',None)
         except ValueError as error:
             st.error(str(error))
@@ -121,7 +134,6 @@ def main():
     for column,label,value in zip(columns,['전체 지역','분석 지역','제외 지역','군집 수','군집 없는 지역'],
                                   [len(frame),len(result.labels),len(result.excluded),result.scores['clusters'],result.scores['noise']]):
         column.metric(label,value)
-    tabs=st.tabs(['전국 분포','지역 상세','군집 비교','자료·분석 내역'],key='view',on_change='rerun')
     with tabs[0]:
         st.plotly_chart(scatter(result,frame,actual['projection']),key='national_scatter',
                               on_select=select_scatter_region,selection_mode='points',width='stretch')
